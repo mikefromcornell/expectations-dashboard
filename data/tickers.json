@@ -32,7 +32,7 @@
   "downdev": 18.59871574774604,
   "ret1y": 8.892052808697892,
   "earnings_date": "2027-02-04",
-  "earnings_days": 55,
+  "earnings_days": 54,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -44,11 +44,34 @@
   "superinv_detail": "David Rolfe - Wedgewood Partners (Q3 2026): Amazon.com Inc. \u00b7 Add 12.40% \u00b7 Change to portfolio: 0.91%",
   "weight_pct": 1.3514,
   "analyst_target": 324.91,
-  "analyst_upside": 28.866061158925966,
+  "analyst_upside": 28.733309560600674,
   "analyst_detail": "Consensus $324.91 (range $230.0\u2013$390.0) \u00b7 42 buy / 2 hold / 0 sell",
   "analyst_low": 230.0,
   "analyst_high": 390.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 9.6,
+    "ps_change": -4.3,
+    "sales_growth": 15.4,
+    "pe_change": -41.1,
+    "eps_growth": 86.3,
+    "share_effect": -0.8
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 71.1,
+    "ps_change": 23.3,
+    "sales_growth": 43.7,
+    "pe_change": -70.2,
+    "eps_growth": 474.2,
+    "share_effect": -3.4
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -158,11 +181,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/AMZN?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -198,7 +223,7 @@
   "downdev": 31.438477151409327,
   "ret1y": -36.13994617454826,
   "earnings_date": "2027-02-02",
-  "earnings_days": 53,
+  "earnings_days": 52,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -214,7 +239,28 @@
   "analyst_detail": "Consensus $20.55 (range $13.0\u2013$25.0) \u00b7 4 buy / 7 hold / 1 sell",
   "analyst_low": 13.0,
   "analyst_high": 25.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -37.8,
+    "ps_change": -40.4,
+    "sales_growth": -3.9,
+    "share_effect": 8.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -66.4,
+    "ps_change": -50.3,
+    "sales_growth": -36.5,
+    "pe_change": 0.7,
+    "eps_growth": -66.6,
+    "share_effect": 6.5
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -324,11 +370,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CPRI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CPRI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CPRI?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -380,7 +428,17 @@
   "analyst_detail": "Consensus $4.38 (range $1.75\u2013$6.0) \u00b7 3 buy / 4 hold / 2 sell",
   "analyst_low": 1.75,
   "analyst_high": 6.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -91.7,
+    "ps_change": -93.2,
+    "sales_growth": 30.2,
+    "share_effect": -6.3
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -490,10 +548,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/GEMI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/GEMI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/GEMI?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -546,7 +606,26 @@
   "analyst_detail": "Consensus $70.40 (range $58.0\u2013$84.0) \u00b7 14 buy / 2 hold / 0 sell",
   "analyst_low": 58.0,
   "analyst_high": 84.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 2.0,
+    "ps_change": 2.0,
+    "sales_growth": 0.0,
+    "share_effect": 0.0
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 158.2,
+    "ps_change": 158.2,
+    "sales_growth": 0.0,
+    "share_effect": 0.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -656,10 +735,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/SRRK?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/SRRK?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/SRRK?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -712,7 +793,30 @@
   "analyst_detail": "Consensus $221.54 (range $180.0\u2013$281.0) \u00b7 4 buy / 16 hold / 6 sell",
   "analyst_low": 180.0,
   "analyst_high": 281.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -40.7,
+    "ps_change": -50.6,
+    "sales_growth": 12.1,
+    "pe_change": -46.5,
+    "eps_growth": 11.0,
+    "share_effect": 7.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -67.2,
+    "ps_change": -79.4,
+    "sales_growth": 37.1,
+    "pe_change": -80.1,
+    "eps_growth": 64.6,
+    "share_effect": 16.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -822,10 +926,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ADBE?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ADBE?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ADBE?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -950,7 +1056,30 @@
   "analyst_detail": "Consensus $488.56 (range $350.0\u2013$690.0) \u00b7 26 buy / 2 hold / 0 sell",
   "analyst_low": 350.0,
   "analyst_high": 690.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -13.7,
+    "ps_change": -41.2,
+    "sales_growth": 47.7,
+    "pe_change": -67.4,
+    "eps_growth": 164.7,
+    "share_effect": -0.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 227.1,
+    "ps_change": 50.5,
+    "sales_growth": 148.8,
+    "pe_change": 50.7,
+    "eps_growth": 117.1,
+    "share_effect": -12.6
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -1059,9 +1188,12 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/AVGO?modules=defaultKeyStatistics,financialData,summaryProfile"
+  ],
   "sources": {
    "quote": "yahoo",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -1098,7 +1230,7 @@
   "downdev": 24.64597214845234,
   "ret1y": -9.54885136716792,
   "earnings_date": "2027-02-03",
-  "earnings_days": 54,
+  "earnings_days": 53,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -1114,7 +1246,30 @@
   "analyst_detail": "Consensus $396.20 (range $300.0\u2013$490.0) \u00b7 31 buy / 4 hold / 0 sell",
   "analyst_low": 300.0,
   "analyst_high": 490.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-11-20",
+    "to": "2026-11-20",
+    "price_return": -8.5,
+    "ps_change": -23.9,
+    "sales_growth": 21.8,
+    "pe_change": -51.3,
+    "eps_growth": 87.9,
+    "share_effect": -1.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-11-21",
+    "to": "2026-11-20",
+    "price_return": 93.4,
+    "ps_change": 18.9,
+    "sales_growth": 58.4,
+    "pe_change": -46.6,
+    "eps_growth": 261.8,
+    "share_effect": 2.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -1223,10 +1378,13 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/GOOGL?modules=defaultKeyStatistics,financialData,summaryProfil"
+  ],
   "sources": {
    "quote": "yahoo",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -1262,7 +1420,7 @@
   "downdev": 24.126470430447363,
   "ret1y": 64.85882024042493,
   "earnings_date": "2027-02-04",
-  "earnings_days": 55,
+  "earnings_days": 54,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -1278,7 +1436,30 @@
   "analyst_detail": "Consensus $73.40 (range $56.0\u2013$88.0) \u00b7 3 buy / 0 hold / 1 sell",
   "analyst_low": 56.0,
   "analyst_high": 88.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 72.3,
+    "ps_change": 53.4,
+    "sales_growth": 17.2,
+    "pe_change": 23.8,
+    "eps_growth": 39.2,
+    "share_effect": -4.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 201.3,
+    "ps_change": 90.4,
+    "sales_growth": 49.9,
+    "pe_change": -10.7,
+    "eps_growth": 237.5,
+    "share_effect": 5.6
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -1388,11 +1569,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/VIRT?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/VIRT?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/VIRT?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -1444,7 +1627,30 @@
   "analyst_detail": "Consensus $36.29 (range $23.0\u2013$45.0) \u00b7 5 buy / 2 hold / 1 sell",
   "analyst_low": 23.0,
   "analyst_high": 45.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-04",
+    "to": "2026-12-04",
+    "price_return": -26.9,
+    "ps_change": -30.6,
+    "sales_growth": 1.6,
+    "pe_change": -30.6,
+    "eps_growth": 5.4,
+    "share_effect": 3.7
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-05",
+    "to": "2026-12-04",
+    "price_return": -41.8,
+    "ps_change": -54.3,
+    "sales_growth": 24.0,
+    "pe_change": -57.6,
+    "eps_growth": 37.3,
+    "share_effect": 2.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -1553,9 +1759,12 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CPRT?modules=defaultKeyStatistics,financialData,summaryProfile"
+  ],
   "sources": {
    "quote": "yahoo",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -1608,7 +1817,30 @@
   "analyst_detail": "Consensus $138.88 (range $122.0\u2013$157.0) \u00b7 4 buy / 4 hold / 0 sell",
   "analyst_low": 122.0,
   "analyst_high": 157.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -9.0,
+    "ps_change": -14.4,
+    "sales_growth": 5.5,
+    "pe_change": -6.0,
+    "eps_growth": -3.2,
+    "share_effect": 0.8
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -10.1,
+    "ps_change": -20.1,
+    "sales_growth": 10.4,
+    "pe_change": 33.6,
+    "eps_growth": -32.7,
+    "share_effect": 1.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -1718,10 +1950,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/GPC?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/GPC?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/GPC?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -1884,10 +2118,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/STNG?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/STNG?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/STNG?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "history: no us-gaap facts"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -2266,7 +2503,11 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BRK-B?range=3y&interval=1d failed after 4 tries: HTTP 429 ra"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BRK-B?range=3y&interval=1d failed after 4 tries: HTTP 429 ra",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/BRK-B?modules=defaultKeyStatistics,financialData,summaryProfil",
+   "analysts: no consensus target",
+   "history: no overlapping price/fundamental data"
   ],
   "sources": {
    "quote": "stockanalysis",
@@ -2448,12 +2689,12 @@
   "downdev": 58.532515976274205,
   "ret1y": -65.09667625439437,
   "earnings_date": "2027-01-27",
-  "earnings_days": 47,
+  "earnings_days": 46,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
   "insider": "buy",
-  "insider_detail": "11 Form 4 filings in 90d (cluster) \u2014 latest 2026-12-04",
+  "insider_detail": "20 Form 4 filings in 90d (cluster) \u2014 latest 2026-12-11",
   "politician": null,
   "politician_detail": "No disclosures",
   "superinv": "trim",
@@ -2464,7 +2705,30 @@
   "analyst_detail": "Consensus $849.47 (range $650.0\u2013$1230.0) \u00b7 9 buy / 5 hold / 1 sell",
   "analyst_low": 650.0,
   "analyst_high": 1230.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -66.5,
+    "ps_change": -75.4,
+    "sales_growth": 25.5,
+    "pe_change": -77.1,
+    "eps_growth": 46.2,
+    "share_effect": 8.5
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -47.2,
+    "ps_change": -71.2,
+    "sales_growth": 63.9,
+    "pe_change": -76.3,
+    "eps_growth": 122.9,
+    "share_effect": 11.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -2509,7 +2773,7 @@
     "key": "insider_activity",
     "label": "Insider activity",
     "score": 0.85,
-    "detail": "11 Form 4 filings in 90d (cluster) \u2014 latest 2026-12-04",
+    "detail": "20 Form 4 filings in 90d (cluster) \u2014 latest 2026-12-11",
     "weight": 0.1,
     "raw": {}
    },
@@ -2574,11 +2838,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/FICO?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/FICO?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/FICO?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -2614,7 +2880,7 @@
   "downdev": 20.50920310544396,
   "ret1y": -7.011960551164586,
   "earnings_date": "2027-02-04",
-  "earnings_days": 55,
+  "earnings_days": 54,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -2630,7 +2896,30 @@
   "analyst_detail": null,
   "analyst_low": null,
   "analyst_high": null,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -8.3,
+    "ps_change": -13.4,
+    "sales_growth": 5.3,
+    "pe_change": -29.5,
+    "eps_growth": 30.1,
+    "share_effect": 0.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 32.7,
+    "ps_change": -39.5,
+    "sales_growth": 115.8,
+    "pe_change": -54.5,
+    "eps_growth": 191.8,
+    "share_effect": 1.6
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -2740,11 +3029,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/LHX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/LHX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/LHX?modules=defaultKeyStatistics,financialData,summaryProfile,",
+   "analysts: no consensus target"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -2796,7 +3088,30 @@
   "analyst_detail": "Consensus $164.56 (range $128.0\u2013$190.0) \u00b7 6 buy / 5 hold / 1 sell",
   "analyst_low": 128.0,
   "analyst_high": 190.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 72.1,
+    "ps_change": 53.0,
+    "sales_growth": -0.1,
+    "pe_change": -97.1,
+    "eps_growth": 5806.7,
+    "share_effect": 12.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 46.5,
+    "ps_change": 9.9,
+    "sales_growth": 3.8,
+    "pe_change": 14.6,
+    "eps_growth": 27.9,
+    "share_effect": 28.4
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -2906,10 +3221,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CROX?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CROX?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CROX?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -2946,7 +3263,7 @@
   "downdev": 29.461559741379943,
   "ret1y": -18.287015521888648,
   "earnings_date": "2027-02-03",
-  "earnings_days": 54,
+  "earnings_days": 53,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -2962,7 +3279,30 @@
   "analyst_detail": "Consensus $200.69 (range $169.0\u2013$225.0) \u00b7 13 buy / 5 hold / 0 sell",
   "analyst_low": 169.0,
   "analyst_high": 225.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -20.3,
+    "ps_change": -31.3,
+    "sales_growth": 10.4,
+    "pe_change": -34.7,
+    "eps_growth": 22.1,
+    "share_effect": 5.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -25.0,
+    "ps_change": -43.8,
+    "sales_growth": 27.1,
+    "pe_change": -43.2,
+    "eps_growth": 31.9,
+    "share_effect": 5.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -3072,11 +3412,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/EFX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/EFX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/EFX?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -3112,7 +3454,7 @@
   "downdev": 26.82205428960312,
   "ret1y": 7.506992117976097,
   "earnings_date": "2027-02-03",
-  "earnings_days": 54,
+  "earnings_days": 53,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -3128,7 +3470,30 @@
   "analyst_detail": "Consensus $218.06 (range $194.0\u2013$245.0) \u00b7 9 buy / 8 hold / 0 sell",
   "analyst_low": 194.0,
   "analyst_high": 245.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 6.4,
+    "ps_change": 1.0,
+    "sales_growth": 4.0,
+    "pe_change": -3.8,
+    "eps_growth": 10.6,
+    "share_effect": 1.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -11.5,
+    "ps_change": -14.9,
+    "sales_growth": -1.5,
+    "pe_change": -9.8,
+    "eps_growth": -1.8,
+    "share_effect": 5.6
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -3238,11 +3603,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ODFL?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ODFL?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ODFL?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -3278,12 +3645,12 @@
   "downdev": 20.21866655276923,
   "ret1y": -5.689588440201277,
   "earnings_date": "2027-01-25",
-  "earnings_days": 45,
+  "earnings_days": 44,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
   "insider": "buy",
-  "insider_detail": "2 Form 4 filing(s) in 90d \u2014 latest 2026-12-10",
+  "insider_detail": "4 Form 4 filings in 90d (cluster) \u2014 latest 2026-12-11",
   "politician": null,
   "politician_detail": "No disclosures",
   "superinv": null,
@@ -3294,7 +3661,30 @@
   "analyst_detail": "Consensus $76.50 (range $60.0\u2013$85.0) \u00b7 7 buy / 8 hold / 1 sell",
   "analyst_low": 60.0,
   "analyst_high": 85.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -8.1,
+    "ps_change": -27.5,
+    "sales_growth": 26.0,
+    "pe_change": -20.9,
+    "eps_growth": 16.1,
+    "share_effect": 0.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -3.5,
+    "ps_change": -31.8,
+    "sales_growth": 66.1,
+    "pe_change": -26.7,
+    "eps_growth": 31.8,
+    "share_effect": -14.8
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -3339,7 +3729,7 @@
     "key": "insider_activity",
     "label": "Insider activity",
     "score": 0.85,
-    "detail": "2 Form 4 filing(s) in 90d \u2014 latest 2026-12-10",
+    "detail": "4 Form 4 filings in 90d (cluster) \u2014 latest 2026-12-11",
     "weight": 0.1,
     "raw": {}
    },
@@ -3404,11 +3794,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BRO?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BRO?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/BRO?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -3460,7 +3852,26 @@
   "analyst_detail": "Consensus $42.64 (range $33.0\u2013$55.0) \u00b7 13 buy / 2 hold / 0 sell",
   "analyst_low": 33.0,
   "analyst_high": 55.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 75.3,
+    "ps_change": 47.2,
+    "sales_growth": 41.6,
+    "share_effect": -15.9
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 323.8,
+    "ps_change": 185.1,
+    "sales_growth": 148.8,
+    "share_effect": -40.3
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -3570,10 +3981,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ZETA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ZETA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ZETA?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -3626,7 +4039,30 @@
   "analyst_detail": "Consensus $240.86 (range $174.0\u2013$300.0) \u00b7 28 buy / 9 hold / 1 sell",
   "analyst_low": 174.0,
   "analyst_high": 300.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-08-21",
+    "to": "2026-08-21",
+    "price_return": -15.7,
+    "ps_change": -31.1,
+    "sales_growth": 9.9,
+    "pe_change": -40.1,
+    "eps_growth": 40.7,
+    "share_effect": 11.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-08-22",
+    "to": "2026-08-21",
+    "price_return": 0.3,
+    "ps_change": -33.4,
+    "sales_growth": 32.8,
+    "pe_change": -94.1,
+    "eps_growth": 1611.9,
+    "share_effect": 13.4
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -3735,9 +4171,12 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CRM?modules=defaultKeyStatistics,financialData,summaryProfile,"
+  ],
   "sources": {
    "quote": "yahoo",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -3790,7 +4229,26 @@
   "analyst_detail": "Consensus $66.00 (range $52.0\u2013$95.0) \u00b7 7 buy / 21 hold / 1 sell",
   "analyst_low": 52.0,
   "analyst_high": 95.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -28.6,
+    "ps_change": -28.8,
+    "sales_growth": -1.6,
+    "share_effect": 1.9
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -63.8,
+    "ps_change": -71.6,
+    "sales_growth": 11.1,
+    "share_effect": 14.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -3900,10 +4358,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/FISV?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/FISV?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/FISV?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -3956,7 +4416,30 @@
   "analyst_detail": "Consensus $369.70 (range $338.0\u2013$395.0) \u00b7 10 buy / 2 hold / 0 sell",
   "analyst_low": 338.0,
   "analyst_high": 395.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 16.9,
+    "ps_change": 5.5,
+    "sales_growth": 9.1,
+    "pe_change": -13.9,
+    "eps_growth": 35.7,
+    "share_effect": 1.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 62.6,
+    "ps_change": 29.9,
+    "sales_growth": 21.7,
+    "pe_change": 17.1,
+    "eps_growth": 38.9,
+    "share_effect": 2.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -4066,10 +4549,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CLH?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CLH?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CLH?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -4106,7 +4591,7 @@
   "downdev": 18.90682944276942,
   "ret1y": -28.267585551330797,
   "earnings_date": "2027-02-03",
-  "earnings_days": 54,
+  "earnings_days": 53,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -4122,7 +4607,28 @@
   "analyst_detail": null,
   "analyst_low": null,
   "analyst_high": null,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -29.3,
+    "ps_change": -39.2,
+    "sales_growth": 12.1,
+    "pe_change": 15.9,
+    "eps_growth": -39.0,
+    "share_effect": 3.7
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -3.7,
+    "ps_change": -40.0,
+    "sales_growth": 55.9,
+    "share_effect": 3.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -4232,11 +4738,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/UBER?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/UBER?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/UBER?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "analysts: no consensus target"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -4288,7 +4797,30 @@
   "analyst_detail": "Consensus $197.88 (range $180.0\u2013$220.0) \u00b7 3 buy / 4 hold / 0 sell",
   "analyst_low": 180.0,
   "analyst_high": 220.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 13.0,
+    "ps_change": 0.6,
+    "sales_growth": 10.7,
+    "pe_change": 2.0,
+    "eps_growth": 10.8,
+    "share_effect": 1.5
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 69.6,
+    "ps_change": 35.7,
+    "sales_growth": 20.7,
+    "pe_change": 20.1,
+    "eps_growth": 41.3,
+    "share_effect": 3.5
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -4398,10 +4930,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ALLE?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ALLE?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ALLE?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -4438,7 +4972,7 @@
   "downdev": 12.136447422766356,
   "ret1y": 7.913110938712187,
   "earnings_date": "2027-02-02",
-  "earnings_days": 53,
+  "earnings_days": 52,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -4454,7 +4988,30 @@
   "analyst_detail": "Consensus $30.61 (range $25.0\u2013$37.0) \u00b7 7 buy / 12 hold / 1 sell",
   "analyst_low": 25.0,
   "analyst_high": 37.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 7.8,
+    "ps_change": 8.6,
+    "sales_growth": -0.0,
+    "pe_change": 63.4,
+    "eps_growth": -34.0,
+    "share_effect": -0.7
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -2.7,
+    "ps_change": 6.9,
+    "sales_growth": -7.2,
+    "pe_change": 51.5,
+    "eps_growth": -35.8,
+    "share_effect": -1.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -4564,11 +5121,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/PFE?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/PFE?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/PFE?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -4620,7 +5179,30 @@
   "analyst_detail": "Consensus $1,140.44 (range $781.0\u2013$1315.0) \u00b7 20 buy / 8 hold / 1 sell",
   "analyst_low": 781.0,
   "analyst_high": 1315.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 18.6,
+    "ps_change": 8.4,
+    "sales_growth": 9.3,
+    "pe_change": 4.5,
+    "eps_growth": 13.5,
+    "share_effect": 0.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 66.6,
+    "ps_change": 33.0,
+    "sales_growth": 25.3,
+    "pe_change": 12.4,
+    "eps_growth": 48.2,
+    "share_effect": -0.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -4730,10 +5312,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/COST?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/COST?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/COST?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -4770,7 +5354,7 @@
   "downdev": 17.755367642478305,
   "ret1y": 21.475715618050085,
   "earnings_date": "2027-02-04",
-  "earnings_days": 55,
+  "earnings_days": 54,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -4782,11 +5366,34 @@
   "superinv_detail": "David Rolfe - Wedgewood Partners (Q3 2026): Apple Inc. \u00b7 Reduce -8.56% \u00b7 Change to portfolio: 0.81%",
   "weight_pct": 1.3514,
   "analyst_target": 342.95,
-  "analyst_upside": 0.412835978216305,
+  "analyst_upside": 1.2697475269452272,
   "analyst_detail": "Consensus $342.95 (range $250.0\u2013$425.0) \u00b7 15 buy / 7 hold / 6 sell",
   "analyst_low": 250.0,
   "analyst_high": 425.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 21.8,
+    "ps_change": 4.5,
+    "sales_growth": 14.7,
+    "pe_change": 1.8,
+    "eps_growth": 19.7,
+    "share_effect": 1.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 73.9,
+    "ps_change": 33.3,
+    "sales_growth": 21.7,
+    "pe_change": 21.4,
+    "eps_growth": 43.2,
+    "share_effect": 7.2
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -4896,11 +5503,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/AAPL?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -4952,7 +5561,30 @@
   "analyst_detail": "Consensus $163.00 (range $158.0\u2013$170.0) \u00b7 0 buy / 2 hold / 0 sell",
   "analyst_low": 158.0,
   "analyst_high": 170.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 18.8,
+    "ps_change": 15.2,
+    "sales_growth": 3.4,
+    "pe_change": 24.2,
+    "eps_growth": -4.4,
+    "share_effect": -0.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 46.8,
+    "ps_change": 31.6,
+    "sales_growth": 10.9,
+    "pe_change": 28.9,
+    "eps_growth": 13.8,
+    "share_effect": 0.6
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -5062,10 +5694,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/LAMR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/LAMR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/LAMR?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -5102,7 +5736,7 @@
   "downdev": 36.39430550755033,
   "ret1y": -17.084607543323127,
   "earnings_date": "2027-02-03",
-  "earnings_days": 54,
+  "earnings_days": 53,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -5228,11 +5862,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/NVO?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/NVO?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/NVO?modules=defaultKeyStatistics,financialData,summaryProfile,",
+   "history: no us-gaap facts"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -5268,7 +5905,7 @@
   "downdev": 21.157750233050486,
   "ret1y": 17.905854148443325,
   "earnings_date": "2026-12-15",
-  "earnings_days": 4,
+  "earnings_days": 3,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -5284,7 +5921,30 @@
   "analyst_detail": "Consensus $377.25 (range $330.0\u2013$441.0) \u00b7 3 buy / 5 hold / 0 sell",
   "analyst_low": 330.0,
   "analyst_high": 441.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 15.4,
+    "ps_change": -3.5,
+    "sales_growth": 19.8,
+    "pe_change": -11.7,
+    "eps_growth": 30.7,
+    "share_effect": -0.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 98.1,
+    "ps_change": 2.6,
+    "sales_growth": 96.6,
+    "pe_change": -7.7,
+    "eps_growth": 114.6,
+    "share_effect": -1.8
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -5394,11 +6054,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/HEI?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/HEI?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/HEI?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "imminent"
   }
  },
  {
@@ -5434,7 +6096,7 @@
   "downdev": 21.229604564130035,
   "ret1y": 32.61363636363637,
   "earnings_date": "2027-02-04",
-  "earnings_days": 55,
+  "earnings_days": 54,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -5450,7 +6112,30 @@
   "analyst_detail": "Consensus $155.22 (range $122.0\u2013$185.0) \u00b7 14 buy / 5 hold / 0 sell",
   "analyst_low": 122.0,
   "analyst_high": 185.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 32.7,
+    "ps_change": 6.8,
+    "sales_growth": 19.2,
+    "pe_change": -7.5,
+    "eps_growth": 43.5,
+    "share_effect": 4.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 15.6,
+    "ps_change": -4.4,
+    "sales_growth": 20.5,
+    "pe_change": 21.3,
+    "eps_growth": -4.8,
+    "share_effect": 0.3
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -5560,11 +6245,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/COP?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/COP?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/COP?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -5600,7 +6287,7 @@
   "downdev": 17.04184706630919,
   "ret1y": 54.39467989857596,
   "earnings_date": "2027-01-29",
-  "earnings_days": 49,
+  "earnings_days": 48,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -5725,10 +6412,14 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/XOM?modules=defaultKeyStatistics,financialData,summaryProfile,",
+   "history: could not build TTM series"
+  ],
   "sources": {
    "quote": "yahoo",
-   "earnings_bucket": "na"
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -5780,7 +6471,26 @@
   "analyst_detail": "Consensus $23.60 (range $20.0\u2013$28.0) \u00b7 5 buy / 0 hold / 0 sell",
   "analyst_low": 20.0,
   "analyst_high": 28.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -28.6,
+    "ps_change": -36.5,
+    "sales_growth": 19.9,
+    "share_effect": -6.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 93.1,
+    "ps_change": 88.7,
+    "sales_growth": 40.2,
+    "share_effect": -27.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -5890,10 +6600,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MIR?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MIR?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/MIR?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -5946,7 +6658,28 @@
   "analyst_detail": "Consensus $243.57 (range $185.0\u2013$300.0) \u00b7 19 buy / 3 hold / 0 sell",
   "analyst_low": 185.0,
   "analyst_high": 300.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-08-15",
+    "to": "2026-08-17",
+    "price_return": -12.8,
+    "ps_change": -33.1,
+    "sales_growth": 30.6,
+    "pe_change": -53.8,
+    "eps_growth": 88.6,
+    "share_effect": -0.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-08-18",
+    "to": "2026-08-17",
+    "price_return": 177.9,
+    "ps_change": 54.3,
+    "sales_growth": 103.6,
+    "share_effect": -11.5
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -6055,9 +6788,12 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/DASH?modules=defaultKeyStatistics,financialData,summaryProfile"
+  ],
   "sources": {
    "quote": "yahoo",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -6110,7 +6846,30 @@
   "analyst_detail": "Consensus $113.33 (range $88.0\u2013$135.0) \u00b7 13 buy / 7 hold / 0 sell",
   "analyst_low": 88.0,
   "analyst_high": 135.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -3.3,
+    "ps_change": -10.4,
+    "sales_growth": 4.9,
+    "pe_change": -66.8,
+    "eps_growth": 190.9,
+    "share_effect": 2.9
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 22.4,
+    "ps_change": 7.4,
+    "sales_growth": 11.6,
+    "pe_change": -88.1,
+    "eps_growth": 929.2,
+    "share_effect": 2.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -6220,10 +6979,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ZM?range=3y&interval=1d failed after 4 tries: HTTP 429 rate "
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ZM?range=3y&interval=1d failed after 4 tries: HTTP 429 rate ",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ZM?modules=defaultKeyStatistics,financialData,summaryProfile,c"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -6260,7 +7021,7 @@
   "downdev": 18.770466669966225,
   "ret1y": 31.08117033221056,
   "earnings_date": "2027-01-29",
-  "earnings_days": 49,
+  "earnings_days": 48,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -6276,7 +7037,30 @@
   "analyst_detail": "Consensus $243.94 (range $218.0\u2013$266.0) \u00b7 14 buy / 5 hold / 0 sell",
   "analyst_low": 218.0,
   "analyst_high": 266.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 31.7,
+    "ps_change": 9.1,
+    "sales_growth": 21.6,
+    "pe_change": -32.9,
+    "eps_growth": 96.3,
+    "share_effect": -0.7
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 39.3,
+    "ps_change": 34.9,
+    "sales_growth": 7.9,
+    "pe_change": 59.2,
+    "eps_growth": -12.6,
+    "share_effect": -4.3
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -6386,11 +7170,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CVX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CVX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CVX?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -6426,7 +7212,7 @@
   "downdev": 26.354646877631616,
   "ret1y": -6.048689138576768,
   "earnings_date": "2027-02-04",
-  "earnings_days": 55,
+  "earnings_days": 54,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -6442,7 +7228,26 @@
   "analyst_detail": "Consensus $65.42 (range $50.0\u2013$75.0) \u00b7 7 buy / 5 hold / 1 sell",
   "analyst_low": 50.0,
   "analyst_high": 75.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -7.3,
+    "ps_change": -16.9,
+    "sales_growth": 6.7,
+    "share_effect": 4.5
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -10.9,
+    "ps_change": -26.9,
+    "sales_growth": 17.2,
+    "share_effect": 4.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -6552,11 +7357,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CARR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CARR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CARR?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -6718,10 +7525,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BABA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BABA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/BABA?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "history: missing quarterly revenue or net income"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -6758,7 +7568,7 @@
   "downdev": 29.127798848170873,
   "ret1y": 8.397841895378843,
   "earnings_date": "2027-01-27",
-  "earnings_days": 47,
+  "earnings_days": 46,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -6774,7 +7584,30 @@
   "analyst_detail": "Consensus $482.00 (range $406.0\u2013$523.0) \u00b7 10 buy / 4 hold / 0 sell",
   "analyst_low": 406.0,
   "analyst_high": 523.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 2.6,
+    "ps_change": -4.1,
+    "sales_growth": 4.3,
+    "pe_change": 5.9,
+    "eps_growth": -3.1,
+    "share_effect": 2.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -23.5,
+    "ps_change": -41.4,
+    "sales_growth": 20.3,
+    "pe_change": -18.1,
+    "eps_growth": -6.7,
+    "share_effect": 8.5
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -6884,11 +7717,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ELV?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ELV?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ELV?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -6940,7 +7775,41 @@
   "analyst_detail": null,
   "analyst_low": null,
   "analyst_high": null,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-01",
+    "to": "2026-12-01",
+    "price_return": 14.5,
+    "ps_change": 15.2,
+    "sales_growth": 0.4,
+    "pe_change": -3.9,
+    "eps_growth": 19.1,
+    "share_effect": -1.0
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-01",
+    "to": "2026-12-01",
+    "price_return": 13.0,
+    "ps_change": 2.7,
+    "sales_growth": 7.3,
+    "pe_change": 84.8,
+    "eps_growth": -38.8,
+    "share_effect": 2.5
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-02",
+    "to": "2026-12-01",
+    "price_return": -37.5,
+    "ps_change": -53.3,
+    "sales_growth": 28.4,
+    "pe_change": -24.8,
+    "eps_growth": -16.9,
+    "share_effect": 4.2
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -7050,7 +7919,10 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/TECH?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/TECH?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/TECH?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "analysts: no consensus target"
   ],
   "sources": {
    "quote": "stockanalysis",
@@ -7106,7 +7978,41 @@
   "analyst_detail": null,
   "analyst_low": null,
   "analyst_high": null,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-01",
+    "to": "2026-12-01",
+    "price_return": 14.5,
+    "ps_change": 11.3,
+    "sales_growth": 2.9,
+    "pe_change": 8.2,
+    "eps_growth": 5.8,
+    "share_effect": -0.0
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-01",
+    "to": "2026-12-01",
+    "price_return": 13.0,
+    "ps_change": 8.0,
+    "sales_growth": 4.6,
+    "pe_change": 14.2,
+    "eps_growth": -1.0,
+    "share_effect": 0.0
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-02",
+    "to": "2026-12-01",
+    "price_return": -37.5,
+    "ps_change": -39.1,
+    "sales_growth": 2.6,
+    "pe_change": -14.4,
+    "eps_growth": -27.0,
+    "share_effect": 0.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -7220,7 +8126,10 @@
    "quote: stockanalysis: https://stockanalysis.com/api/symbol/s/fnma/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: stockanalysis_alt: https://stockanalysis.com/api/symbol/e/fnma/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: nasdaq: nasdaq: no data",
-   "quote: finnhub: finnhub: no API key configured"
+   "quote: finnhub: finnhub: no API key configured",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/FNMA?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "analysts: no consensus target"
   ],
   "sources": {
    "earnings_bucket": "na"
@@ -7275,7 +8184,41 @@
   "analyst_detail": null,
   "analyst_low": null,
   "analyst_high": null,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-01",
+    "to": "2026-12-01",
+    "price_return": 14.5,
+    "ps_change": 14.5,
+    "sales_growth": 0.0,
+    "pe_change": 14.4,
+    "eps_growth": 0.0,
+    "share_effect": 0.0
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-01",
+    "to": "2026-12-01",
+    "price_return": 13.0,
+    "ps_change": 1.9,
+    "sales_growth": 11.0,
+    "pe_change": -8.7,
+    "eps_growth": 23.7,
+    "share_effect": -0.1
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-02",
+    "to": "2026-12-01",
+    "price_return": -37.5,
+    "ps_change": -42.6,
+    "sales_growth": 8.8,
+    "pe_change": -33.2,
+    "eps_growth": -6.5,
+    "share_effect": 0.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -7389,7 +8332,10 @@
    "quote: stockanalysis: https://stockanalysis.com/api/symbol/s/fmcc/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: stockanalysis_alt: https://stockanalysis.com/api/symbol/e/fmcc/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: nasdaq: nasdaq: no data",
-   "quote: finnhub: finnhub: no API key configured"
+   "quote: finnhub: finnhub: no API key configured",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/FMCC?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "analysts: no consensus target"
   ],
   "sources": {
    "earnings_bucket": "na"
@@ -7428,7 +8374,7 @@
   "downdev": 32.04813311764699,
   "ret1y": 4.056399792916521,
   "earnings_date": "2027-01-26",
-  "earnings_days": 46,
+  "earnings_days": 45,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -7444,7 +8390,30 @@
   "analyst_detail": null,
   "analyst_low": null,
   "analyst_high": null,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 1.5,
+    "ps_change": -2.6,
+    "sales_growth": 3.3,
+    "pe_change": 0.1,
+    "eps_growth": 1.3,
+    "share_effect": 0.9
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -37.4,
+    "ps_change": -52.0,
+    "sales_growth": 25.6,
+    "pe_change": -26.5,
+    "eps_growth": -14.8,
+    "share_effect": 3.8
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -7554,11 +8523,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/UNH?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/UNH?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/UNH?modules=defaultKeyStatistics,financialData,summaryProfile,",
+   "analysts: no consensus target"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -7594,7 +8566,7 @@
   "downdev": 14.98431632492599,
   "ret1y": 22.727610139925037,
   "earnings_date": "2027-02-04",
-  "earnings_days": 55,
+  "earnings_days": 54,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -7610,7 +8582,30 @@
   "analyst_detail": "Consensus $731.47 (range $535.0\u2013$800.0) \u00b7 28 buy / 3 hold / 0 sell",
   "analyst_low": 535.0,
   "analyst_high": 800.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 17.4,
+    "ps_change": -1.3,
+    "sales_growth": 15.1,
+    "pe_change": -4.3,
+    "eps_growth": 22.7,
+    "share_effect": 3.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 57.2,
+    "ps_change": 12.2,
+    "sales_growth": 30.2,
+    "pe_change": -5.4,
+    "eps_growth": 66.1,
+    "share_effect": 7.6
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -7720,11 +8715,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MA?range=3y&interval=1d failed after 4 tries: HTTP 429 rate "
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MA?range=3y&interval=1d failed after 4 tries: HTTP 429 rate ",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/MA?modules=defaultKeyStatistics,financialData,summaryProfile,c"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -7848,7 +8845,17 @@
   "analyst_detail": "Consensus $32.00 (range $26.0\u2013$38.0) \u00b7 6 buy / 0 hold / 0 sell",
   "analyst_low": 26.0,
   "analyst_high": 38.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -40.6,
+    "ps_change": -44.1,
+    "sales_growth": 14.9,
+    "share_effect": -7.5
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -7958,10 +8965,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/PGY?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/PGY?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/PGY?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -8124,7 +9133,10 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AVEX?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AVEX?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/AVEX?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "history: could not build TTM series"
   ],
   "sources": {
    "quote": "stockanalysis",
@@ -8294,7 +9306,11 @@
    "quote: stockanalysis: https://stockanalysis.com/api/symbol/s/smegf/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: stockanalysis_alt: https://stockanalysis.com/api/symbol/e/smegf/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: nasdaq: nasdaq: no data",
-   "quote: finnhub: finnhub: no API key configured"
+   "quote: finnhub: finnhub: no API key configured",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/SMEGF?modules=defaultKeyStatistics,financialData,summaryProfil",
+   "analysts: no consensus target",
+   "history: https://data.sec.gov/api/xbrl/companyfacts/CIK0001830056.json failed after 4 tries: HTTP 404 (curl)"
   ],
   "sources": {
    "earnings_bucket": "na"
@@ -8333,7 +9349,7 @@
   "downdev": 30.791843968398773,
   "ret1y": 17.313190151163194,
   "earnings_date": "2027-01-27",
-  "earnings_days": 47,
+  "earnings_days": 46,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -8459,11 +9475,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ASML?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ASML?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ASML?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "history: missing quarterly revenue or net income"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -8499,7 +9518,7 @@
   "downdev": 24.997442193040825,
   "ret1y": 78.11775523079099,
   "earnings_date": "2027-01-21",
-  "earnings_days": 41,
+  "earnings_days": 40,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -8624,10 +9643,14 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/TSM?modules=defaultKeyStatistics,financialData,summaryProfile,",
+   "history: no us-gaap facts"
+  ],
   "sources": {
    "quote": "yahoo",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -8663,7 +9686,7 @@
   "downdev": 57.413714780129965,
   "ret1y": 34.01177047572339,
   "earnings_date": "2027-01-28",
-  "earnings_days": 48,
+  "earnings_days": 47,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -8679,7 +9702,26 @@
   "analyst_detail": "Consensus $89.73 (range $70.0\u2013$145.0) \u00b7 8 buy / 23 hold / 1 sell",
   "analyst_low": 70.0,
   "analyst_high": 145.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": 38.3,
+    "ps_change": 42.0,
+    "sales_growth": 14.1,
+    "share_effect": -14.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 24.1,
+    "ps_change": 40.9,
+    "sales_growth": 10.5,
+    "share_effect": -20.3
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -8789,11 +9831,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/INTC?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/INTC?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/INTC?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -8829,7 +9873,7 @@
   "downdev": 47.81673469659937,
   "ret1y": 106.28837241321429,
   "earnings_date": "2027-02-02",
-  "earnings_days": 53,
+  "earnings_days": 52,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -8845,7 +9889,30 @@
   "analyst_detail": "Consensus $666.61 (range $540.0\u2013$1250.0) \u00b7 28 buy / 4 hold / 0 sell",
   "analyst_low": 540.0,
   "analyst_high": 1250.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-11-13",
+    "to": "2026-11-13",
+    "price_return": 115.4,
+    "ps_change": 53.1,
+    "sales_growth": 42.4,
+    "pe_change": 6.6,
+    "eps_growth": 102.0,
+    "share_effect": -1.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-11-14",
+    "to": "2026-11-13",
+    "price_return": 345.5,
+    "ps_change": 125.8,
+    "sales_growth": 101.2,
+    "pe_change": -84.4,
+    "eps_growth": 2749.7,
+    "share_effect": -1.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -8954,10 +10021,13 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/AMD?modules=defaultKeyStatistics,financialData,summaryProfile,"
+  ],
   "sources": {
    "quote": "yahoo",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -8993,12 +10063,12 @@
   "downdev": 21.02097145281968,
   "ret1y": -8.07631227014376,
   "earnings_date": "2027-01-27",
-  "earnings_days": 47,
+  "earnings_days": 46,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
   "insider": "buy",
-  "insider_detail": "28 Form 4 filings in 90d (cluster) \u2014 latest 2026-12-08",
+  "insider_detail": "39 Form 4 filings in 90d (cluster) \u2014 latest 2026-12-11",
   "politician": null,
   "politician_detail": "No disclosures",
   "superinv": "add",
@@ -9009,7 +10079,30 @@
   "analyst_detail": "Consensus $632.89 (range $440.0\u2013$750.0) \u00b7 35 buy / 4 hold / 0 sell",
   "analyst_low": 440.0,
   "analyst_high": 750.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -9.0,
+    "ps_change": -23.1,
+    "sales_growth": 18.1,
+    "pe_change": -31.0,
+    "eps_growth": 31.9,
+    "share_effect": 0.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 17.5,
+    "ps_change": -25.5,
+    "sales_growth": 57.4,
+    "pe_change": -35.1,
+    "eps_growth": 80.9,
+    "share_effect": 0.2
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -9054,7 +10147,7 @@
     "key": "insider_activity",
     "label": "Insider activity",
     "score": 0.85,
-    "detail": "28 Form 4 filings in 90d (cluster) \u2014 latest 2026-12-08",
+    "detail": "39 Form 4 filings in 90d (cluster) \u2014 latest 2026-12-11",
     "weight": 0.1,
     "raw": {}
    },
@@ -9119,11 +10212,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/MSFT?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -9289,7 +10384,10 @@
    "quote: stockanalysis: https://stockanalysis.com/api/symbol/s/mraay/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: stockanalysis_alt: https://stockanalysis.com/api/symbol/e/mraay/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: nasdaq: nasdaq: no data",
-   "quote: finnhub: finnhub: no API key configured"
+   "quote: finnhub: finnhub: no API key configured",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/MRAAY?modules=defaultKeyStatistics,financialData,summaryProfil",
+   "analysts: no consensus target"
   ],
   "sources": {
    "earnings_bucket": "na"
@@ -9328,7 +10426,7 @@
   "downdev": 32.43578039126896,
   "ret1y": -9.359173857688496,
   "earnings_date": "2027-02-02",
-  "earnings_days": 53,
+  "earnings_days": 52,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -9344,7 +10442,30 @@
   "analyst_detail": "Consensus $476.62 (range $375.0\u2013$539.0) \u00b7 11 buy / 3 hold / 0 sell",
   "analyst_low": 375.0,
   "analyst_high": 539.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -8.6,
+    "ps_change": -23.5,
+    "sales_growth": 19.4,
+    "pe_change": -4.1,
+    "eps_growth": -4.7,
+    "share_effect": 0.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 35.1,
+    "ps_change": -7.4,
+    "sales_growth": 41.6,
+    "pe_change": 0.0,
+    "eps_growth": 35.1,
+    "share_effect": 3.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -9454,11 +10575,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ETN?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ETN?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ETN?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -9494,7 +10617,7 @@
   "downdev": 46.29261090588688,
   "ret1y": -54.15131151094733,
   "earnings_date": "2027-02-04",
-  "earnings_days": 55,
+  "earnings_days": 54,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -9620,11 +10743,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BLSH?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BLSH?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/BLSH?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "history: no us-gaap facts"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -9748,7 +10874,26 @@
   "analyst_detail": "Consensus $50.82 (range $30.0\u2013$66.0) \u00b7 12 buy / 0 hold / 0 sell",
   "analyst_low": 30.0,
   "analyst_high": 66.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -19.3,
+    "ps_change": -96.7,
+    "sales_growth": 2804.9,
+    "share_effect": -15.8
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -16.6,
+    "ps_change": -69.9,
+    "sales_growth": 375.0,
+    "share_effect": -41.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -9858,10 +11003,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/IDYA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/IDYA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/IDYA?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -10028,7 +11175,10 @@
    "quote: stockanalysis: https://stockanalysis.com/api/symbol/s/evvty/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: stockanalysis_alt: https://stockanalysis.com/api/symbol/e/evvty/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: nasdaq: nasdaq: no data",
-   "quote: finnhub: finnhub: no API key configured"
+   "quote: finnhub: finnhub: no API key configured",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/EVVTY?modules=defaultKeyStatistics,financialData,summaryProfil",
+   "analysts: no consensus target"
   ],
   "sources": {
    "earnings_bucket": "na"
@@ -10297,7 +11447,19 @@
   "analyst_detail": "Consensus $43.17 (range $28.0\u2013$70.0) \u00b7 8 buy / 3 hold / 0 sell",
   "analyst_low": 28.0,
   "analyst_high": 70.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -39.3,
+    "ps_change": -69.1,
+    "sales_growth": 86.6,
+    "pe_change": -72.9,
+    "eps_growth": 123.9,
+    "share_effect": 5.3
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -10407,10 +11569,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/FIGR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/FIGR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/FIGR?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -10463,7 +11627,30 @@
   "analyst_detail": "Consensus $2,141.67 (range $1600.0\u2013$2600.0) \u00b7 10 buy / 2 hold / 0 sell",
   "analyst_low": 1600.0,
   "analyst_high": 2600.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -27.9,
+    "ps_change": -49.5,
+    "sales_growth": 42.8,
+    "pe_change": -24.5,
+    "eps_growth": -4.5,
+    "share_effect": -0.0
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": -9.9,
+    "ps_change": -63.5,
+    "sales_growth": 149.5,
+    "pe_change": -48.8,
+    "eps_growth": 75.8,
+    "share_effect": -1.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -10573,10 +11760,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MELI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MELI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/MELI?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -10613,7 +11802,7 @@
   "downdev": 43.59359126034473,
   "ret1y": -11.951898167396935,
   "earnings_date": "2027-01-27",
-  "earnings_days": 47,
+  "earnings_days": 46,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -10625,11 +11814,34 @@
   "superinv_detail": "Arnold Van Den Berg - Century Management (Q3 2026): International Business Machines \u00b7 Add 6.90% \u00b7 Change to portfolio: 0.12%",
   "weight_pct": 1.3514,
   "analyst_target": 283.9,
-  "analyst_upside": 2.851139368909178,
+  "analyst_upside": 3.1238648746821527,
   "analyst_detail": "Consensus $283.90 (range $243.0\u2013$345.0) \u00b7 13 buy / 7 hold / 0 sell",
   "analyst_low": 243.0,
   "analyst_high": 345.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -11.4,
+    "ps_change": -15.9,
+    "sales_growth": 5.9,
+    "pe_change": -43.2,
+    "eps_growth": 56.1,
+    "share_effect": -0.5
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 67.1,
+    "ps_change": 52.0,
+    "sales_growth": 13.5,
+    "pe_change": -76.0,
+    "eps_growth": 596.1,
+    "share_effect": -3.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -10739,11 +11951,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/IBM?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/IBM?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/IBM?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -10905,10 +12119,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/JD?range=3y&interval=1d failed after 4 tries: HTTP 429 rate "
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/JD?range=3y&interval=1d failed after 4 tries: HTTP 429 rate ",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/JD?modules=defaultKeyStatistics,financialData,summaryProfile,c",
+   "history: missing quarterly revenue or net income"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -10945,7 +12162,7 @@
   "downdev": 14.030192182221658,
   "ret1y": 31.826973260062008,
   "earnings_date": "2027-02-04",
-  "earnings_days": 55,
+  "earnings_days": 54,
   "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
@@ -11071,11 +12288,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/V?range=3y&interval=1d failed after 4 tries: HTTP 429 rate l"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/V?range=3y&interval=1d failed after 4 tries: HTTP 429 rate l",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/V?modules=defaultKeyStatistics,financialData,summaryProfile,ca",
+   "history: no overlapping price/fundamental data"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -11127,7 +12347,30 @@
   "analyst_detail": "Consensus $537.53 (range $513.0\u2013$572.0) \u00b7 16 buy / 0 hold / 0 sell",
   "analyst_low": 513.0,
   "analyst_high": 572.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -7.6,
+    "ps_change": -16.6,
+    "sales_growth": 6.1,
+    "pe_change": -24.1,
+    "eps_growth": 21.8,
+    "share_effect": 4.4
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 7.8,
+    "ps_change": -21.9,
+    "sales_growth": 26.5,
+    "pe_change": -47.8,
+    "eps_growth": 106.4,
+    "share_effect": 9.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -11237,10 +12480,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/SPGI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/SPGI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/SPGI?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  }
