@@ -12,10 +12,10 @@
   "pct_from_low": 26.19850093063032,
   "pos52": 61.1052446321718,
   "currency": "USD",
-  "pe_ltm": 34.92447374073645,
+  "pe_ltm": 34.34462668210377,
   "pe_fwd": null,
-  "ev_ebitda": 18.21989058911968,
-  "ps_ratio": 3.783642164919852,
+  "ev_ebitda": 17.91085050125917,
+  "ps_ratio": 3.720822785119483,
   "revenue": 716924000000.0,
   "pe_mean_2y": 35.53,
   "ps_mean_2y": 3.83,
@@ -26,7 +26,7 @@
   "roic_trend": null,
   "debt_equity": 0.1597022368725141,
   "fcf_margin": 1.9405125229452493,
-  "market_cap": 2712583875443.0,
+  "market_cap": 2667547154399.0,
   "beta": 1.4686774770146247,
   "vol30": 39.01395911164977,
   "downdev": 18.64501911742515,
@@ -48,12 +48,46 @@
   "analyst_detail": "Consensus $325.68 (range $230.0\u2013$390.0) \u00b7 42 buy / 2 hold / 0 sell",
   "analyst_low": 230.0,
   "analyst_high": 390.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": 12.7,
+    "ps_change": -1.5,
+    "sales_growth": 15.4,
+    "pe_change": -39.5,
+    "eps_growth": 86.3,
+    "share_effect": -0.9
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": 67.3,
+    "ps_change": 20.5,
+    "sales_growth": 43.7,
+    "pe_change": -70.9,
+    "eps_growth": 474.2,
+    "share_effect": -3.4
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 48.6,
+    "ps_change": -5.6,
+    "sales_growth": 66.9,
+    "pe_change": -69.3,
+    "eps_growth": 384.1,
+    "share_effect": -5.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5397,
+  "score": 0.5429,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -76,8 +110,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.35894110141103686,
-    "detail": "LTM P/E 34.9 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.37274698375943394,
+    "detail": "LTM P/E 34.3 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -158,11 +192,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/AMZN?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -170,20 +206,20 @@
   "name": "Capri Holdings Ltd",
   "type": "equity",
   "sector": "Consumer Discretionary",
-  "price": 14.47,
-  "change_pct": -7.303010890454829,
+  "price": 14.44,
+  "change_pct": -0.20732550103663536,
   "high52": 26.17,
   "low52": 12.71,
-  "pct_from_high": -44.70768055024838,
-  "pct_from_low": 13.847364280094412,
-  "pos52": 13.075780089153044,
+  "pct_from_high": -44.82231562858235,
+  "pct_from_low": 13.611329661683701,
+  "pos52": 12.852897473997018,
   "currency": "USD",
-  "pe_ltm": 10.91961299270073,
+  "pe_ltm": 10.878122233576642,
   "pe_fwd": null,
-  "ev_ebitda": 11.93046513888889,
-  "ps_ratio": 0.4306237708693149,
+  "ev_ebitda": 11.890991291666667,
+  "ps_ratio": 0.4289875492227979,
   "revenue": 3474000000.0,
-  "pe_mean_2y": 10.31,
+  "pe_mean_2y": 10.29,
   "ps_mean_2y": 0.61,
   "invested_capital": 371480000.0,
   "excess_cash": 65520000.0,
@@ -192,11 +228,11 @@
   "roic_trend": null,
   "debt_equity": 4.4625,
   "fcf_margin": 2.33160621761658,
-  "market_cap": 1495986980.0,
-  "beta": 1.4721344201549085,
-  "vol30": 59.06324542420304,
-  "downdev": 32.442441241742806,
-  "ret1y": -44.41029581252401,
+  "market_cap": 1490302746.0,
+  "beta": -0.09214720430054331,
+  "vol30": 59.028962221489145,
+  "downdev": 32.445139114422275,
+  "ret1y": -44.39738159414709,
   "earnings_date": "2027-02-02",
   "earnings_days": 48,
   "earnings_confirmed": true,
@@ -210,16 +246,48 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 20.55,
-  "analyst_upside": 42.01796821008984,
+  "analyst_upside": 42.31301939058173,
   "analyst_detail": "Consensus $20.55 (range $13.0\u2013$25.0) \u00b7 4 buy / 7 hold / 1 sell",
   "analyst_low": 13.0,
   "analyst_high": 25.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -43.8,
+    "ps_change": -46.1,
+    "sales_growth": -3.9,
+    "share_effect": 8.5
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": -70.7,
+    "ps_change": -56.7,
+    "sales_growth": -36.5,
+    "pe_change": -12.3,
+    "eps_growth": -66.6,
+    "share_effect": 6.6
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": -76.5,
+    "ps_change": -75.9,
+    "sales_growth": -30.3,
+    "pe_change": -34.2,
+    "eps_growth": -64.3,
+    "share_effect": 39.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.7058,
+  "score": 0.7067,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -234,15 +302,15 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.8692421991084696,
-    "detail": "+13.8% above 52-wk low, -44.7% from high \u2014 13th percentile of range",
+    "score": 0.8714710252600298,
+    "detail": "+13.6% above 52-wk low, -44.8% from high \u2014 13th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.9304854049356969,
+    "score": 0.9314732801529371,
     "detail": "LTM P/E 10.9 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
@@ -324,11 +392,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CPRI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CPRI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CPRI?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -336,21 +406,21 @@
   "name": "Gemini Space Station, Inc.",
   "type": "equity",
   "sector": "Finance",
-  "price": 1.07,
-  "change_pct": -3.6036036036036063,
+  "price": 1.0,
+  "change_pct": -6.54205607476636,
   "high52": 12.11,
-  "low52": 1.07,
-  "pct_from_high": -91.16432700247728,
+  "low52": 1.0,
+  "pct_from_high": -91.74236168455822,
   "pct_from_low": 0.0,
   "pos52": 0.0,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
   "ev_ebitda": null,
-  "ps_ratio": 1.277415542210586,
+  "ps_ratio": 1.1995711657115655,
   "revenue": 109238000.0,
   "pe_mean_2y": null,
-  "ps_mean_2y": 4.45,
+  "ps_mean_2y": 4.44,
   "invested_capital": 634613760.0,
   "excess_cash": 365309240.0,
   "roic_detail": "NOPAT $-0.33B (op income $-0.42B \u00d7 79% after tax) \u00f7 invested capital $0.63B (debt $0.46B + equity $0.54B \u2212 excess cash $0.37B; operating cash held back at 2% of revenue = $0.00B)",
@@ -358,11 +428,11 @@
   "roic_trend": null,
   "debt_equity": 0.8487204944598824,
   "fcf_margin": -352.6858785404346,
-  "market_cap": 139542319.0,
-  "beta": 2.9450216919629892,
-  "vol30": 111.64152258925321,
-  "downdev": 53.62802872012069,
-  "ret1y": -91.90620272314675,
+  "market_cap": 131038755.0,
+  "beta": -0.415255026784387,
+  "vol30": 111.075613529087,
+  "downdev": 52.823802215722694,
+  "ret1y": -91.3904433921653,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -376,11 +446,21 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 4.38,
-  "analyst_upside": 309.3457943925233,
+  "analyst_upside": 338.0,
   "analyst_detail": "Consensus $4.38 (range $1.75\u2013$6.0) \u00b7 3 buy / 4 hold / 2 sell",
   "analyst_low": 1.75,
   "analyst_high": 6.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -91.7,
+    "ps_change": -93.2,
+    "sales_growth": 30.2,
+    "share_effect": -6.3
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -401,7 +481,7 @@
     "key": "position_52wk",
     "label": "52-week position",
     "score": 1.0,
-    "detail": "+0.0% above 52-wk low, -91.2% from high \u2014 0th percentile of range",
+    "detail": "+0.0% above 52-wk low, -91.7% from high \u2014 0th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
@@ -490,10 +570,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/GEMI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/GEMI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/GEMI?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -502,13 +584,13 @@
   "name": "Scholar Rock Holding Corp",
   "type": "equity",
   "sector": "Health Care",
-  "price": 45.96,
-  "change_pct": -3.3844860206012175,
+  "price": 45.45,
+  "change_pct": -1.1096605744125283,
   "high52": 60.04,
   "low52": 39.6,
-  "pct_from_high": -23.451032644903393,
-  "pct_from_low": 16.06060606060606,
-  "pos52": 31.115459882583167,
+  "pct_from_high": -24.300466355762822,
+  "pct_from_low": 14.772727272727277,
+  "pos52": 28.620352250489244,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
@@ -516,7 +598,7 @@
   "ps_ratio": null,
   "revenue": null,
   "pe_mean_2y": null,
-  "ps_mean_2y": 65.25,
+  "ps_mean_2y": 65.26,
   "invested_capital": null,
   "excess_cash": null,
   "roic_detail": null,
@@ -524,11 +606,11 @@
   "roic_trend": null,
   "debt_equity": 0.40616649286319495,
   "fcf_margin": null,
-  "market_cap": 5601225585.0,
-  "beta": 1.0567561887062424,
-  "vol30": 62.81441951914459,
-  "downdev": 26.718993662035327,
-  "ret1y": -1.9415404309792939,
+  "market_cap": 5545103525.0,
+  "beta": 0.29166801518162305,
+  "vol30": 62.59955857597262,
+  "downdev": 26.714143650537558,
+  "ret1y": 0.46419098143235527,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -542,16 +624,44 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 70.69,
-  "analyst_upside": 53.80765883376849,
+  "analyst_upside": 55.53355335533552,
   "analyst_detail": "Consensus $70.69 (range $58.0\u2013$84.0) \u00b7 12 buy / 2 hold / 0 sell",
   "analyst_low": 58.0,
   "analyst_high": 84.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 2.5,
+    "ps_change": 2.6,
+    "sales_growth": 0.0,
+    "share_effect": -0.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 139.5,
+    "ps_change": 139.5,
+    "sales_growth": 0.0,
+    "share_effect": 0.0
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 80.9,
+    "ps_change": -31.4,
+    "sales_growth": 169.4,
+    "share_effect": -2.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6819,
+  "score": 0.6944,
   "score_partial": true,
   "score_n": "3 of 6",
   "score_parts": [
@@ -566,8 +676,8 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.6888454011741683,
-    "detail": "+16.1% above 52-wk low, -23.5% from high \u2014 31th percentile of range",
+    "score": 0.7137964774951076,
+    "detail": "+14.8% above 52-wk low, -24.3% from high \u2014 29th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
@@ -656,10 +766,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/SRRK?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/SRRK?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/SRRK?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -676,10 +788,10 @@
   "pct_from_low": 2.435241197456185,
   "pos52": 2.869851328296374,
   "currency": "USD",
-  "pe_ltm": 10.809716129032259,
+  "pe_ltm": 10.770141093969144,
   "pe_fwd": null,
-  "ev_ebitda": 8.052107937841242,
-  "ps_ratio": 3.24259649122807,
+  "ev_ebitda": 8.022480680386392,
+  "ps_ratio": 3.2307251461988304,
   "revenue": 23769000000.0,
   "pe_mean_2y": 21.51,
   "ps_mean_2y": 6.02,
@@ -690,7 +802,7 @@
   "roic_trend": null,
   "debt_equity": 0.5342854684676933,
   "fcf_margin": 39.31591568850183,
-  "market_cap": 77073276000.0,
+  "market_cap": 76791106000.0,
   "beta": 1.1203726101514526,
   "vol30": 35.31451196579605,
   "downdev": 26.950332213558447,
@@ -712,12 +824,46 @@
   "analyst_detail": "Consensus $219.61 (range $175.0\u2013$281.0) \u00b7 4 buy / 16 hold / 6 sell",
   "analyst_low": 175.0,
   "analyst_high": 281.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": -43.6,
+    "ps_change": -53.1,
+    "sales_growth": 12.1,
+    "pe_change": -49.2,
+    "eps_growth": 11.0,
+    "share_effect": 7.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": -66.1,
+    "ps_change": -78.7,
+    "sales_growth": 37.1,
+    "pe_change": -79.4,
+    "eps_growth": 64.6,
+    "share_effect": 16.1
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": -65.0,
+    "ps_change": -83.1,
+    "sales_growth": 70.6,
+    "pe_change": -76.7,
+    "eps_growth": 49.9,
+    "share_effect": 21.4
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.8757,
+  "score": 0.8759,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -740,7 +886,7 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.9331019969278034,
+    "score": 0.9340442596674013,
     "detail": "LTM P/E 10.8 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
@@ -822,10 +968,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ADBE?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ADBE?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ADBE?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -914,10 +1062,10 @@
   "pct_from_low": 26.187050359712234,
   "pos52": 33.5483870967742,
   "currency": "USD",
-  "pe_ltm": 72.22163872550377,
+  "pe_ltm": 74.08972444192683,
   "pe_fwd": null,
-  "ev_ebitda": 50.18113830427041,
-  "ps_ratio": 26.14299649640772,
+  "ev_ebitda": 51.44216023363204,
+  "ps_ratio": 26.819211536681955,
   "revenue": 63887000000.0,
   "pe_mean_2y": 119.97,
   "ps_mean_2y": 24.7,
@@ -928,7 +1076,7 @@
   "roic_trend": null,
   "debt_equity": 0.8012596565467697,
   "fcf_margin": 52.64920875921549,
-  "market_cap": 1670197617166.0,
+  "market_cap": 1713398967444.0,
   "beta": -0.05165134681229293,
   "vol30": 78.6054206382634,
   "downdev": 38.10191446990474,
@@ -950,7 +1098,30 @@
   "analyst_detail": "Consensus $487.89 (range $350.0\u2013$690.0) \u00b7 27 buy / 2 hold / 0 sell",
   "analyst_low": 350.0,
   "analyst_high": 690.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-11",
+    "to": "2026-12-11",
+    "price_return": -13.7,
+    "ps_change": -41.2,
+    "sales_growth": 47.7,
+    "pe_change": -67.4,
+    "eps_growth": 164.7,
+    "share_effect": -0.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-12",
+    "to": "2026-12-11",
+    "price_return": 227.1,
+    "ps_change": 50.5,
+    "sales_growth": 148.8,
+    "pe_change": 50.7,
+    "eps_growth": 117.1,
+    "share_effect": -12.6
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -979,7 +1150,7 @@
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
     "score": 0.0,
-    "detail": "LTM P/E 72.2 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "detail": "LTM P/E 74.1 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -1059,9 +1230,12 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/AVGO?modules=defaultKeyStatistics,financialData,summaryProfile"
+  ],
   "sources": {
    "quote": "yahoo",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -1078,10 +1252,10 @@
   "pct_from_low": 0.23805829211153506,
   "pos52": 0.4356287528828506,
   "currency": "USD",
-  "pe_ltm": 24.407547855035183,
+  "pe_ltm": 24.221514715896195,
   "pe_fwd": null,
-  "ev_ebitda": 20.9465596803729,
-  "ps_ratio": 8.008086665541311,
+  "ev_ebitda": 20.78283069751956,
+  "ps_ratio": 7.94704941961493,
   "revenue": 402836000000.0,
   "pe_mean_2y": 25.08,
   "ps_mean_2y": 8.68,
@@ -1092,7 +1266,7 @@
   "roic_trend": null,
   "debt_equity": 0.11208987032376916,
   "fcf_margin": 14.578637460405725,
-  "market_cap": 3225945600000.0,
+  "market_cap": 3201357600000.0,
   "beta": -0.012332350956929961,
   "vol30": 44.21090545717084,
   "downdev": 24.64597214845234,
@@ -1114,12 +1288,35 @@
   "analyst_detail": "Consensus $396.49 (range $300.0\u2013$490.0) \u00b7 31 buy / 5 hold / 0 sell",
   "analyst_low": 300.0,
   "analyst_high": 490.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-11-20",
+    "to": "2026-11-20",
+    "price_return": -8.5,
+    "ps_change": -23.9,
+    "sales_growth": 21.8,
+    "pe_change": -51.3,
+    "eps_growth": 87.9,
+    "share_effect": -1.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-11-21",
+    "to": "2026-11-20",
+    "price_return": 93.4,
+    "ps_change": 18.9,
+    "sales_growth": 58.4,
+    "pe_change": -46.6,
+    "eps_growth": 261.8,
+    "share_effect": 2.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.8685,
+  "score": 0.8695,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -1142,8 +1339,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.6093440986896386,
-    "detail": "LTM P/E 24.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.6137734591453288,
+    "detail": "LTM P/E 24.2 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -1223,10 +1420,13 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/GOOGL?modules=defaultKeyStatistics,financialData,summaryProfil"
+  ],
   "sources": {
    "quote": "yahoo",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -1234,21 +1434,21 @@
   "name": "Virtu Financial, Inc.",
   "type": "equity",
   "sector": "Finance",
-  "price": 49.65,
-  "change_pct": -10.556656458295802,
+  "price": 50.46,
+  "change_pct": 1.631419939577044,
   "high52": 67.93,
   "low52": 32.53,
-  "pct_from_high": -26.91005446783454,
-  "pct_from_low": 52.62834306793728,
-  "pos52": 48.36158192090394,
+  "pct_from_high": -25.717650522596795,
+  "pct_from_low": 55.11835229019366,
+  "pos52": 50.64971751412428,
   "currency": "USD",
-  "pe_ltm": 16.461077826719134,
+  "pe_ltm": 16.706419168120316,
   "pe_fwd": null,
-  "ev_ebitda": 7.462253927191457,
-  "ps_ratio": 2.70344944738624,
+  "ev_ebitda": 7.556983280531106,
+  "ps_ratio": 2.7437425509614766,
   "revenue": 2851811000.0,
   "pe_mean_2y": 10.37,
-  "ps_mean_2y": 6.64,
+  "ps_mean_2y": 6.63,
   "invested_capital": 2981429220.0,
   "excess_cash": 2058333780.0,
   "roic_detail": "NOPAT $0.86B (op income $1.09B \u00d7 79% after tax) \u00f7 invested capital $2.98B (debt $3.46B + equity $1.58B \u2212 excess cash $2.06B; operating cash held back at 2% of revenue = $0.06B)",
@@ -1256,11 +1456,11 @@
   "roic_trend": null,
   "debt_equity": 2.185129171277632,
   "fcf_margin": 41.73540953450281,
-  "market_cap": 7709726872.0,
-  "beta": 0.5981969990115553,
-  "vol30": 59.0075040358178,
-  "downdev": 27.641312070013164,
-  "ret1y": 47.28567190744586,
+  "market_cap": 7824635188.0,
+  "beta": 0.0019312867858315768,
+  "vol30": 59.19864232114036,
+  "downdev": 27.726036672386652,
+  "ret1y": 51.168364289994,
   "earnings_date": "2027-02-04",
   "earnings_days": 50,
   "earnings_confirmed": true,
@@ -1274,16 +1474,50 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 73.4,
-  "analyst_upside": 47.83484390735148,
+  "analyst_upside": 45.46175188267936,
   "analyst_detail": "Consensus $73.40 (range $56.0\u2013$88.0) \u00b7 3 buy / 0 hold / 1 sell",
   "analyst_low": 56.0,
   "analyst_high": 88.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 49.1,
+    "ps_change": 32.7,
+    "sales_growth": 17.2,
+    "pe_change": 7.0,
+    "eps_growth": 39.2,
+    "share_effect": -4.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 144.0,
+    "ps_change": 54.2,
+    "sales_growth": 49.9,
+    "pe_change": -27.7,
+    "eps_growth": 237.5,
+    "share_effect": 5.6
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 75.6,
+    "ps_change": 16.2,
+    "sales_growth": 14.6,
+    "pe_change": 15.5,
+    "eps_growth": 51.9,
+    "share_effect": 31.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6992,
+  "score": 0.6908,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -1298,16 +1532,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.5163841807909606,
-    "detail": "+52.6% above 52-wk low, -26.9% from high \u2014 48th percentile of range",
+    "score": 0.4935028248587572,
+    "detail": "+55.1% above 52-wk low, -25.7% from high \u2014 51th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.7985457660304969,
-    "detail": "LTM P/E 16.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.7927043055209448,
+    "detail": "LTM P/E 16.7 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -1388,11 +1622,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/VIRT?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/VIRT?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/VIRT?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -1408,10 +1644,10 @@
   "pct_from_low": 10.342146189735615,
   "pos52": 16.552582451773493,
   "currency": "USD",
-  "pe_ltm": 19.243287001691066,
+  "pe_ltm": 19.29030068181665,
   "pe_fwd": null,
-  "ev_ebitda": 12.729623870472372,
-  "ps_ratio": 6.121078931098029,
+  "ev_ebitda": 12.766524414401266,
+  "ps_ratio": 6.136033468067976,
   "revenue": 4666209000.0,
   "pe_mean_2y": 27.33,
   "ps_mean_2y": 9.01,
@@ -1422,7 +1658,7 @@
   "roic_trend": null,
   "debt_equity": 0.0,
   "fcf_margin": 33.29668688222066,
-  "market_cap": 28562233598.0,
+  "market_cap": 28632014593.0,
   "beta": 0.0656921786416926,
   "vol30": 40.88396722125888,
   "downdev": 22.63051028902298,
@@ -1444,12 +1680,35 @@
   "analyst_detail": "Consensus $36.29 (range $23.0\u2013$45.0) \u00b7 5 buy / 1 hold / 1 sell",
   "analyst_low": 23.0,
   "analyst_high": 45.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-04",
+    "to": "2026-12-04",
+    "price_return": -26.9,
+    "ps_change": -30.6,
+    "sales_growth": 1.6,
+    "pe_change": -30.6,
+    "eps_growth": 5.4,
+    "share_effect": 3.7
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-05",
+    "to": "2026-12-04",
+    "price_return": -41.8,
+    "ps_change": -54.3,
+    "sales_growth": 24.0,
+    "pe_change": -57.6,
+    "eps_growth": 37.3,
+    "share_effect": 2.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.8366,
+  "score": 0.8363,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -1472,8 +1731,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.732302690435927,
-    "detail": "LTM P/E 19.2 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.7311833170996036,
+    "detail": "LTM P/E 19.3 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -1553,9 +1812,12 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CPRT?modules=defaultKeyStatistics,financialData,summaryProfile"
+  ],
   "sources": {
    "quote": "yahoo",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -1564,18 +1826,18 @@
   "name": "GENUINE PARTS CO",
   "type": "equity",
   "sector": "Consumer Discretionary",
-  "price": 113.65,
-  "change_pct": -3.833135894398376,
+  "price": 112.1,
+  "change_pct": -1.3638363396392532,
   "high52": 149.26,
   "low52": 92.47,
-  "pct_from_high": -23.85769797668497,
-  "pct_from_low": 22.904725857034723,
-  "pos52": 37.295298468040166,
+  "pct_from_high": -24.896154361516814,
+  "pct_from_low": 21.22850654266248,
+  "pos52": 34.56594470857545,
   "currency": "USD",
-  "pe_ltm": 237.57589600424598,
+  "pe_ltm": 234.91037975585715,
   "pe_fwd": null,
-  "ev_ebitda": 13.335464858935298,
-  "ps_ratio": 0.6447264014640902,
+  "ev_ebitda": 13.218176196424306,
+  "ps_ratio": 0.6374928027372352,
   "revenue": 24300141000.0,
   "pe_mean_2y": 18.06,
   "ps_mean_2y": 0.71,
@@ -1586,11 +1848,11 @@
   "roic_trend": null,
   "debt_equity": 1.0842778111011304,
   "fcf_margin": 4.233868437224294,
-  "market_cap": 15666942462.0,
-  "beta": 0.6593800639270573,
-  "vol30": 26.273950618314558,
-  "downdev": 23.944485916023933,
-  "ret1y": -13.606993538578493,
+  "market_cap": 15491164993.0,
+  "beta": 0.024546795751830334,
+  "vol30": 26.450369296518435,
+  "downdev": 23.855107141809928,
+  "ret1y": -15.017815177014636,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -1604,16 +1866,50 @@
   "superinv_detail": "Seth Klarman - Baupost Group (Q3 2026): Genuine Parts \u00b7 Add 10.01% \u00b7 Change to portfolio: 0.70%",
   "weight_pct": 1.3514,
   "analyst_target": 138.88,
-  "analyst_upside": 22.19973603167619,
+  "analyst_upside": 23.889384478144514,
   "analyst_detail": "Consensus $138.88 (range $122.0\u2013$157.0) \u00b7 4 buy / 4 hold / 0 sell",
   "analyst_low": 122.0,
   "analyst_high": 157.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -13.4,
+    "ps_change": -18.5,
+    "sales_growth": 5.5,
+    "pe_change": -10.6,
+    "eps_growth": -3.2,
+    "share_effect": 0.7
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": -19.0,
+    "ps_change": -27.9,
+    "sales_growth": 10.4,
+    "pe_change": 20.3,
+    "eps_growth": -32.7,
+    "share_effect": 1.8
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": -15.9,
+    "ps_change": -42.0,
+    "sales_growth": 39.7,
+    "pe_change": -23.9,
+    "eps_growth": 10.5,
+    "share_effect": 3.8
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.481,
+  "score": 0.4894,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -1628,8 +1924,8 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.6270470153195984,
-    "detail": "+22.9% above 52-wk low, -23.9% from high \u2014 37th percentile of range",
+    "score": 0.6543405529142454,
+    "detail": "+21.2% above 52-wk low, -24.9% from high \u2014 35th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
@@ -1637,7 +1933,7 @@
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
     "score": 0.0,
-    "detail": "LTM P/E 237.6 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "detail": "LTM P/E 234.9 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -1718,10 +2014,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/GPC?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/GPC?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/GPC?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -1730,18 +2028,18 @@
   "name": "Scorpio Tankers Inc.",
   "type": "equity",
   "sector": "Consumer Discretionary",
-  "price": 71.66,
-  "change_pct": -1.0904071773637078,
+  "price": 72.42,
+  "change_pct": 1.0605637733742745,
   "high52": 95.07,
   "low52": 49.51,
-  "pct_from_high": -24.623961291679812,
-  "pct_from_low": 44.738436679458694,
-  "pos52": 48.61720807726076,
+  "pct_from_high": -23.824550331334798,
+  "pct_from_low": 46.27348010502929,
+  "pos52": 50.28533801580335,
   "currency": "USD",
-  "pe_ltm": 10.772262800181242,
+  "pe_ltm": 10.891035830051235,
   "pe_fwd": null,
-  "ev_ebitda": 6.556000604557033,
-  "ps_ratio": 3.9530131504057673,
+  "ev_ebitda": 6.631372285483627,
+  "ps_ratio": 3.9965983615818006,
   "revenue": 938222000.0,
   "pe_mean_2y": null,
   "ps_mean_2y": null,
@@ -1752,11 +2050,11 @@
   "roic_trend": null,
   "debt_equity": 0.18758467495134415,
   "fcf_margin": 57.82703880318304,
-  "market_cap": 3708803904.0,
-  "beta": 0.4181161169834782,
-  "vol30": 34.98901137552507,
+  "market_cap": 3749696508.0,
+  "beta": -0.08387827192419871,
+  "vol30": 35.07410610824096,
   "downdev": 23.331407543381154,
-  "ret1y": 37.83419888440083,
+  "ret1y": 39.055299539170505,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -1770,7 +2068,7 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 103.5,
-  "analyst_upside": 44.432040189785106,
+  "analyst_upside": 42.91632145816073,
   "analyst_detail": "Consensus $103.50 (range $79.0\u2013$130.0) \u00b7 4 buy / 1 hold / 1 sell",
   "analyst_low": 79.0,
   "analyst_high": 130.0,
@@ -1779,7 +2077,7 @@
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6206,
+  "score": 0.6148,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -1794,16 +2092,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.5138279192273923,
-    "detail": "+44.7% above 52-wk low, -24.6% from high \u2014 49th percentile of range",
+    "score": 0.4971466198419665,
+    "detail": "+46.3% above 52-wk low, -23.8% from high \u2014 50th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.9339937428528275,
-    "detail": "LTM P/E 10.8 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.9311658135702087,
+    "detail": "LTM P/E 10.9 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -1884,10 +2182,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/STNG?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/STNG?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/STNG?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "history: no us-gaap facts"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -1896,13 +2197,13 @@
   "name": "Avantis International Small Cap Value ETF",
   "type": "etf",
   "sector": null,
-  "price": 98.35,
-  "change_pct": -0.5561172901921247,
+  "price": 96.69,
+  "change_pct": -1.6878495170310082,
   "high52": 113.75,
   "low52": 91.62,
-  "pct_from_high": -13.538461538461544,
-  "pct_from_low": 7.345557738485035,
-  "pos52": 30.411206507004028,
+  "pct_from_high": -14.997802197802198,
+  "pct_from_low": 5.533726260641774,
+  "pos52": 22.910076818797986,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
@@ -1919,10 +2220,10 @@
   "debt_equity": null,
   "fcf_margin": null,
   "market_cap": null,
-  "beta": 0.7492338044943743,
-  "vol30": 23.490594267788964,
-  "downdev": 12.570538877239223,
-  "ret1y": 5.041119299369856,
+  "beta": 0.026937380818258236,
+  "vol30": 23.843428504165775,
+  "downdev": 12.56408391808767,
+  "ret1y": 2.9602811202214863,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -1968,13 +2269,13 @@
   "name": "Avantis U.S. Small Cap Value ETF",
   "type": "etf",
   "sector": null,
-  "price": 108.24,
-  "change_pct": -2.107262367730848,
+  "price": 107.54,
+  "change_pct": -0.6467110125646607,
   "high52": 128.74,
   "low52": 101.98,
-  "pct_from_high": -15.923566878980902,
-  "pct_from_low": 6.1384585212786735,
-  "pos52": 23.393124065769765,
+  "pct_from_high": -16.467298430946094,
+  "pct_from_low": 5.45204942145519,
+  "pos52": 20.777279521674146,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
@@ -1991,10 +2292,10 @@
   "debt_equity": null,
   "fcf_margin": null,
   "market_cap": null,
-  "beta": 0.9757955780392589,
-  "vol30": 21.57362843468218,
-  "downdev": 9.589212689455524,
-  "ret1y": 2.9778327466463583,
+  "beta": -0.041501068069726435,
+  "vol30": 21.53215673340842,
+  "downdev": 9.53412206132922,
+  "ret1y": 2.3800456968773753,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -2040,13 +2341,13 @@
   "name": "Vanguard Total International Stock ETF",
   "type": "etf",
   "sector": null,
-  "price": 76.59,
-  "change_pct": -1.072074399380003,
+  "price": 76.35,
+  "change_pct": -0.3133568350959774,
   "high52": 88.41,
   "low52": 74.63,
-  "pct_from_high": -13.369528333898872,
-  "pct_from_low": 2.626289695832786,
-  "pos52": 14.22351233671994,
+  "pct_from_high": -13.640990838140485,
+  "pct_from_low": 2.304703202465495,
+  "pos52": 12.481857764876624,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
@@ -2063,10 +2364,10 @@
   "debt_equity": null,
   "fcf_margin": null,
   "market_cap": null,
-  "beta": 0.7742633078675488,
-  "vol30": 25.879159057826833,
-  "downdev": 13.102026360937117,
-  "ret1y": 1.2961248512101564,
+  "beta": -0.01830298550297654,
+  "vol30": 25.875126091349536,
+  "downdev": 13.076028209946234,
+  "ret1y": 0.632661130881762,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -2112,13 +2413,13 @@
   "name": "BERKSHIRE HATHAWAY INC",
   "type": "equity",
   "sector": null,
-  "price": 554.25,
-  "change_pct": -1.2700844347857059,
+  "price": 555.03,
+  "change_pct": 0.14073071718538072,
   "high52": 592.94,
   "low52": 465.4,
-  "pct_from_high": -6.525112153000312,
-  "pct_from_low": 19.091104426299964,
-  "pos52": 69.66441900580207,
+  "pct_from_high": -6.393564272944999,
+  "pct_from_low": 19.258702191663087,
+  "pos52": 70.27599184569542,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
@@ -2135,10 +2436,10 @@
   "debt_equity": null,
   "fcf_margin": null,
   "market_cap": null,
-  "beta": 0.553980316982175,
-  "vol30": 17.516149504825478,
+  "beta": 0.03436673569453686,
+  "vol30": 17.513666065962397,
   "downdev": 10.239066057056693,
-  "ret1y": 10.956518257527236,
+  "ret1y": 9.607409455349725,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -2161,7 +2462,7 @@
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5642,
+  "score": 0.5611,
   "score_partial": true,
   "score_n": "3 of 6",
   "score_parts": [
@@ -2176,8 +2477,8 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.3033558099419793,
-    "detail": "+19.1% above 52-wk low, -6.5% from high \u2014 70th percentile of range",
+    "score": 0.2972400815430458,
+    "detail": "+19.3% above 52-wk low, -6.4% from high \u2014 70th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
@@ -2266,7 +2567,11 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BRK-B?range=3y&interval=1d failed after 4 tries: HTTP 429 ra"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BRK-B?range=3y&interval=1d failed after 4 tries: HTTP 429 ra",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/BRK-B?modules=defaultKeyStatistics,financialData,summaryProfil",
+   "analysts: no consensus target",
+   "history: no overlapping price/fundamental data"
   ],
   "sources": {
    "quote": "stockanalysis",
@@ -2348,13 +2653,13 @@
   "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
   "type": "etf",
   "sector": null,
-  "price": 22.7,
-  "change_pct": -0.35118525021949887,
+  "price": 22.75,
+  "change_pct": 0.2202643171806199,
   "high52": 26.81,
   "low52": 19.53,
-  "pct_from_high": -15.330100708690786,
-  "pct_from_low": 16.23143881208396,
-  "pos52": 43.54395604395604,
+  "pct_from_high": -15.143603133159264,
+  "pct_from_low": 16.487455197132608,
+  "pos52": 44.230769230769226,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
@@ -2371,10 +2676,10 @@
   "debt_equity": null,
   "fcf_margin": null,
   "market_cap": null,
-  "beta": 0.15819360017860112,
-  "vol30": 15.314584183290858,
-  "downdev": 22.50915301365598,
-  "ret1y": 0.6651884700665134,
+  "beta": 0.11883571987843837,
+  "vol30": 15.397219311875407,
+  "downdev": 22.57109779855892,
+  "ret1y": 1.0661928031985735,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -2420,21 +2725,21 @@
   "name": "FAIR ISAAC CORP",
   "type": "equity",
   "sector": "Consumer Discretionary",
-  "price": 609.96,
-  "change_pct": -2.140221402214009,
-  "high52": 1807.73,
+  "price": 634.55,
+  "change_pct": 4.031411895862011,
+  "high52": 1792.13,
   "low52": 592.47,
-  "pct_from_high": -66.25823546657963,
-  "pct_from_low": 2.9520482049724053,
-  "pos52": 1.4391981962707576,
+  "pct_from_high": -64.59241238079827,
+  "pct_from_low": 7.1024693233412535,
+  "pos52": 3.5076605038094066,
   "currency": "USD",
-  "pe_ltm": 15.612280008671002,
+  "pe_ltm": 16.368964347093957,
   "pe_fwd": null,
-  "ev_ebitda": 14.09628387912777,
-  "ps_ratio": 5.14256083125269,
+  "ev_ebitda": 14.588954293939857,
+  "ps_ratio": 5.39180663252163,
   "revenue": 2534873000.0,
-  "pe_mean_2y": 57.1,
-  "ps_mean_2y": 18.33,
+  "pe_mean_2y": 57.03,
+  "ps_mean_2y": 18.3,
   "invested_capital": 1218991460.0,
   "excess_cash": 166901540.0,
   "roic_detail": "NOPAT $1.00B (op income $1.27B \u00d7 79% after tax) \u00f7 invested capital $1.22B (debt $5.26B + equity $-3.87B \u2212 excess cash $0.17B; operating cash held back at 2% of revenue = $0.05B)",
@@ -2442,11 +2747,11 @@
   "roic_trend": null,
   "debt_equity": null,
   "fcf_margin": 50.50635672871975,
-  "market_cap": 13035738602.0,
-  "beta": 1.0105930556257448,
-  "vol30": 31.61667678978778,
-  "downdev": 58.315623182316635,
-  "ret1y": -66.93947901874276,
+  "market_cap": 13667545054.0,
+  "beta": -0.054194834339660714,
+  "vol30": 34.18602440908063,
+  "downdev": 58.52965613402154,
+  "ret1y": -64.89796595730557,
   "earnings_date": "2027-01-27",
   "earnings_days": 42,
   "earnings_confirmed": true,
@@ -2460,16 +2765,50 @@
   "superinv_detail": "Lindsell Train (Q3 2026): Fair Isaac Corp. \u00b7 Reduce -5.92% \u00b7 Change to portfolio: 0.34%",
   "weight_pct": 1.3514,
   "analyst_target": 849.47,
-  "analyst_upside": 39.266509279297004,
+  "analyst_upside": 33.869671420691844,
   "analyst_detail": "Consensus $849.47 (range $650.0\u2013$1230.0) \u00b7 9 buy / 5 hold / 1 sell",
   "analyst_low": 650.0,
   "analyst_high": 1230.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -64.6,
+    "ps_change": -73.9,
+    "sales_growth": 25.5,
+    "pe_change": -75.8,
+    "eps_growth": 46.2,
+    "share_effect": 8.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": -43.8,
+    "ps_change": -69.3,
+    "sales_growth": 63.9,
+    "pe_change": -74.8,
+    "eps_growth": 122.9,
+    "share_effect": 11.7
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 53.9,
+    "ps_change": -32.8,
+    "sales_growth": 78.0,
+    "pe_change": -48.0,
+    "eps_growth": 196.2,
+    "share_effect": 28.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.8153,
+  "score": 0.8048,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -2484,16 +2823,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.9856080180372925,
-    "detail": "+3.0% above 52-wk low, -66.3% from high \u2014 1th percentile of range",
+    "score": 0.9649233949619059,
+    "detail": "+7.1% above 52-wk low, -64.6% from high \u2014 4th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.8187552378887857,
-    "detail": "LTM P/E 15.6 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.8007389441168106,
+    "detail": "LTM P/E 16.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -2574,11 +2913,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/FICO?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/FICO?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/FICO?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -2594,10 +2935,10 @@
   "pct_from_low": 12.224457475495443,
   "pos52": 19.716948567483602,
   "currency": "USD",
-  "pe_ltm": 30.399066742839352,
+  "pe_ltm": 29.579366131382315,
   "pe_fwd": null,
-  "ev_ebitda": 17.454979360827835,
-  "ps_ratio": 2.232833349599817,
+  "ev_ebitda": 17.060126576784644,
+  "ps_ratio": 2.1726257492339354,
   "revenue": 21865000000.0,
   "pe_mean_2y": 30.24,
   "ps_mean_2y": 1.44,
@@ -2608,7 +2949,7 @@
   "roic_trend": null,
   "debt_equity": 0.5318563789152024,
   "fcf_margin": 13.308941230276696,
-  "market_cap": 48820901189.0,
+  "market_cap": 47504462007.0,
   "beta": 0.3841916249663408,
   "vol30": 30.81588066037999,
   "downdev": 20.50238003380743,
@@ -2630,12 +2971,46 @@
   "analyst_detail": "Consensus $329.91 (range $280.0\u2013$402.0) \u00b7 9 buy / 4 hold / 0 sell",
   "analyst_low": 280.0,
   "analyst_high": 402.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": -9.1,
+    "ps_change": -14.3,
+    "sales_growth": 5.3,
+    "pe_change": -30.2,
+    "eps_growth": 30.1,
+    "share_effect": 0.7
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": 25.8,
+    "ps_change": -42.7,
+    "sales_growth": 115.8,
+    "pe_change": -56.9,
+    "eps_growth": 191.8,
+    "share_effect": 1.7
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 24.4,
+    "ps_change": -47.7,
+    "sales_growth": 120.6,
+    "pe_change": -6.5,
+    "eps_growth": 33.1,
+    "share_effect": 7.8
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5825,
+  "score": 0.587,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -2658,8 +3033,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.46668888707525347,
-    "detail": "LTM P/E 30.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.48620556830042105,
+    "detail": "LTM P/E 29.6 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -2740,11 +3115,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/LHX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/LHX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/LHX?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -2752,20 +3129,20 @@
   "name": "Crocs, Inc.",
   "type": "equity",
   "sector": "Consumer Discretionary",
-  "price": 142.13,
-  "change_pct": -2.597313596491223,
+  "price": 144.17,
+  "change_pct": 1.4353057060437573,
   "high52": 164.61,
   "low52": 75.78,
-  "pct_from_high": -13.65652147500153,
-  "pct_from_low": 87.55608339931379,
-  "pos52": 74.69323426770234,
+  "pct_from_high": -12.417228600935559,
+  "pct_from_low": 90.24808656637633,
+  "pos52": 76.98975571315995,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
-  "ev_ebitda": 33.23471591410726,
-  "ps_ratio": 1.60951260949051,
+  "ev_ebitda": 33.635414800019234,
+  "ps_ratio": 1.6322017241298237,
   "revenue": 4040647000.0,
-  "pe_mean_2y": 131.44,
+  "pe_mean_2y": 131.11,
   "ps_mean_2y": 1.37,
   "invested_capital": 2474626940.0,
   "excess_cash": 49541060.0,
@@ -2774,11 +3151,11 @@
   "roic_trend": null,
   "debt_equity": 0.9517522460281315,
   "fcf_margin": 4.394494248074627,
-  "market_cap": 6503472297.0,
-  "beta": 1.4850557884932447,
-  "vol30": 37.79990000251839,
+  "market_cap": 6595151000.0,
+  "beta": -0.018394266473092766,
+  "vol30": 38.06709615439171,
   "downdev": 20.734057171596003,
-  "ret1y": 58.08030252474696,
+  "ret1y": 59.02272225898961,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -2792,16 +3169,50 @@
   "superinv_detail": "Norbert Lou - Punch Card Management (Q3 2026): Crocs Inc. \u00b7 Reduce -26.47% \u00b7 Change to portfolio: 7.83%",
   "weight_pct": 1.3514,
   "analyst_target": 164.56,
-  "analyst_upside": 15.781326954196867,
+  "analyst_upside": 14.143025594783948,
   "analyst_detail": "Consensus $164.56 (range $128.0\u2013$190.0) \u00b7 6 buy / 5 hold / 1 sell",
   "analyst_low": 128.0,
   "analyst_high": 190.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 57.3,
+    "ps_change": 39.9,
+    "sales_growth": -0.1,
+    "pe_change": -97.3,
+    "eps_growth": 5806.7,
+    "share_effect": 12.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 34.6,
+    "ps_change": 0.9,
+    "sales_growth": 3.8,
+    "pe_change": 5.3,
+    "eps_growth": 27.9,
+    "share_effect": 28.5
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 5.9,
+    "ps_change": -58.6,
+    "sales_growth": 93.6,
+    "pe_change": -14.2,
+    "eps_growth": 23.4,
+    "share_effect": 32.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.341,
+  "score": 0.3318,
   "score_partial": true,
   "score_n": "4 of 6",
   "score_parts": [
@@ -2816,8 +3227,8 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.25306765732297665,
-    "detail": "+87.6% above 52-wk low, -13.7% from high \u2014 75th percentile of range",
+    "score": 0.23010244286840054,
+    "detail": "+90.2% above 52-wk low, -12.4% from high \u2014 77th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
@@ -2906,10 +3317,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CROX?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CROX?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CROX?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -2918,20 +3331,20 @@
   "name": "EQUIFAX INC",
   "type": "equity",
   "sector": "Finance",
-  "price": 166.46,
-  "change_pct": -2.9217938998075415,
+  "price": 164.25,
+  "change_pct": -1.327646281388927,
   "high52": 226.96,
   "low52": 137.24,
-  "pct_from_high": -26.656679591117378,
-  "pct_from_low": 21.291168755464877,
-  "pos52": 32.56798930004458,
+  "pct_from_high": -27.630419457173073,
+  "pct_from_low": 19.68085106382978,
+  "pos52": 30.104770396790002,
   "currency": "USD",
-  "pe_ltm": 29.497968517340603,
+  "pe_ltm": 29.122265944267756,
   "pe_fwd": null,
-  "ev_ebitda": 13.385658642226003,
-  "ps_ratio": 3.2064381614947735,
+  "ev_ebitda": 13.249510017562153,
+  "ps_ratio": 3.1655991773808543,
   "revenue": 6074500000.0,
-  "pe_mean_2y": 42.49,
+  "pe_mean_2y": 42.46,
   "ps_mean_2y": 4.47,
   "invested_capital": 9638290000.0,
   "excess_cash": 59310000.0,
@@ -2940,11 +3353,11 @@
   "roic_trend": null,
   "debt_equity": 1.1062050691744674,
   "fcf_margin": 22.070952341756524,
-  "market_cap": 19477508612.0,
-  "beta": 1.0169908350900096,
-  "vol30": 30.364767882768934,
-  "downdev": 29.264741025920944,
-  "ret1y": -24.620748992437626,
+  "market_cap": 19229432203.0,
+  "beta": 0.04950916020725828,
+  "vol30": 29.891628758304062,
+  "downdev": 29.277431943239936,
+  "ret1y": -24.31573126900747,
   "earnings_date": "2027-02-03",
   "earnings_days": 49,
   "earnings_confirmed": true,
@@ -2958,16 +3371,50 @@
   "superinv_detail": "ValueAct Capital (Q3 2026): Equifax Inc. \u00b7 Buy \u00b7 Change to portfolio: 1.98%",
   "weight_pct": 1.3514,
   "analyst_target": 200.69,
-  "analyst_upside": 20.563498738435655,
+  "analyst_upside": 22.185692541856923,
   "analyst_detail": "Consensus $200.69 (range $169.0\u2013$225.0) \u00b7 13 buy / 5 hold / 0 sell",
   "analyst_low": 169.0,
   "analyst_high": 225.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -24.8,
+    "ps_change": -35.2,
+    "sales_growth": 10.4,
+    "pe_change": -38.4,
+    "eps_growth": 22.1,
+    "share_effect": 5.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": -32.8,
+    "ps_change": -49.6,
+    "sales_growth": 27.1,
+    "pe_change": -49.1,
+    "eps_growth": 31.9,
+    "share_effect": 4.9
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": -40.6,
+    "ps_change": -58.8,
+    "sales_growth": 37.5,
+    "pe_change": -45.7,
+    "eps_growth": 9.4,
+    "share_effect": 4.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6277,
+  "score": 0.6373,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -2982,16 +3429,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.6743201069995541,
-    "detail": "+21.3% above 52-wk low, -26.7% from high \u2014 33th percentile of range",
+    "score": 0.6989522960321,
+    "detail": "+19.7% above 52-wk low, -27.6% from high \u2014 30th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.4881436067299857,
-    "detail": "LTM P/E 29.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.4970889060888629,
+    "detail": "LTM P/E 29.1 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -3072,11 +3519,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/EFX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/EFX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/EFX?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -3092,10 +3541,10 @@
   "pct_from_low": 4.880241443524063,
   "pos52": 8.172043010752713,
   "currency": "USD",
-  "pe_ltm": 32.87531147119819,
+  "pe_ltm": 32.25288646414048,
   "pe_fwd": null,
-  "ev_ebitda": 19.455153615037293,
-  "ps_ratio": 6.1230300437250715,
+  "ev_ebitda": 19.08593239753937,
+  "ps_ratio": 6.007103324018733,
   "revenue": 5496389000.0,
   "pe_mean_2y": 32.96,
   "ps_mean_2y": 6.56,
@@ -3106,7 +3555,7 @@
   "roic_trend": null,
   "debt_equity": 0.009277307166200772,
   "fcf_margin": 23.846601832584994,
-  "market_cap": 33654554979.0,
+  "market_cap": 33017376632.0,
   "beta": 1.1634146810311528,
   "vol30": 35.48856125811932,
   "downdev": 26.59654694726689,
@@ -3128,12 +3577,46 @@
   "analyst_detail": "Consensus $218.06 (range $194.0\u2013$245.0) \u00b7 9 buy / 8 hold / 0 sell",
   "analyst_low": 194.0,
   "analyst_high": 245.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": 3.7,
+    "ps_change": -1.6,
+    "sales_growth": 4.0,
+    "pe_change": -6.2,
+    "eps_growth": 10.6,
+    "share_effect": 1.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": -16.9,
+    "ps_change": -20.1,
+    "sales_growth": -1.5,
+    "pe_change": -15.3,
+    "eps_growth": -1.8,
+    "share_effect": 5.6
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": -7.0,
+    "ps_change": -30.6,
+    "sales_growth": 20.0,
+    "pe_change": -33.7,
+    "eps_growth": 40.3,
+    "share_effect": 11.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.7094,
+  "score": 0.7129,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -3156,8 +3639,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.407730679257186,
-    "detail": "LTM P/E 32.9 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.42255032228236955,
+    "detail": "LTM P/E 32.3 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -3238,11 +3721,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ODFL?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ODFL?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ODFL?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -3258,10 +3743,10 @@
   "pct_from_low": 33.1923501287238,
   "pos52": 64.57960644007159,
   "currency": "USD",
-  "pe_ltm": 22.793585554079698,
+  "pe_ltm": 22.444270629981023,
   "pe_fwd": null,
-  "ev_ebitda": 16.574475934407364,
-  "ps_ratio": 4.0705589925449,
+  "ev_ebitda": 16.362635928653624,
+  "ps_ratio": 4.0081770999661135,
   "revenue": 5902000000.0,
   "pe_mean_2y": 24.7,
   "ps_mean_2y": 4.91,
@@ -3272,7 +3757,7 @@
   "roic_trend": null,
   "debt_equity": 0.6640631226588029,
   "fcf_margin": 28.295493053202303,
-  "market_cap": 24024439174.0,
+  "market_cap": 23656261244.0,
   "beta": 0.5212457700800515,
   "vol30": 32.059707100542624,
   "downdev": 20.194844340633466,
@@ -3294,12 +3779,46 @@
   "analyst_detail": "Consensus $76.50 (range $60.0\u2013$85.0) \u00b7 7 buy / 8 hold / 1 sell",
   "analyst_low": 60.0,
   "analyst_high": 85.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": -12.0,
+    "ps_change": -30.6,
+    "sales_growth": 26.0,
+    "pe_change": -24.3,
+    "eps_growth": 16.1,
+    "share_effect": 0.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": 4.3,
+    "ps_change": -26.3,
+    "sales_growth": 66.1,
+    "pe_change": -20.9,
+    "eps_growth": 31.8,
+    "share_effect": -14.8
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 7.7,
+    "ps_change": -45.2,
+    "sales_growth": 133.8,
+    "pe_change": -36.8,
+    "eps_growth": 70.4,
+    "share_effect": -15.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.4893,
+  "score": 0.4912,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -3322,8 +3841,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.647771772521912,
-    "detail": "LTM P/E 22.8 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.6560887945242613,
+    "detail": "LTM P/E 22.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -3404,11 +3923,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BRO?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BRO?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/BRO?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -3416,20 +3937,20 @@
   "name": "Zeta Global Holdings Corp.",
   "type": "equity",
   "sector": "Technology",
-  "price": 33.52,
-  "change_pct": 0.7211538461538521,
+  "price": 33.4,
+  "change_pct": -0.3579952267303238,
   "high52": 37.74,
   "low52": 14.55,
-  "pct_from_high": -11.181770005299413,
-  "pct_from_low": 130.37800687285224,
-  "pos52": 81.8025010780509,
+  "pct_from_high": -11.499735029146803,
+  "pct_from_low": 129.55326460481098,
+  "pos52": 81.28503665373005,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
-  "ev_ebitda": 113.44909520610766,
-  "ps_ratio": 6.825406087219124,
+  "ev_ebitda": 113.08875632662024,
+  "ps_ratio": 6.804025787403385,
   "revenue": 1304668000.0,
-  "pe_mean_2y": 303.97,
+  "pe_mean_2y": 303.74,
   "ps_mean_2y": 3.9,
   "invested_capital": 708001360.0,
   "excess_cash": 293670640.0,
@@ -3438,11 +3959,11 @@
   "roic_trend": null,
   "debt_equity": 0.2449486632305438,
   "fcf_margin": 4.874496806850479,
-  "market_cap": 8904888909.0,
-  "beta": 1.869901584842463,
-  "vol30": 72.75153851355488,
-  "downdev": 34.558019845092375,
-  "ret1y": 80.60344827586209,
+  "market_cap": 8876994716.0,
+  "beta": -0.029480778914830547,
+  "vol30": 72.71528588947115,
+  "downdev": 34.50872018231432,
+  "ret1y": 90.96626643796455,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -3456,16 +3977,44 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 42.64,
-  "analyst_upside": 27.20763723150357,
+  "analyst_upside": 27.664670658682645,
   "analyst_detail": "Consensus $42.64 (range $33.0\u2013$55.0) \u00b7 13 buy / 2 hold / 0 sell",
   "analyst_low": 33.0,
   "analyst_high": 55.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 84.1,
+    "ps_change": 54.7,
+    "sales_growth": 41.6,
+    "share_effect": -16.0
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 290.6,
+    "ps_change": 162.8,
+    "sales_growth": 148.8,
+    "share_effect": -40.3
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 309.8,
+    "ps_change": 109.7,
+    "sales_growth": 298.5,
+    "share_effect": -51.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.3428,
+  "score": 0.3449,
   "score_partial": true,
   "score_n": "4 of 6",
   "score_parts": [
@@ -3480,8 +4029,8 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.18197498921949107,
-    "detail": "+130.4% above 52-wk low, -11.2% from high \u2014 82th percentile of range",
+    "score": 0.18714963346269953,
+    "detail": "+129.6% above 52-wk low, -11.5% from high \u2014 81th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
@@ -3570,10 +4119,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ZETA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ZETA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ZETA?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -3590,10 +4141,10 @@
   "pct_from_low": 41.68603061782395,
   "pos52": 49.67424057333659,
   "currency": "USD",
-  "pe_ltm": 17.205213892986457,
+  "pe_ltm": 16.501762102722275,
   "pe_fwd": null,
-  "ev_ebitda": 9.405556889610848,
-  "ps_ratio": 3.089687658037327,
+  "ev_ebitda": 9.035075923440921,
+  "ps_ratio": 2.9633627934978928,
   "revenue": 41525000000.0,
   "pe_mean_2y": 39.63,
   "ps_mean_2y": 6.34,
@@ -3604,7 +4155,7 @@
   "roic_trend": null,
   "debt_equity": 0.24414121943796288,
   "fcf_margin": 32.66706803130644,
-  "market_cap": 128299280000.0,
+  "market_cap": 123053640000.0,
   "beta": -0.12422992196603053,
   "vol30": 48.004079234732025,
   "downdev": 26.70657850667501,
@@ -3626,12 +4177,35 @@
   "analyst_detail": "Consensus $237.22 (range $145.0\u2013$300.0) \u00b7 28 buy / 8 hold / 2 sell",
   "analyst_low": 145.0,
   "analyst_high": 300.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-08-21",
+    "to": "2026-08-21",
+    "price_return": -15.7,
+    "ps_change": -31.1,
+    "sales_growth": 9.9,
+    "pe_change": -40.1,
+    "eps_growth": 40.7,
+    "share_effect": 11.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-08-22",
+    "to": "2026-08-21",
+    "price_return": 0.3,
+    "ps_change": -33.4,
+    "sales_growth": 32.8,
+    "pe_change": -94.1,
+    "eps_growth": 1611.9,
+    "share_effect": 13.4
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.549,
+  "score": 0.5529,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -3654,8 +4228,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.7808282406431796,
-    "detail": "LTM P/E 17.2 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.7975770927923268,
+    "detail": "LTM P/E 16.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -3735,9 +4309,12 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CRM?modules=defaultKeyStatistics,financialData,summaryProfile,"
+  ],
   "sources": {
    "quote": "yahoo",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -3754,10 +4331,10 @@
   "pct_from_low": 10.439936175062698,
   "pos52": 17.25697061039942,
   "currency": "USD",
-  "pe_ltm": 7.158182255747127,
+  "pe_ltm": 7.119960436781609,
   "pe_fwd": null,
-  "ev_ebitda": 5.884706288088642,
-  "ps_ratio": 1.175410477516161,
+  "ev_ebitda": 5.869968124099723,
+  "ps_ratio": 1.1691342575378663,
   "revenue": 21193000000.0,
   "pe_mean_2y": 19.72,
   "ps_mean_2y": 2.98,
@@ -3768,14 +4345,14 @@
   "roic_trend": null,
   "debt_equity": 1.1242633374689825,
   "fcf_margin": 34.26603123672911,
-  "market_cap": 24910474250.0,
+  "market_cap": 24777462320.0,
   "beta": 0.019420831155468478,
   "vol30": 58.94205457264267,
   "downdev": 27.679351810128622,
   "ret1y": -28.91725622093364,
-  "earnings_date": null,
-  "earnings_days": null,
-  "earnings_confirmed": false,
+  "earnings_date": "2027-02-09",
+  "earnings_days": 55,
+  "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
   "insider": "buy",
@@ -3790,7 +4367,26 @@
   "analyst_detail": "Consensus $66.00 (range $52.0\u2013$95.0) \u00b7 7 buy / 21 hold / 1 sell",
   "analyst_low": 52.0,
   "analyst_high": 95.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-12",
+    "to": "2026-12-14",
+    "price_return": -29.5,
+    "ps_change": -29.7,
+    "sales_growth": -1.6,
+    "share_effect": 1.9
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-14",
+    "price_return": -63.6,
+    "ps_change": -71.4,
+    "sales_growth": 11.1,
+    "share_effect": 14.6
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -3819,7 +4415,7 @@
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
     "score": 1.0,
-    "detail": "LTM P/E 7.2 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "detail": "LTM P/E 7.1 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -3899,10 +4495,13 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/FISV?modules=defaultKeyStatistics,financialData,summaryProfile"
+  ],
   "sources": {
    "quote": "yahoo",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -3910,20 +4509,20 @@
   "name": "CLEAN HARBORS INC",
   "type": "equity",
   "sector": "Industrials",
-  "price": 282.0,
-  "change_pct": 0.5025125628140793,
+  "price": 284.055,
+  "change_pct": 0.7287234042553216,
   "high52": 326.34,
   "low52": 234.48,
-  "pct_from_high": -13.587056444199295,
-  "pct_from_low": 20.266120777891512,
-  "pos52": 51.73089483997389,
+  "pct_from_high": -12.957345100202232,
+  "pct_from_low": 21.142528147389978,
+  "pos52": 53.967994774657114,
   "currency": "USD",
-  "pe_ltm": 38.05702305779924,
+  "pe_ltm": 38.31192338365211,
   "pe_fwd": null,
-  "ev_ebitda": 14.650424450953096,
-  "ps_ratio": 2.4672042260468987,
+  "ev_ebitda": 14.737843366920433,
+  "ps_ratio": 2.4837291959640098,
   "revenue": 6030837000.0,
-  "pe_mean_2y": 33.17,
+  "pe_mean_2y": 33.16,
   "ps_mean_2y": 2.3,
   "invested_capital": 4688761740.0,
   "excess_cash": 833061260.0,
@@ -3932,11 +4531,11 @@
   "roic_trend": null,
   "debt_equity": 1.0111095328627726,
   "fcf_margin": 11.857442010122309,
-  "market_cap": 14879306533.0,
-  "beta": 0.8014895036851049,
-  "vol30": 22.02037315949799,
-  "downdev": 17.778039593303934,
-  "ret1y": 16.606020509427722,
+  "market_cap": 14978965933.0,
+  "beta": -0.02876079641284772,
+  "vol30": 22.145439255289944,
+  "downdev": 17.832186096210737,
+  "ret1y": 18.00714552781355,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -3950,16 +4549,50 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 369.7,
-  "analyst_upside": 31.099290780141843,
+  "analyst_upside": 30.150851067574933,
   "analyst_detail": "Consensus $369.70 (range $338.0\u2013$395.0) \u00b7 10 buy / 2 hold / 0 sell",
   "analyst_low": 338.0,
   "analyst_high": 395.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 18.3,
+    "ps_change": 6.8,
+    "sales_growth": 9.1,
+    "pe_change": -12.8,
+    "eps_growth": 35.7,
+    "share_effect": 1.5
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 62.6,
+    "ps_change": 29.8,
+    "sales_growth": 21.7,
+    "pe_change": 17.0,
+    "eps_growth": 38.9,
+    "share_effect": 2.9
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 193.3,
+    "ps_change": 48.6,
+    "sales_growth": 90.8,
+    "pe_change": 5.8,
+    "eps_growth": 177.2,
+    "share_effect": 3.4
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.4732,
+  "score": 0.4649,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -3974,16 +4607,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.48269105160026105,
-    "detail": "+20.3% above 52-wk low, -13.6% from high \u2014 52th percentile of range",
+    "score": 0.46032005225342887,
+    "detail": "+21.1% above 52-wk low, -13.0% from high \u2014 54th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.2843565938619228,
-    "detail": "LTM P/E 38.1 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.27828753848447363,
+    "detail": "LTM P/E 38.3 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -4064,10 +4697,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CLH?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CLH?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CLH?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -4084,10 +4719,10 @@
   "pct_from_low": 0.0,
   "pos52": 0.0,
   "currency": "USD",
-  "pe_ltm": 11.702373152591266,
+  "pe_ltm": 11.489327605391425,
   "pe_fwd": null,
-  "ev_ebitda": 19.48341847627559,
-  "ps_ratio": 2.2616444105388624,
+  "ev_ebitda": 19.135393307929803,
+  "ps_ratio": 2.2204704311475094,
   "revenue": 52017000000.0,
   "pe_mean_2y": 16.31,
   "ps_mean_2y": 3.46,
@@ -4098,7 +4733,7 @@
   "roic_trend": null,
   "debt_equity": 0.3890758477866943,
   "fcf_margin": 11.184804967606745,
-  "market_cap": 117643957303.0,
+  "market_cap": 115502210417.0,
   "beta": 1.2675188171478866,
   "vol30": 31.842757737280046,
   "downdev": 19.218222694717923,
@@ -4120,12 +4755,42 @@
   "analyst_detail": "Consensus $93.26 (range $46.0\u2013$119.0) \u00b7 21 buy / 4 hold / 1 sell",
   "analyst_low": 46.0,
   "analyst_high": 119.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": -29.6,
+    "ps_change": -39.4,
+    "sales_growth": 12.1,
+    "pe_change": 15.4,
+    "eps_growth": -39.0,
+    "share_effect": 3.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": -6.9,
+    "ps_change": -41.9,
+    "sales_growth": 55.9,
+    "share_effect": 2.8
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 52.8,
+    "ps_change": -57.0,
+    "sales_growth": 283.9,
+    "share_effect": -7.4
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.856,
+  "score": 0.8572,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -4148,8 +4813,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.9118482582716365,
-    "detail": "LTM P/E 11.7 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.9169207713002041,
+    "detail": "LTM P/E 11.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -4230,11 +4895,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/UBER?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/UBER?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/UBER?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -4242,18 +4909,18 @@
   "name": "Allegion plc",
   "type": "equity",
   "sector": "Consumer Discretionary",
-  "price": 178.79,
-  "change_pct": -2.0382444797545336,
+  "price": 179.41,
+  "change_pct": 0.3467755467308041,
   "high52": 192.74,
   "low52": 125.65,
-  "pct_from_high": -7.237729583895412,
-  "pct_from_low": 42.29208117787503,
-  "pos52": 79.2070353256819,
+  "pct_from_high": -6.916052713500058,
+  "pct_from_low": 42.785515320334255,
+  "pos52": 80.13116708898492,
   "currency": "USD",
-  "pe_ltm": 23.432661383970178,
+  "pe_ltm": 23.48963532463498,
   "pe_fwd": null,
-  "ev_ebitda": 16.83272630099728,
-  "ps_ratio": 3.7090815526270497,
+  "ev_ebitda": 16.86967585574695,
+  "ps_ratio": 3.718099776756079,
   "revenue": 4067300000.0,
   "pe_mean_2y": 20.49,
   "ps_mean_2y": 3.32,
@@ -4264,11 +4931,11 @@
   "roic_trend": null,
   "debt_equity": 0.9576804023989166,
   "fcf_margin": 21.994935215007498,
-  "market_cap": 15085947399.0,
-  "beta": 0.8255290590463458,
-  "vol30": 23.5319401848531,
+  "market_cap": 15122627222.0,
+  "beta": -0.03889113356719287,
+  "vol30": 23.388598732574152,
   "downdev": 20.18367836910529,
-  "ret1y": 11.167070820120607,
+  "ret1y": 10.026983932294865,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -4282,16 +4949,50 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 197.88,
-  "analyst_upside": 10.677330946920971,
+  "analyst_upside": 10.29485535923304,
   "analyst_detail": "Consensus $197.88 (range $180.0\u2013$220.0) \u00b7 3 buy / 5 hold / 0 sell",
   "analyst_low": 180.0,
   "analyst_high": 220.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 12.4,
+    "ps_change": 0.0,
+    "sales_growth": 10.7,
+    "pe_change": 1.4,
+    "eps_growth": 10.8,
+    "share_effect": 1.5
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 52.7,
+    "ps_change": 22.1,
+    "sales_growth": 20.7,
+    "pe_change": 8.1,
+    "eps_growth": 41.3,
+    "share_effect": 3.6
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 40.3,
+    "ps_change": -13.7,
+    "sales_growth": 53.4,
+    "pe_change": -6.5,
+    "eps_growth": 50.0,
+    "share_effect": 6.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5055,
+  "score": 0.5024,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -4306,16 +5007,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.20792964674318104,
-    "detail": "+42.3% above 52-wk low, -7.2% from high \u2014 79th percentile of range",
+    "score": 0.19868832911015077,
+    "detail": "+42.8% above 52-wk low, -6.9% from high \u2014 80th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.6325556813340434,
-    "detail": "LTM P/E 23.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.6311991589372624,
+    "detail": "LTM P/E 23.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -4396,10 +5097,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ALLE?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ALLE?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ALLE?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -4416,10 +5119,10 @@
   "pct_from_low": 12.336290663286853,
   "pos52": 41.01123595505617,
   "currency": "USD",
-  "pe_ltm": 19.408104108806963,
+  "pe_ltm": 18.849938708653355,
   "pe_fwd": null,
-  "ev_ebitda": 9.906225249472067,
-  "ps_ratio": 2.4227953354639737,
+  "ev_ebitda": 9.696953407179882,
+  "ps_ratio": 2.3531171989325492,
   "revenue": 62579000000.0,
   "pe_mean_2y": 16.24,
   "ps_mean_2y": 2.44,
@@ -4430,7 +5133,7 @@
   "roic_trend": null,
   "debt_equity": 0.7908090105925344,
   "fcf_margin": 29.09442464724588,
-  "market_cap": 151616109298.0,
+  "market_cap": 147255721192.0,
   "beta": 0.402207939807452,
   "vol30": 25.93899241262007,
   "downdev": 13.280457782409453,
@@ -4452,12 +5155,46 @@
   "analyst_detail": "Consensus $30.32 (range $25.0\u2013$37.0) \u00b7 7 buy / 12 hold / 1 sell",
   "analyst_low": 25.0,
   "analyst_high": 37.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": 0.6,
+    "ps_change": 1.2,
+    "sales_growth": -0.0,
+    "pe_change": 52.4,
+    "eps_growth": -34.0,
+    "share_effect": -0.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": -0.2,
+    "ps_change": 9.7,
+    "sales_growth": -7.2,
+    "pe_change": 55.4,
+    "eps_growth": -35.8,
+    "share_effect": -2.0
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": -56.6,
+    "ps_change": -52.9,
+    "sales_growth": -7.4,
+    "pe_change": -5.1,
+    "eps_growth": -54.2,
+    "share_effect": -0.5
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6358,
+  "score": 0.6389,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -4480,8 +5217,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.7283784735998342,
-    "detail": "LTM P/E 19.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.741668125984444,
+    "detail": "LTM P/E 18.8 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -4562,11 +5299,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/PFE?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/PFE?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/PFE?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -4582,10 +5321,10 @@
   "pct_from_low": 19.03647058823529,
   "pos52": 61.35208917873661,
   "currency": "USD",
-  "pe_ltm": 48.66923454790808,
+  "pe_ltm": 48.70435082397572,
   "pe_fwd": null,
-  "ev_ebitda": 30.216822754996866,
-  "ps_ratio": 1.481169167944345,
+  "ev_ebitda": 30.23938579998607,
+  "ps_ratio": 1.4822378748161,
   "revenue": 303154000000.0,
   "pe_mean_2y": 58.33,
   "ps_mean_2y": 1.7,
@@ -4596,7 +5335,7 @@
   "roic_trend": null,
   "debt_equity": 0.17210848252939698,
   "fcf_margin": 2.6138530251951155,
-  "market_cap": 449022357939.0,
+  "market_cap": 449346340702.0,
   "beta": 0.620227103259736,
   "vol30": 19.67273385209445,
   "downdev": 12.712088110618225,
@@ -4618,12 +5357,46 @@
   "analyst_detail": "Consensus $1,143.32 (range $781.0\u2013$1315.0) \u00b7 20 buy / 9 hold / 1 sell",
   "analyst_low": 781.0,
   "analyst_high": 1315.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": 17.6,
+    "ps_change": 7.5,
+    "sales_growth": 9.3,
+    "pe_change": 3.6,
+    "eps_growth": 13.5,
+    "share_effect": 0.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": 53.6,
+    "ps_change": 22.6,
+    "sales_growth": 25.3,
+    "pe_change": 3.6,
+    "eps_growth": 48.2,
+    "share_effect": -0.0
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 83.1,
+    "ps_change": 15.5,
+    "sales_growth": 58.7,
+    "pe_change": -5.9,
+    "eps_growth": 94.6,
+    "share_effect": -0.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.4493,
+  "score": 0.4491,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -4646,7 +5419,7 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.03168489171647426,
+    "score": 0.0308487899053399,
     "detail": "LTM P/E 48.7 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
@@ -4728,10 +5501,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/COST?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/COST?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/COST?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -4740,20 +5515,20 @@
   "name": "Apple Inc.",
   "type": "equity",
   "sector": "Technology",
-  "price": 327.68,
-  "change_pct": -1.4999849700904826,
+  "price": 324.61,
+  "change_pct": -0.9368896484374979,
   "high52": 358.54,
   "low52": 246.63,
-  "pct_from_high": -8.607128911697442,
-  "pct_from_low": 32.86299314763006,
-  "pos52": 72.42426950227862,
+  "pct_from_high": -9.463379260333577,
+  "pct_from_low": 31.61821351822569,
+  "pos52": 69.68099365561612,
   "currency": "USD",
-  "pe_ltm": 36.02178012982788,
+  "pe_ltm": 35.678197237828634,
   "pe_fwd": null,
-  "ev_ebitda": 27.90063205544476,
-  "ps_ratio": 9.943276351846361,
+  "ev_ebitda": 27.63581120272209,
+  "ps_ratio": 9.84843540748986,
   "revenue": 478834000000.0,
-  "pe_mean_2y": 34.65,
+  "pe_mean_2y": 34.66,
   "ps_mean_2y": 9.34,
   "invested_capital": 145058680000.0,
   "excess_cash": 47145320000.0,
@@ -4762,11 +5537,11 @@
   "roic_trend": null,
   "debt_equity": 0.7146833432952995,
   "fcf_margin": 33.925118099383084,
-  "market_cap": 4761178788660.0,
-  "beta": 1.1227546422784058,
-  "vol30": 25.769673383770904,
-  "downdev": 17.67970264505002,
-  "ret1y": 17.751904556561747,
+  "market_cap": 4715765719910.0,
+  "beta": -0.004307283001889352,
+  "vol30": 25.346615457677007,
+  "downdev": 17.672132584206395,
+  "ret1y": 18.42326073474152,
   "earnings_date": "2027-02-04",
   "earnings_days": 50,
   "earnings_confirmed": true,
@@ -4780,16 +5555,50 @@
   "superinv_detail": "David Rolfe - Wedgewood Partners (Q3 2026): Apple Inc. \u00b7 Reduce -8.56% \u00b7 Change to portfolio: 0.81%",
   "weight_pct": 1.3514,
   "analyst_target": 344.29,
-  "analyst_upside": 5.068969726562504,
+  "analyst_upside": 6.062659807153201,
   "analyst_detail": "Consensus $344.29 (range $250.0\u2013$425.0) \u00b7 15 buy / 7 hold / 6 sell",
   "analyst_low": 250.0,
   "analyst_high": 425.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 18.2,
+    "ps_change": 1.4,
+    "sales_growth": 14.7,
+    "pe_change": -1.3,
+    "eps_growth": 19.7,
+    "share_effect": 1.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 64.3,
+    "ps_change": 26.0,
+    "sales_growth": 21.7,
+    "pe_change": 14.7,
+    "eps_growth": 43.2,
+    "share_effect": 7.1
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 89.7,
+    "ps_change": 26.0,
+    "sales_growth": 32.0,
+    "pe_change": 15.6,
+    "eps_growth": 64.1,
+    "share_effect": 14.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.4847,
+  "score": 0.4951,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -4804,16 +5613,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.27575730497721385,
-    "detail": "+32.9% above 52-wk low, -8.6% from high \u2014 72th percentile of range",
+    "score": 0.3031900634438388,
+    "detail": "+31.6% above 52-wk low, -9.5% from high \u2014 70th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.3328147588136219,
-    "detail": "LTM P/E 36.0 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.340995303861223,
+    "detail": "LTM P/E 35.7 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -4894,11 +5703,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/AAPL?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -4906,18 +5717,18 @@
   "name": "LAMAR ADVERTISING CO/NEW",
   "type": "equity",
   "sector": "Real Estate",
-  "price": 149.11,
-  "change_pct": -1.687874991758406,
+  "price": 148.445,
+  "change_pct": -0.4459794782375564,
   "high52": 164.33,
   "low52": 123.71,
-  "pct_from_high": -9.261851153167406,
-  "pct_from_low": 20.531889095465218,
-  "pos52": 62.530773018217644,
+  "pct_from_high": -9.666524675956927,
+  "pct_from_low": 19.994341605367392,
+  "pos52": 60.89364844903985,
   "currency": "USD",
-  "pe_ltm": 25.796829957149086,
+  "pe_ltm": 25.625554646837617,
   "pe_fwd": null,
-  "ev_ebitda": 16.72825423860526,
-  "ps_ratio": 6.683684904867766,
+  "ev_ebitda": 16.637383095096745,
+  "ps_ratio": 6.6393092894139745,
   "revenue": 2266214000.0,
   "pe_mean_2y": 24.92,
   "ps_mean_2y": 6.12,
@@ -4928,11 +5739,11 @@
   "roic_trend": null,
   "debt_equity": 3.39156433560765,
   "fcf_margin": 40.85549731843506,
-  "market_cap": 15146660303.0,
-  "beta": 0.9111037224950825,
-  "vol30": 20.5330029601796,
-  "downdev": 13.458360866674182,
-  "ret1y": 16.49218750000001,
+  "market_cap": 15046095662.0,
+  "beta": -0.01633898016685502,
+  "vol30": 20.519955895918145,
+  "downdev": 13.47845618658102,
+  "ret1y": 16.922652804032758,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -4946,16 +5757,50 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 163.0,
-  "analyst_upside": 9.315270605593176,
+  "analyst_upside": 9.804978274781911,
   "analyst_detail": "Consensus $163.00 (range $158.0\u2013$170.0) \u00b7 0 buy / 2 hold / 0 sell",
   "analyst_low": 158.0,
   "analyst_high": 170.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 15.6,
+    "ps_change": 12.1,
+    "sales_growth": 3.4,
+    "pe_change": 20.9,
+    "eps_growth": -4.4,
+    "share_effect": -0.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 38.2,
+    "ps_change": 23.9,
+    "sales_growth": 10.9,
+    "pe_change": 21.4,
+    "eps_growth": 13.8,
+    "share_effect": 0.6
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 28.9,
+    "ps_change": -3.8,
+    "sales_growth": 34.2,
+    "pe_change": -13.6,
+    "eps_growth": 49.2,
+    "share_effect": -0.2
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5209,
+  "score": 0.5269,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -4970,16 +5815,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.37469226981782355,
-    "detail": "+20.5% above 52-wk low, -9.3% from high \u2014 63th percentile of range",
+    "score": 0.3910635155096015,
+    "detail": "+20.0% above 52-wk low, -9.7% from high \u2014 61th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.5762659534012122,
-    "detail": "LTM P/E 25.8 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.5803439369800567,
+    "detail": "LTM P/E 25.6 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -5060,10 +5905,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/LAMR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/LAMR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/LAMR?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -5072,18 +5919,18 @@
   "name": "Novo Nordisk A/S ADR",
   "type": "adr",
   "sector": "Health Care",
-  "price": 39.89,
-  "change_pct": 0.9617818273854786,
+  "price": 39.815,
+  "change_pct": -0.18801704687892415,
   "high52": 63.98,
   "low52": 35.29,
-  "pct_from_high": -37.65239137230384,
-  "pct_from_low": 13.03485406630774,
-  "pos52": 16.033461136284426,
+  "pct_from_high": -37.76961550484527,
+  "pct_from_low": 12.822329271748368,
+  "pos52": 15.772046009062388,
   "currency": "USD",
-  "pe_ltm": 10.964674290060222,
+  "pe_ltm": 10.941307176755448,
   "pe_fwd": null,
-  "ev_ebitda": 8.1248622520187,
-  "ps_ratio": 3.634059195645911,
+  "ev_ebitda": 8.108866752911178,
+  "ps_ratio": 3.6263145540145687,
   "revenue": 48598000000.0,
   "pe_mean_2y": null,
   "ps_mean_2y": null,
@@ -5094,11 +5941,11 @@
   "roic_trend": null,
   "debt_equity": 0.6853696906135291,
   "fcf_margin": 28.95798180995103,
-  "market_cap": 176608008790.0,
-  "beta": 0.671898774658415,
-  "vol30": 33.30041326248539,
-  "downdev": 36.349276821399464,
-  "ret1y": -20.50617776006377,
+  "market_cap": 176231634696.0,
+  "beta": 0.0459930923142434,
+  "vol30": 33.25467283165164,
+  "downdev": 36.28445425726876,
+  "ret1y": -20.954933492158034,
   "earnings_date": "2027-02-03",
   "earnings_days": 49,
   "earnings_confirmed": true,
@@ -5112,7 +5959,7 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 43.23,
-  "analyst_upside": 8.373025821007761,
+  "analyst_upside": 8.577169408514377,
   "analyst_detail": "Consensus $43.23 (range $40.948515\u2013$47.0) \u00b7 0 buy / 3 hold / 1 sell",
   "analyst_low": 40.948515,
   "analyst_high": 47.0,
@@ -5121,7 +5968,7 @@
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.7805,
+  "score": 0.7815,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -5136,16 +5983,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.8396653886371557,
-    "detail": "+13.0% above 52-wk low, -37.7% from high \u2014 16th percentile of range",
+    "score": 0.8422795399093761,
+    "detail": "+12.8% above 52-wk low, -37.8% from high \u2014 16th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.929412516903328,
-    "detail": "LTM P/E 11.0 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.9299688767439179,
+    "detail": "LTM P/E 10.9 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -5226,11 +6073,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/NVO?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/NVO?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/NVO?modules=defaultKeyStatistics,financialData,summaryProfile,",
+   "history: no us-gaap facts"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -5238,21 +6088,21 @@
   "name": "HEICO CORP",
   "type": "equity",
   "sector": "Industrials",
-  "price": 357.5,
-  "change_pct": -2.052111016740187,
+  "price": 330.58,
+  "change_pct": -7.530069930069934,
   "high52": 374.67,
   "low52": 260.99,
-  "pct_from_high": -4.582699442175786,
-  "pct_from_low": 36.97842829227173,
-  "pos52": 84.89619985925403,
+  "pct_from_high": -11.76768889956496,
+  "pct_from_low": 26.66385685275297,
+  "pos52": 61.21569317382123,
   "currency": "USD",
-  "pe_ltm": 72.32359927286949,
+  "pe_ltm": 67.18582406193646,
   "pe_fwd": null,
-  "ev_ebitda": 42.698051381232744,
-  "ps_ratio": 11.13280674258714,
+  "ev_ebitda": 39.77885227154889,
+  "ps_ratio": 10.34194651044672,
   "revenue": 4485044000.0,
-  "pe_mean_2y": 67.13,
-  "ps_mean_2y": 9.98,
+  "pe_mean_2y": 67.11,
+  "ps_mean_2y": 9.97,
   "invested_capital": 6345183880.0,
   "excess_cash": 128080120.0,
   "roic_detail": "NOPAT $0.81B (op income $1.02B \u00d7 79% after tax) \u00f7 invested capital $6.35B (debt $2.17B + equity $4.31B \u2212 excess cash $0.13B; operating cash held back at 2% of revenue = $0.09B)",
@@ -5260,11 +6110,11 @@
   "roic_trend": null,
   "debt_equity": 0.5035503757096744,
   "fcf_margin": 25.46659519951198,
-  "market_cap": 49931128084.0,
-  "beta": 0.8354704674030393,
-  "vol30": 30.713293794485125,
-  "downdev": 21.173513321242083,
-  "ret1y": 15.140584237817635,
+  "market_cap": 46384085145.0,
+  "beta": -0.07386589970009615,
+  "vol30": 37.81849023139613,
+  "downdev": 22.758034230779842,
+  "ret1y": 5.9008200922603615,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -5278,16 +6128,50 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 381.14,
-  "analyst_upside": 6.612587412587409,
+  "analyst_upside": 15.294331175509711,
   "analyst_detail": "Consensus $381.14 (range $330.0\u2013$441.0) \u00b7 4 buy / 3 hold / 0 sell",
   "analyst_low": 330.0,
   "analyst_high": 441.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 6.5,
+    "ps_change": -10.9,
+    "sales_growth": 19.8,
+    "pe_change": -18.5,
+    "eps_growth": 30.7,
+    "share_effect": -0.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 81.8,
+    "ps_change": -5.8,
+    "sales_growth": 96.6,
+    "pe_change": -15.3,
+    "eps_growth": 114.6,
+    "share_effect": -1.8
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 143.3,
+    "ps_change": -13.2,
+    "sales_growth": 187.0,
+    "pe_change": -16.5,
+    "eps_growth": 191.3,
+    "share_effect": -2.3
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.3129,
+  "score": 0.3857,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -5302,8 +6186,8 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.1510380014074597,
-    "detail": "+37.0% above 52-wk low, -4.6% from high \u2014 85th percentile of range",
+    "score": 0.3878430682617877,
+    "detail": "+26.7% above 52-wk low, -11.8% from high \u2014 61th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
@@ -5311,7 +6195,7 @@
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
     "score": 0.0,
-    "detail": "LTM P/E 72.3 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "detail": "LTM P/E 67.2 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -5392,10 +6276,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/HEI?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/HEI?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/HEI?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -5412,10 +6298,10 @@
   "pct_from_low": 35.551393632257366,
   "pos52": 51.011697755295614,
   "currency": "USD",
-  "pe_ltm": 18.213110761642465,
+  "pe_ltm": 18.11912193327491,
   "pe_fwd": null,
-  "ev_ebitda": 7.098059640778401,
-  "ps_ratio": 2.4682126894001084,
+  "ev_ebitda": 7.065153664226858,
+  "ps_ratio": 2.455475468291938,
   "revenue": 58944000000.0,
   "pe_mean_2y": 14.12,
   "ps_mean_2y": 2.49,
@@ -5426,7 +6312,7 @@
   "roic_trend": null,
   "debt_equity": 0.36354614108269884,
   "fcf_margin": 17.411441368078176,
-  "market_cap": 145486328764.0,
+  "market_cap": 144735546003.0,
   "beta": 0.5199884581727046,
   "vol30": 29.813607211819797,
   "downdev": 21.143373475656798,
@@ -5448,12 +6334,46 @@
   "analyst_detail": "Consensus $155.17 (range $122.0\u2013$185.0) \u00b7 13 buy / 5 hold / 0 sell",
   "analyst_low": 122.0,
   "analyst_high": 185.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": 30.4,
+    "ps_change": 5.0,
+    "sales_growth": 19.2,
+    "pe_change": -9.1,
+    "eps_growth": 43.5,
+    "share_effect": 4.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": 7.4,
+    "ps_change": -11.2,
+    "sales_growth": 20.5,
+    "pe_change": 12.9,
+    "eps_growth": -4.8,
+    "share_effect": 0.4
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 71.6,
+    "ps_change": -30.4,
+    "sales_growth": 120.5,
+    "pe_change": -35.1,
+    "eps_growth": 164.5,
+    "share_effect": 11.8
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5414,
+  "score": 0.542,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -5476,8 +6396,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.7568306961513699,
-    "detail": "LTM P/E 18.2 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.7590685253982163,
+    "detail": "LTM P/E 18.1 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -5558,11 +6478,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/COP?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/COP?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/COP?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -5723,10 +6645,14 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/XOM?modules=defaultKeyStatistics,financialData,summaryProfile,",
+   "history: could not build TTM series"
+  ],
   "sources": {
    "quote": "yahoo",
-   "earnings_bucket": "na"
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -5735,19 +6661,19 @@
   "type": "equity",
   "sector": "Industrials",
   "price": 18.2,
-  "change_pct": -2.1505376344086136,
+  "change_pct": 0.0,
   "high52": 27.0,
   "low52": 14.12,
   "pct_from_high": -32.592592592592595,
   "pct_from_low": 28.89518413597734,
   "pos52": 31.67701863354037,
   "currency": "USD",
-  "pe_ltm": 155.13738579861112,
+  "pe_ltm": 155.0521454861111,
   "pe_fwd": null,
-  "ev_ebitda": 27.235708368611256,
-  "ps_ratio": 4.828135628917225,
+  "ev_ebitda": 27.223034537945278,
+  "ps_ratio": 4.825482807434623,
   "revenue": 925400000.0,
-  "pe_mean_2y": 386.79,
+  "pe_mean_2y": 386.48,
   "ps_mean_2y": 5.43,
   "invested_capital": 2692508000.0,
   "excess_cash": 393792000.0,
@@ -5756,14 +6682,14 @@
   "roic_trend": null,
   "debt_equity": 0.6536112301757394,
   "fcf_margin": 16.998054895180463,
-  "market_cap": 4467956711.0,
-  "beta": 1.4382732758283856,
-  "vol30": 64.3839696503495,
-  "downdev": 35.2452374776771,
-  "ret1y": -26.226185650587762,
-  "earnings_date": null,
-  "earnings_days": null,
-  "earnings_confirmed": false,
+  "market_cap": 4465501790.0,
+  "beta": 0.025486546148442726,
+  "vol30": 64.11782815214849,
+  "downdev": 35.34725961378473,
+  "ret1y": -25.16447368421053,
+  "earnings_date": "2027-02-09",
+  "earnings_days": 55,
+  "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
   "insider": "buy",
@@ -5778,7 +6704,26 @@
   "analyst_detail": "Consensus $23.50 (range $20.0\u2013$28.0) \u00b7 4 buy / 0 hold / 0 sell",
   "analyst_low": 20.0,
   "analyst_high": 28.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -24.6,
+    "ps_change": -32.9,
+    "sales_growth": 19.9,
+    "share_effect": -6.3
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 79.8,
+    "ps_change": 75.7,
+    "sales_growth": 40.2,
+    "share_effect": -27.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -5888,11 +6833,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MIR?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MIR?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/MIR?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -5908,10 +6855,10 @@
   "pct_from_low": 50.907187718073956,
   "pos52": 51.30098452883263,
   "currency": "USD",
-  "pe_ltm": 78.2286086117647,
+  "pe_ltm": 77.77162755721925,
   "pe_fwd": null,
-  "ev_ebitda": 45.306237266968324,
-  "ps_ratio": 5.332343008821171,
+  "ev_ebitda": 45.03003992630899,
+  "ps_ratio": 5.301193538383028,
   "revenue": 13717000000.0,
   "pe_mean_2y": 215.92,
   "ps_mean_2y": 7.49,
@@ -5922,7 +6869,7 @@
   "roic_trend": null,
   "debt_equity": 0.27150403667895945,
   "fcf_margin": 9.404388714733543,
-  "market_cap": 73143749052.0,
+  "market_cap": 72716471766.0,
   "beta": -0.019299408706406514,
   "vol30": 42.22615501197565,
   "downdev": 34.10083205867736,
@@ -5944,7 +6891,28 @@
   "analyst_detail": "Consensus $243.57 (range $185.0\u2013$300.0) \u00b7 19 buy / 3 hold / 0 sell",
   "analyst_low": 185.0,
   "analyst_high": 300.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-08-15",
+    "to": "2026-08-17",
+    "price_return": -12.8,
+    "ps_change": -33.1,
+    "sales_growth": 30.6,
+    "pe_change": -53.8,
+    "eps_growth": 88.6,
+    "share_effect": -0.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-08-18",
+    "to": "2026-08-17",
+    "price_return": 177.9,
+    "ps_change": 54.3,
+    "sales_growth": 103.6,
+    "share_effect": -11.5
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -5973,7 +6941,7 @@
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
     "score": 0.0,
-    "detail": "LTM P/E 78.2 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "detail": "LTM P/E 77.8 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -6053,9 +7021,12 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/DASH?modules=defaultKeyStatistics,financialData,summaryProfile"
+  ],
   "sources": {
    "quote": "yahoo",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -6064,20 +7035,20 @@
   "name": "Zoom Communications, Inc.",
   "type": "equity",
   "sector": "Technology",
-  "price": 88.72,
-  "change_pct": 2.1649009672961714,
+  "price": 88.23,
+  "change_pct": -0.5522993688007156,
   "high52": 111.88,
   "low52": 72.72,
-  "pct_from_high": -20.70075080443332,
-  "pct_from_low": 22.002200220022004,
-  "pos52": 40.85801838610828,
+  "pct_from_high": -21.13872005720414,
+  "pct_from_low": 21.328382838283837,
+  "pos52": 39.60674157303373,
   "currency": "USD",
-  "pe_ltm": 13.522677767731777,
+  "pe_ltm": 13.444952470018125,
   "pe_fwd": null,
-  "ev_ebitda": 11.832520447590102,
-  "ps_ratio": 5.277533009884018,
+  "ev_ebitda": 11.734773376238305,
+  "ps_ratio": 5.247198942073448,
   "revenue": 4868769000.0,
-  "pe_mean_2y": 22.33,
+  "pe_mean_2y": 22.31,
   "ps_mean_2y": 5.52,
   "invested_capital": 2088725380.0,
   "excess_cash": 7719532620.0,
@@ -6086,11 +7057,11 @@
   "roic_trend": null,
   "debt_equity": 0.0,
   "fcf_margin": 29.698985513586702,
-  "market_cap": 25695089115.0,
-  "beta": 1.29329857188927,
-  "vol30": 56.869397158383414,
-  "downdev": 29.873717491821512,
-  "ret1y": -0.8936550491510209,
+  "market_cap": 25547399546.0,
+  "beta": -0.035234472124551226,
+  "vol30": 56.886520686348995,
+  "downdev": 29.90477024215858,
+  "ret1y": 1.9528541714813885,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -6104,16 +7075,50 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 113.33,
-  "analyst_upside": 27.738954012623985,
+  "analyst_upside": 28.448373569080804,
   "analyst_detail": "Consensus $113.33 (range $88.0\u2013$135.0) \u00b7 13 buy / 7 hold / 0 sell",
   "analyst_low": 88.0,
   "analyst_high": 135.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 0.4,
+    "ps_change": -6.7,
+    "sales_growth": 4.9,
+    "pe_change": -51.5,
+    "eps_growth": 106.9,
+    "share_effect": 2.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 23.3,
+    "ps_change": 5.2,
+    "sales_growth": 12.4,
+    "pe_change": -84.2,
+    "eps_growth": 679.6,
+    "share_effect": 4.3
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": -55.8,
+    "ps_change": -66.6,
+    "sales_growth": 28.8,
+    "pe_change": -83.0,
+    "eps_growth": 159.6,
+    "share_effect": 2.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.7439,
+  "score": 0.7482,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -6128,16 +7133,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.5914198161389173,
-    "detail": "+22.0% above 52-wk low, -20.7% from high \u2014 41th percentile of range",
+    "score": 0.6039325842696627,
+    "detail": "+21.3% above 52-wk low, -21.1% from high \u2014 40th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.8685076721968624,
-    "detail": "LTM P/E 13.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.870358274523378,
+    "detail": "LTM P/E 13.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -6218,10 +7223,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ZM?range=3y&interval=1d failed after 4 tries: HTTP 429 rate "
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ZM?range=3y&interval=1d failed after 4 tries: HTTP 429 rate ",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ZM?modules=defaultKeyStatistics,financialData,summaryProfile,c"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -6238,10 +7245,10 @@
   "pct_from_low": 30.439522998296415,
   "pos52": 50.321054410273724,
   "currency": "USD",
-  "pe_ltm": 30.59675283437678,
+  "pe_ltm": 30.535228535734614,
   "pe_fwd": null,
-  "ev_ebitda": 11.256253613295701,
-  "ps_ratio": 2.0403696924069576,
+  "ev_ebitda": 11.235518476447538,
+  "ps_ratio": 2.0362668938199446,
   "revenue": 184432000000.0,
   "pe_mean_2y": 19.97,
   "ps_mean_2y": 1.67,
@@ -6252,7 +7259,7 @@
   "roic_trend": null,
   "debt_equity": 0.21860016090104586,
   "fcf_margin": 10.381061854775744,
-  "market_cap": 376309463110.0,
+  "market_cap": 375552775761.0,
   "beta": 0.41540551021900185,
   "vol30": 27.312014687093296,
   "downdev": 18.850218319584243,
@@ -6274,12 +7281,46 @@
   "analyst_detail": "Consensus $242.63 (range $218.0\u2013$266.0) \u00b7 14 buy / 5 hold / 0 sell",
   "analyst_low": 218.0,
   "analyst_high": 266.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": 27.8,
+    "ps_change": 6.0,
+    "sales_growth": 21.6,
+    "pe_change": -34.9,
+    "eps_growth": 96.3,
+    "share_effect": -0.9
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": 28.2,
+    "ps_change": 24.2,
+    "sales_growth": 7.9,
+    "pe_change": 46.5,
+    "eps_growth": -12.6,
+    "share_effect": -4.3
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 64.1,
+    "ps_change": -1.7,
+    "sales_growth": 70.6,
+    "pe_change": -37.4,
+    "eps_growth": 162.0,
+    "share_effect": -2.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.4493,
+  "score": 0.4497,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -6302,8 +7343,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.46198207537198144,
-    "detail": "LTM P/E 30.6 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.4634469396253663,
+    "detail": "LTM P/E 30.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -6384,11 +7425,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CVX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CVX?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CVX?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -6396,18 +7439,18 @@
   "name": "CARRIER GLOBAL Corp",
   "type": "equity",
   "sector": "Industrials",
-  "price": 49.28,
-  "change_pct": -2.3191278493558007,
+  "price": 49.3,
+  "change_pct": 0.04058441558440751,
   "high52": 76.0,
   "low52": 49.28,
-  "pct_from_high": -35.1578947368421,
-  "pct_from_low": 0.0,
-  "pos52": 0.0,
+  "pct_from_high": -35.131578947368425,
+  "pct_from_low": 0.04058441558440751,
+  "pos52": 0.07485029940118271,
   "currency": "USD",
-  "pe_ltm": 25.40060072463768,
+  "pe_ltm": 25.436688446124762,
   "pe_fwd": null,
-  "ev_ebitda": 14.680427553685432,
-  "ps_ratio": 1.8536236423414725,
+  "ev_ebitda": 14.6970471746953,
+  "ps_ratio": 1.856257164850324,
   "revenue": 21747000000.0,
   "pe_mean_2y": 23.77,
   "ps_mean_2y": 2.4,
@@ -6418,11 +7461,11 @@
   "roic_trend": null,
   "debt_equity": 0.8572152999130687,
   "fcf_margin": 14.043316319492344,
-  "market_cap": 40310753350.0,
-  "beta": 1.133923084706133,
-  "vol30": 37.71816333176804,
-  "downdev": 26.358455438706823,
-  "ret1y": -6.913486966377025,
+  "market_cap": 40368024564.0,
+  "beta": 0.03150818166079316,
+  "vol30": 37.678418568930226,
+  "downdev": 26.425459929739013,
+  "ret1y": -6.2381133510840625,
   "earnings_date": "2027-02-04",
   "earnings_days": 50,
   "earnings_confirmed": true,
@@ -6436,16 +7479,44 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 64.17,
-  "analyst_upside": 30.2150974025974,
+  "analyst_upside": 30.162271805273843,
   "analyst_detail": "Consensus $64.17 (range $50.0\u2013$75.0) \u00b7 6 buy / 6 hold / 1 sell",
   "analyst_low": 50.0,
   "analyst_high": 75.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -7.7,
+    "ps_change": -17.2,
+    "sales_growth": 6.7,
+    "share_effect": 4.5
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": -14.0,
+    "ps_change": -29.4,
+    "sales_growth": 17.2,
+    "share_effect": 3.9
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": -5.7,
+    "ps_change": -25.8,
+    "sales_growth": 17.2,
+    "share_effect": 8.4
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.678,
+  "score": 0.6776,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -6460,15 +7531,15 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 1.0,
-    "detail": "+0.0% above 52-wk low, -35.2% from high \u2014 0th percentile of range",
+    "score": 0.9992514970059881,
+    "detail": "+0.0% above 52-wk low, -35.1% from high \u2014 0th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.585699982746722,
+    "score": 0.5848407512827438,
     "detail": "LTM P/E 25.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
@@ -6550,11 +7621,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CARR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/CARR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/CARR?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -6562,18 +7635,18 @@
   "name": "Alibaba Group Holding Ltd ADR",
   "type": "adr",
   "sector": "Consumer Discretionary",
-  "price": 82.9,
-  "change_pct": -2.8705330990040876,
+  "price": 82.85,
+  "change_pct": -0.060313630880592724,
   "high52": 177.18,
   "low52": 81.08,
-  "pct_from_high": -53.211423411220224,
-  "pct_from_low": 2.244696595954622,
-  "pos52": 1.8938605619146798,
+  "pct_from_high": -53.239643300598274,
+  "pct_from_low": 2.183029107054756,
+  "pos52": 1.8418314255983308,
   "currency": "USD",
-  "pe_ltm": 13.388613041611096,
+  "pe_ltm": 13.37245882702054,
   "pe_fwd": null,
-  "ev_ebitda": 13.129662015056818,
-  "ps_ratio": 1.3549259773251812,
+  "ev_ebitda": 13.112456858664773,
+  "ps_ratio": 1.3532911728145118,
   "revenue": 148182000000.0,
   "pe_mean_2y": null,
   "ps_mean_2y": null,
@@ -6584,11 +7657,11 @@
   "roic_trend": null,
   "debt_equity": 0.2347283631462079,
   "fcf_margin": 9.501828832111862,
-  "market_cap": 200775641172.0,
-  "beta": 1.034567972935892,
-  "vol30": 44.75804605395962,
-  "downdev": 23.240817198745443,
-  "ret1y": -46.74974306269271,
+  "market_cap": 200533392570.0,
+  "beta": 0.0003537176828366791,
+  "vol30": 44.76268225834807,
+  "downdev": 23.24160577796075,
+  "ret1y": -44.79978679458991,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -6602,7 +7675,7 @@
   "superinv_detail": "Duan Yongping - H&H International Investment (Q3 2026): Alibaba Group Holdings \u00b7 Sell -100.00% \u00b7 Change to portfolio: 0.15%",
   "weight_pct": 1.3514,
   "analyst_target": 167.38,
-  "analyst_upside": 101.90591073582628,
+  "analyst_upside": 102.02776101388051,
   "analyst_detail": "Consensus $167.38 (range $96.0\u2013$207.0) \u00b7 16 buy / 1 hold / 0 sell",
   "analyst_low": 96.0,
   "analyst_high": 207.0,
@@ -6611,7 +7684,7 @@
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6837,
+  "score": 0.6839,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -6626,7 +7699,7 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.9810613943808532,
+    "score": 0.9815816857440167,
     "detail": "+2.2% above 52-wk low, -53.2% from high \u2014 2th percentile of range",
     "weight": 0.2,
     "raw": {}
@@ -6634,7 +7707,7 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.8716996894854501,
+    "score": 0.8720843136423682,
     "detail": "LTM P/E 13.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
@@ -6716,10 +7789,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BABA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BABA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/BABA?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "history: missing quarterly revenue or net income"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -6736,10 +7812,10 @@
   "pct_from_low": 26.9145828880815,
   "pos52": 45.64455720671742,
   "currency": "USD",
-  "pe_ltm": 13.597554962734016,
+  "pe_ltm": 13.4970061684917,
   "pe_fwd": null,
-  "ev_ebitda": 12.075382291545543,
-  "ps_ratio": 0.38663832366101697,
+  "ev_ebitda": 12.006425499757752,
+  "ps_ratio": 0.3837792789755179,
   "revenue": 199125000000.0,
   "pe_mean_2y": 12.47,
   "ps_mean_2y": 0.44,
@@ -6750,7 +7826,7 @@
   "roic_trend": null,
   "debt_equity": 0.7336949090743358,
   "fcf_margin": 3.585687382297552,
-  "market_cap": 76989356199.0,
+  "market_cap": 76420048926.0,
   "beta": 0.3706141096227128,
   "vol30": 39.27942271031075,
   "downdev": 28.976127256673458,
@@ -6772,12 +7848,46 @@
   "analyst_detail": "Consensus $482.00 (range $406.0\u2013$523.0) \u00b7 10 buy / 4 hold / 0 sell",
   "analyst_low": 406.0,
   "analyst_high": 523.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": -1.2,
+    "ps_change": -8.0,
+    "sales_growth": 4.3,
+    "pe_change": 1.9,
+    "eps_growth": -3.1,
+    "share_effect": 3.0
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": -23.9,
+    "ps_change": -41.9,
+    "sales_growth": 20.3,
+    "pe_change": -18.5,
+    "eps_growth": -6.7,
+    "share_effect": 8.9
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": -20.4,
+    "ps_change": -53.6,
+    "sales_growth": 51.5,
+    "pe_change": -32.8,
+    "eps_growth": 18.4,
+    "share_effect": 13.2
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5668,
+  "score": 0.5673,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -6800,8 +7910,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.8667248818396662,
-    "detail": "LTM P/E 13.6 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.8691189007501976,
+    "detail": "LTM P/E 13.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -6882,11 +7992,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ELV?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ELV?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ELV?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -6938,7 +8050,41 @@
   "analyst_detail": null,
   "analyst_low": null,
   "analyst_high": null,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-01",
+    "to": "2026-12-01",
+    "price_return": 14.5,
+    "ps_change": 15.2,
+    "sales_growth": 0.4,
+    "pe_change": -3.9,
+    "eps_growth": 19.1,
+    "share_effect": -1.0
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-01",
+    "to": "2026-12-01",
+    "price_return": 13.0,
+    "ps_change": 2.7,
+    "sales_growth": 7.3,
+    "pe_change": 84.8,
+    "eps_growth": -38.8,
+    "share_effect": 2.5
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-02",
+    "to": "2026-12-01",
+    "price_return": -37.5,
+    "ps_change": -53.3,
+    "sales_growth": 28.4,
+    "pe_change": -24.8,
+    "eps_growth": -16.9,
+    "share_effect": 4.2
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -7048,7 +8194,10 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/TECH?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/TECH?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/TECH?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "analysts: no consensus target"
   ],
   "sources": {
    "quote": "stockanalysis",
@@ -7104,7 +8253,41 @@
   "analyst_detail": null,
   "analyst_low": null,
   "analyst_high": null,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-01",
+    "to": "2026-12-01",
+    "price_return": 14.5,
+    "ps_change": 11.3,
+    "sales_growth": 2.9,
+    "pe_change": 8.2,
+    "eps_growth": 5.8,
+    "share_effect": -0.0
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-01",
+    "to": "2026-12-01",
+    "price_return": 13.0,
+    "ps_change": 8.0,
+    "sales_growth": 4.6,
+    "pe_change": 14.2,
+    "eps_growth": -1.0,
+    "share_effect": 0.0
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-02",
+    "to": "2026-12-01",
+    "price_return": -37.5,
+    "ps_change": -39.1,
+    "sales_growth": 2.6,
+    "pe_change": -14.4,
+    "eps_growth": -27.0,
+    "share_effect": 0.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -7218,7 +8401,10 @@
    "quote: stockanalysis: https://stockanalysis.com/api/symbol/s/fnma/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: stockanalysis_alt: https://stockanalysis.com/api/symbol/e/fnma/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: nasdaq: nasdaq: no data",
-   "quote: finnhub: finnhub: no API key configured"
+   "quote: finnhub: finnhub: no API key configured",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/FNMA?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "analysts: no consensus target"
   ],
   "sources": {
    "earnings_bucket": "na"
@@ -7273,7 +8459,41 @@
   "analyst_detail": null,
   "analyst_low": null,
   "analyst_high": null,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-01",
+    "to": "2026-12-01",
+    "price_return": 14.5,
+    "ps_change": 14.5,
+    "sales_growth": 0.0,
+    "pe_change": 14.4,
+    "eps_growth": 0.0,
+    "share_effect": 0.0
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-01",
+    "to": "2026-12-01",
+    "price_return": 13.0,
+    "ps_change": 1.9,
+    "sales_growth": 11.0,
+    "pe_change": -8.7,
+    "eps_growth": 23.7,
+    "share_effect": -0.1
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-02",
+    "to": "2026-12-01",
+    "price_return": -37.5,
+    "ps_change": -42.6,
+    "sales_growth": 8.8,
+    "pe_change": -33.2,
+    "eps_growth": -6.5,
+    "share_effect": 0.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -7387,7 +8607,10 @@
    "quote: stockanalysis: https://stockanalysis.com/api/symbol/s/fmcc/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: stockanalysis_alt: https://stockanalysis.com/api/symbol/e/fmcc/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: nasdaq: nasdaq: no data",
-   "quote: finnhub: finnhub: no API key configured"
+   "quote: finnhub: finnhub: no API key configured",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/FMCC?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "analysts: no consensus target"
   ],
   "sources": {
    "earnings_bucket": "na"
@@ -7406,10 +8629,10 @@
   "pct_from_low": 30.39919697320671,
   "pos52": 44.40309028365194,
   "currency": "USD",
-  "pe_ltm": 25.101044834605176,
+  "pe_ltm": 24.98473134870604,
   "pe_fwd": null,
-  "ev_ebitda": 15.389290311939979,
-  "ps_ratio": 0.676140547730284,
+  "ev_ebitda": 15.329171324330117,
+  "ps_ratio": 0.6730074405396287,
   "revenue": 447567000000.0,
   "pe_mean_2y": 20.36,
   "ps_mean_2y": 0.81,
@@ -7420,7 +8643,7 @@
   "roic_trend": null,
   "debt_equity": 0.8974391669323133,
   "fcf_margin": 4.402245920722484,
-  "market_cap": 302618196526.0,
+  "market_cap": 301215921140.0,
   "beta": 0.3863166277713985,
   "vol30": 43.08428138100572,
   "downdev": 31.8472036330617,
@@ -7442,12 +8665,46 @@
   "analyst_detail": "Consensus $475.94 (range $385.0\u2013$531.0) \u00b7 15 buy / 3 hold / 0 sell",
   "analyst_low": 385.0,
   "analyst_high": 531.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": -1.0,
+    "ps_change": -4.8,
+    "sales_growth": 3.3,
+    "pe_change": -2.3,
+    "eps_growth": 1.3,
+    "share_effect": 0.7
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": -36.4,
+    "ps_change": -51.2,
+    "sales_growth": 25.6,
+    "pe_change": -25.4,
+    "eps_growth": -14.8,
+    "share_effect": 3.8
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": -31.5,
+    "ps_change": -59.8,
+    "sales_growth": 61.2,
+    "pe_change": -41.8,
+    "eps_growth": 17.7,
+    "share_effect": 5.7
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5178,
+  "score": 0.5184,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -7470,8 +8727,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.5928322658427339,
-    "detail": "LTM P/E 25.1 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.5956016345546181,
+    "detail": "LTM P/E 25.0 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -7552,11 +8809,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/UNH?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/UNH?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/UNH?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -7572,10 +8831,10 @@
   "pct_from_low": 35.69716891103806,
   "pos52": 81.76122012823005,
   "currency": "USD",
-  "pe_ltm": 37.258668175975416,
+  "pe_ltm": 37.50661113729289,
   "pe_fwd": null,
-  "ev_ebitda": 25.43625193143012,
-  "ps_ratio": 17.007341808971972,
+  "ev_ebitda": 25.603891747357483,
+  "ps_ratio": 17.120519517642037,
   "revenue": 32791000000.0,
   "pe_mean_2y": 35.98,
   "ps_mean_2y": 16.52,
@@ -7586,7 +8845,7 @@
   "roic_trend": null,
   "debt_equity": 2.455732195941579,
   "fcf_margin": 66.02116434387484,
-  "market_cap": 557687745258.0,
+  "market_cap": 561398955503.0,
   "beta": 0.8168574965338934,
   "vol30": 23.88153945799815,
   "downdev": 15.021088963459537,
@@ -7608,12 +8867,46 @@
   "analyst_detail": "Consensus $732.30 (range $535.0\u2013$800.0) \u00b7 28 buy / 3 hold / 0 sell",
   "analyst_low": 535.0,
   "analyst_high": 800.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": 12.4,
+    "ps_change": -5.4,
+    "sales_growth": 15.1,
+    "pe_change": -8.3,
+    "eps_growth": 22.7,
+    "share_effect": 3.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": 52.9,
+    "ps_change": 9.1,
+    "sales_growth": 30.2,
+    "pe_change": -8.0,
+    "eps_growth": 66.1,
+    "share_effect": 7.6
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 81.3,
+    "ps_change": 21.9,
+    "sales_growth": 31.7,
+    "pe_change": -25.4,
+    "eps_growth": 143.1,
+    "share_effect": 12.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5338,
+  "score": 0.5325,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -7636,8 +8929,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.3033650434291568,
-    "detail": "LTM P/E 37.3 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.29746163958826444,
+    "detail": "LTM P/E 37.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -7718,11 +9011,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MA?range=3y&interval=1d failed after 4 tries: HTTP 429 rate "
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MA?range=3y&interval=1d failed after 4 tries: HTTP 429 rate ",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/MA?modules=defaultKeyStatistics,financialData,summaryProfile,c"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -7730,13 +9025,13 @@
   "name": "U.S. Global Jets ETF",
   "type": "etf",
   "sector": null,
-  "price": 27.96,
-  "change_pct": -1.0615711252653952,
+  "price": 27.28,
+  "change_pct": -2.4320457796852635,
   "high52": 33.53,
   "low52": 23.64,
-  "pct_from_high": -16.611989263346256,
-  "pct_from_low": 18.274111675126907,
-  "pos52": 43.68048533872599,
+  "pct_from_high": -18.64002385923054,
+  "pct_from_low": 15.397631133671744,
+  "pos52": 36.80485338725986,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
@@ -7753,10 +9048,10 @@
   "debt_equity": null,
   "fcf_margin": null,
   "market_cap": null,
-  "beta": 1.2576605491434658,
-  "vol30": 46.14077059767645,
-  "downdev": 17.604776516558243,
-  "ret1y": -1.1315417256011373,
+  "beta": -0.10209891504587691,
+  "vol30": 46.45669407059275,
+  "downdev": 17.57960148814983,
+  "ret1y": -4.314275692739389,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -7802,20 +9097,20 @@
   "name": "Pagaya Technologies Ltd.",
   "type": "equity",
   "sector": "Finance",
-  "price": 14.26,
-  "change_pct": -1.3831258644536726,
+  "price": 14.02,
+  "change_pct": -1.6830294530154295,
   "high52": 26.03,
   "low52": 10.64,
-  "pct_from_high": -45.21705724164426,
-  "pct_from_low": 34.022556390977435,
-  "pos52": 23.5217673814165,
+  "pct_from_high": -46.13907030349597,
+  "pct_from_low": 31.76691729323307,
+  "pos52": 21.96231319038336,
   "currency": "USD",
-  "pe_ltm": 14.71199368465026,
+  "pe_ltm": 14.433240118443525,
   "pe_fwd": null,
-  "ev_ebitda": 6.537416190813841,
-  "ps_ratio": 0.9493027293967293,
+  "ev_ebitda": 6.451847641605504,
+  "ps_ratio": 0.9313159407329183,
   "revenue": 1261341000.0,
-  "pe_mean_2y": 18.53,
+  "pe_mean_2y": 18.47,
   "ps_mean_2y": 1.41,
   "invested_capital": 1041166820.0,
   "excess_cash": 263122180.0,
@@ -7824,11 +9119,11 @@
   "roic_trend": null,
   "debt_equity": 1.7171725168066965,
   "fcf_margin": 19.91816645934763,
-  "market_cap": 1197394454.0,
-  "beta": 1.9583470052664125,
-  "vol30": 63.183759829548926,
-  "downdev": 45.91308388240799,
-  "ret1y": -37.1806167400881,
+  "market_cap": 1174706980.0,
+  "beta": 0.306493608287678,
+  "vol30": 63.16485940193931,
+  "downdev": 45.90171161678249,
+  "ret1y": -34.66915191053123,
   "earnings_date": "2027-02-08",
   "earnings_days": 54,
   "earnings_confirmed": true,
@@ -7842,16 +9137,26 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 32.0,
-  "analyst_upside": 124.40392706872372,
+  "analyst_upside": 128.2453637660485,
   "analyst_detail": "Consensus $32.00 (range $26.0\u2013$38.0) \u00b7 6 buy / 0 hold / 0 sell",
   "analyst_low": 26.0,
   "analyst_high": 38.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -37.2,
+    "ps_change": -40.9,
+    "sales_growth": 14.9,
+    "share_effect": -7.5
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.7192,
+  "score": 0.7255,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -7866,16 +9171,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.764782326185835,
-    "detail": "+34.0% above 52-wk low, -45.2% from high \u2014 24th percentile of range",
+    "score": 0.7803768680961665,
+    "detail": "+31.8% above 52-wk low, -46.1% from high \u2014 22th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.8401906265559462,
-    "detail": "LTM P/E 14.7 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.8468276162275351,
+    "detail": "LTM P/E 14.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -7956,11 +9261,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/PGY?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/PGY?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/PGY?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -7968,8 +9275,8 @@
   "name": "AEVEX Corp.",
   "type": "equity",
   "sector": null,
-  "price": 16.83,
-  "change_pct": -0.11869436201782269,
+  "price": 16.13,
+  "change_pct": -4.159239453357096,
   "high52": 40.48,
   "low52": 9.26,
   "pct_from_high": null,
@@ -7991,10 +9298,10 @@
   "debt_equity": null,
   "fcf_margin": null,
   "market_cap": null,
-  "beta": 1.8862100214484117,
-  "vol30": 118.24936010063696,
-  "downdev": 78.48663348254141,
-  "ret1y": -50.80307697095632,
+  "beta": 0.0891113907261299,
+  "vol30": 119.2023503175438,
+  "downdev": 78.07001825288623,
+  "ret1y": -53.64495351056755,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -8008,7 +9315,7 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 23.56,
-  "analyst_upside": 39.9881164587047,
+  "analyst_upside": 46.06323620582765,
   "analyst_detail": "Consensus $23.56 (range $15.0\u2013$31.0) \u00b7 9 buy / 1 hold / 0 sell",
   "analyst_low": 15.0,
   "analyst_high": 31.0,
@@ -8122,7 +9429,10 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AVEX?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/AVEX?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/AVEX?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "history: could not build TTM series"
   ],
   "sources": {
    "quote": "stockanalysis",
@@ -8292,7 +9602,11 @@
    "quote: stockanalysis: https://stockanalysis.com/api/symbol/s/smegf/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: stockanalysis_alt: https://stockanalysis.com/api/symbol/e/smegf/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: nasdaq: nasdaq: no data",
-   "quote: finnhub: finnhub: no API key configured"
+   "quote: finnhub: finnhub: no API key configured",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/SMEGF?modules=defaultKeyStatistics,financialData,summaryProfil",
+   "analysts: no consensus target",
+   "history: https://data.sec.gov/api/xbrl/companyfacts/CIK0001830056.json failed after 4 tries: HTTP 404 (curl)"
   ],
   "sources": {
    "earnings_bucket": "na"
@@ -8303,18 +9617,18 @@
   "name": "ASML Holding NV",
   "type": "adr",
   "sector": "Technology",
-  "price": 1271.99,
-  "change_pct": 0.0330300337378259,
+  "price": 1317.39,
+  "change_pct": 3.5692104497676937,
   "high52": 1989.44,
   "low52": 1015.43,
-  "pct_from_high": -36.062912176290816,
-  "pct_from_low": 25.266143407226505,
-  "pos52": 26.340591985708567,
+  "pct_from_high": -33.78086295640984,
+  "pct_from_low": 29.737155687738216,
+  "pos52": 31.00173509512224,
   "currency": "USD",
-  "pe_ltm": 43.43624095004342,
+  "pe_ltm": 44.96209301830619,
   "pe_fwd": null,
-  "ev_ebitda": 33.134897196002186,
-  "ps_ratio": 12.777203061913871,
+  "ev_ebitda": 34.324328071474454,
+  "ps_ratio": 13.226047650953182,
   "revenue": 38366200000.0,
   "pe_mean_2y": null,
   "ps_mean_2y": null,
@@ -8325,11 +9639,11 @@
   "roic_trend": null,
   "debt_equity": 0.2238859752709086,
   "fcf_margin": 32.919079815045535,
-  "market_cap": 490212728114.0,
-  "beta": 1.7621051661543015,
-  "vol30": 62.35978970513463,
+  "market_cap": 507433189386.0,
+  "beta": -0.22955483804410473,
+  "vol30": 63.142325729542904,
   "downdev": 30.75245016044443,
-  "ret1y": 17.684230004163393,
+  "ret1y": 21.10367524038905,
   "earnings_date": "2027-01-27",
   "earnings_days": 42,
   "earnings_confirmed": true,
@@ -8343,7 +9657,7 @@
   "superinv_detail": "Valley Forge Capital Management (Q3 2026): ASML Holding NV \u00b7 Add 21.87% \u00b7 Change to portfolio: 2.68%",
   "weight_pct": 1.3514,
   "analyst_target": 2466.95,
-  "analyst_upside": 93.9441347809338,
+  "analyst_upside": 87.26041642945518,
   "analyst_detail": "Consensus $2,466.95 (range $2100.0\u2013$2692.370087) \u00b7 6 buy / 0 hold / 0 sell",
   "analyst_low": 2100.0,
   "analyst_high": 2692.370087,
@@ -8352,7 +9666,7 @@
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6166,
+  "score": 0.5938,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -8367,16 +9681,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.7365940801429143,
-    "detail": "+25.3% above 52-wk low, -36.1% from high \u2014 26th percentile of range",
+    "score": 0.6899826490487776,
+    "detail": "+29.7% above 52-wk low, -33.8% from high \u2014 31th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.1562799773799186,
-    "detail": "LTM P/E 43.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.11995016623080501,
+    "detail": "LTM P/E 45.0 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -8457,11 +9771,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ASML?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ASML?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ASML?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "history: missing quarterly revenue or net income"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -8477,10 +9794,10 @@
   "pct_from_low": 83.69897619997342,
   "pos52": 74.53526463275053,
   "currency": "USD",
-  "pe_ltm": 30.517448076093242,
+  "pe_ltm": 31.58071349859869,
   "pe_fwd": null,
-  "ev_ebitda": 19.119715280675013,
-  "ps_ratio": 13.581021236180002,
+  "ev_ebitda": 19.806543727111304,
+  "ps_ratio": 14.054200718512096,
   "revenue": 121228300000.0,
   "pe_mean_2y": null,
   "ps_mean_2y": null,
@@ -8491,7 +9808,7 @@
   "roic_trend": null,
   "debt_equity": 0.22608979331273463,
   "fcf_margin": 35.48849567304004,
-  "market_cap": 1646404116726.0,
+  "market_cap": 1703766860964.0,
   "beta": 0.06264908800060744,
   "vol30": 38.79374970823392,
   "downdev": 24.997442193040825,
@@ -8518,7 +9835,7 @@
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5931,
+  "score": 0.5873,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -8541,8 +9858,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.4638702839025418,
-    "detail": "LTM P/E 30.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.43855444050955494,
+    "detail": "LTM P/E 31.6 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -8622,10 +9939,14 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/TSM?modules=defaultKeyStatistics,financialData,summaryProfile,",
+   "history: no us-gaap facts"
+  ],
   "sources": {
    "quote": "yahoo",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -8633,18 +9954,18 @@
   "name": "INTEL CORP",
   "type": "equity",
   "sector": "Technology",
-  "price": 51.32,
-  "change_pct": -1.0412649440802142,
+  "price": 52.1,
+  "change_pct": 1.5198752922837122,
   "high52": 140.94,
   "low52": 36.05,
-  "pct_from_high": -63.58734213140343,
-  "pct_from_low": 42.35783633841888,
-  "pos52": 14.558108494613409,
+  "pct_from_high": -63.03391514119484,
+  "pct_from_low": 44.52149791955618,
+  "pos52": 15.301744684908003,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
-  "ev_ebitda": 29.699560155920775,
-  "ps_ratio": 5.1603357425311716,
+  "ev_ebitda": 30.09712126000843,
+  "ps_ratio": 5.23173471704539,
   "revenue": 52853000000.0,
   "pe_mean_2y": null,
   "ps_mean_2y": 4.7,
@@ -8655,11 +9976,11 @@
   "roic_trend": null,
   "debt_equity": 0.4076355649670549,
   "fcf_margin": -9.751575123455622,
-  "market_cap": 272739225000.0,
-  "beta": 1.692551536385767,
-  "vol30": 92.14718641837032,
-  "downdev": 57.548134638070294,
-  "ret1y": 35.73128801904257,
+  "market_cap": 276512875000.0,
+  "beta": -0.228908424007301,
+  "vol30": 92.22706789194535,
+  "downdev": 57.64101862383999,
+  "ret1y": 38.89629432151427,
   "earnings_date": "2027-01-28",
   "earnings_days": 43,
   "earnings_confirmed": true,
@@ -8673,16 +9994,44 @@
   "superinv_detail": "Stephen Mandel - Lone Pine Capital (Q3 2026): Intel Corp. \u00b7 Buy \u00b7 Change to portfolio: 4.70%",
   "weight_pct": 1.3514,
   "analyst_target": 87.14,
-  "analyst_upside": 69.79734996102884,
+  "analyst_upside": 67.2552783109405,
   "analyst_detail": "Consensus $87.14 (range $60.0\u2013$140.0) \u00b7 7 buy / 23 hold / 1 sell",
   "analyst_low": 60.0,
   "analyst_high": 140.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": 39.6,
+    "ps_change": 43.3,
+    "sales_growth": 14.1,
+    "share_effect": -14.6
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 12.9,
+    "ps_change": 28.1,
+    "sales_growth": 10.5,
+    "share_effect": -20.2
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 2.9,
+    "ps_change": 71.5,
+    "sales_growth": -22.1,
+    "share_effect": -23.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6918,
+  "score": 0.6888,
   "score_partial": true,
   "score_n": "4 of 6",
   "score_parts": [
@@ -8697,8 +10046,8 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.8544189150538659,
-    "detail": "+42.4% above 52-wk low, -63.6% from high \u2014 15th percentile of range",
+    "score": 0.84698255315092,
+    "detail": "+44.5% above 52-wk low, -63.0% from high \u2014 15th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
@@ -8787,11 +10136,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/INTC?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/INTC?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/INTC?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -8807,10 +10158,10 @@
   "pct_from_low": 183.74242907236209,
   "pos52": 73.5360408250053,
   "currency": "USD",
-  "pe_ltm": 158.77341196424453,
+  "pe_ltm": 166.95371005790082,
   "pe_fwd": null,
-  "ev_ebitda": 101.66508522917289,
-  "ps_ratio": 19.870167754987154,
+  "ev_ebitda": 106.95944059435652,
+  "ps_ratio": 20.893915329570714,
   "revenue": 34639000000.0,
   "pe_mean_2y": 132.52,
   "ps_mean_2y": 13.52,
@@ -8821,7 +10172,7 @@
   "roic_trend": null,
   "debt_equity": 0.051143668947126145,
   "fcf_margin": 16.52472646438985,
-  "market_cap": 688282740865.0,
+  "market_cap": 723744333101.0,
   "beta": 0.036377787441402035,
   "vol30": 99.98036733236668,
   "downdev": 47.81673469659937,
@@ -8843,7 +10194,30 @@
   "analyst_detail": "Consensus $661.25 (range $540.0\u2013$1250.0) \u00b7 28 buy / 4 hold / 0 sell",
   "analyst_low": 540.0,
   "analyst_high": 1250.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-11-13",
+    "to": "2026-11-13",
+    "price_return": 115.4,
+    "ps_change": 53.1,
+    "sales_growth": 42.4,
+    "pe_change": 6.6,
+    "eps_growth": 102.0,
+    "share_effect": -1.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-11-14",
+    "to": "2026-11-13",
+    "price_return": 345.5,
+    "ps_change": 125.8,
+    "sales_growth": 101.2,
+    "pe_change": -84.4,
+    "eps_growth": 2749.7,
+    "share_effect": -1.9
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
@@ -8872,7 +10246,7 @@
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
     "score": 0.0,
-    "detail": "LTM P/E 158.8 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "detail": "LTM P/E 167.0 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -8952,10 +10326,13 @@
   "thin": false,
   "alias": null,
   "stale": false,
-  "errors": [],
+  "errors": [
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/AMD?modules=defaultKeyStatistics,financialData,summaryProfile,"
+  ],
   "sources": {
    "quote": "yahoo",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -8963,20 +10340,20 @@
   "name": "MICROSOFT CORP",
   "type": "equity",
   "sector": "Technology",
-  "price": 422.28,
-  "change_pct": -1.3802284032789243,
+  "price": 420.03,
+  "change_pct": -0.5328218243819267,
   "high52": 555.8,
   "low52": 352.83,
-  "pct_from_high": -24.02302986685858,
-  "pct_from_low": 19.683700365615167,
-  "pos52": 34.21687934177465,
+  "pct_from_high": -24.427851745232097,
+  "pct_from_low": 19.045999489839296,
+  "pos52": 33.108341134157754,
   "currency": "USD",
-  "pe_ltm": 23.448072294035843,
+  "pe_ltm": 23.303572736498964,
   "pe_fwd": null,
-  "ev_ebitda": 15.996238968963365,
-  "ps_ratio": 9.450836764982416,
+  "ev_ebitda": 15.89649921780865,
+  "ps_ratio": 9.392595656128425,
   "revenue": 331839000000.0,
-  "pe_mean_2y": 32.16,
+  "pe_mean_2y": 32.14,
   "ps_mean_2y": 12.01,
   "invested_capital": 412474780000.0,
   "excess_cash": 70206220000.0,
@@ -8985,11 +10362,11 @@
   "roic_trend": null,
   "debt_equity": 0.09108314665666034,
   "fcf_margin": 23.45203547503458,
-  "market_cap": 3136156221255.0,
-  "beta": 1.109533419006175,
-  "vol30": 38.720359007003054,
-  "downdev": 20.994691763300885,
-  "ret1y": -11.754748918563095,
+  "market_cap": 3116829549934.0,
+  "beta": -0.02562444190678935,
+  "vol30": 37.47054038573593,
+  "downdev": 21.01330730068753,
+  "ret1y": -11.539109557305927,
   "earnings_date": "2027-01-27",
   "earnings_days": 42,
   "earnings_confirmed": true,
@@ -9003,16 +10380,50 @@
   "superinv_detail": "AltaRock Partners (Q3 2026): Microsoft Corp. \u00b7 Add 13.13% \u00b7 Change to portfolio: 3.73%",
   "weight_pct": 1.3514,
   "analyst_target": 632.89,
-  "analyst_upside": 49.874490859145595,
+  "analyst_upside": 50.67733257148299,
   "analyst_detail": "Consensus $632.89 (range $440.0\u2013$750.0) \u00b7 35 buy / 4 hold / 0 sell",
   "analyst_low": 440.0,
   "analyst_high": 750.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -11.8,
+    "ps_change": -25.5,
+    "sales_growth": 18.1,
+    "pe_change": -33.2,
+    "eps_growth": 31.9,
+    "share_effect": 0.2
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 13.3,
+    "ps_change": -28.2,
+    "sales_growth": 57.4,
+    "pe_change": -37.4,
+    "eps_growth": 80.9,
+    "share_effect": 0.3
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 29.7,
+    "ps_change": -36.1,
+    "sales_growth": 99.8,
+    "pe_change": -38.1,
+    "eps_growth": 109.4,
+    "share_effect": 1.6
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.7545,
+  "score": 0.7587,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -9027,16 +10438,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.6578312065822536,
-    "detail": "+19.7% above 52-wk low, -24.0% from high \u2014 34th percentile of range",
+    "score": 0.6689165886584225,
+    "detail": "+19.0% above 52-wk low, -24.4% from high \u2014 33th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.6321887549039085,
-    "detail": "LTM P/E 23.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.6356292205595484,
+    "detail": "LTM P/E 23.3 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -9117,11 +10528,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/MSFT?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -9287,7 +10700,10 @@
    "quote: stockanalysis: https://stockanalysis.com/api/symbol/s/mraay/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: stockanalysis_alt: https://stockanalysis.com/api/symbol/e/mraay/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: nasdaq: nasdaq: no data",
-   "quote: finnhub: finnhub: no API key configured"
+   "quote: finnhub: finnhub: no API key configured",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/MRAAY?modules=defaultKeyStatistics,financialData,summaryProfil",
+   "analysts: no consensus target"
   ],
   "sources": {
    "earnings_bucket": "na"
@@ -9306,10 +10722,10 @@
   "pct_from_low": 0.0,
   "pos52": 0.0,
   "currency": "USD",
-  "pe_ltm": 29.109940068493152,
+  "pe_ltm": 29.26769691780822,
   "pe_fwd": null,
-  "ev_ebitda": 20.610367658889782,
-  "ps_ratio": 4.335522988924512,
+  "ev_ebitda": 20.71413435237329,
+  "ps_ratio": 4.35901868988633,
   "revenue": 27448000000.0,
   "pe_mean_2y": 36.88,
   "ps_mean_2y": 5.28,
@@ -9320,7 +10736,7 @@
   "roic_trend": null,
   "debt_equity": 0.5093951093951093,
   "fcf_margin": 19.294666278053047,
-  "market_cap": 119001435000.0,
+  "market_cap": 119646345000.0,
   "beta": 1.2498703137812568,
   "vol30": 66.28486404532948,
   "downdev": 32.18608807111271,
@@ -9342,12 +10758,46 @@
   "analyst_detail": "Consensus $464.23 (range $365.0\u2013$539.0) \u00b7 10 buy / 4 hold / 0 sell",
   "analyst_low": 365.0,
   "analyst_high": 539.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": -8.1,
+    "ps_change": -23.1,
+    "sales_growth": 19.4,
+    "pe_change": -3.5,
+    "eps_growth": -4.7,
+    "share_effect": 0.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": 29.0,
+    "ps_change": -11.6,
+    "sales_growth": 41.6,
+    "pe_change": -4.5,
+    "eps_growth": 35.1,
+    "share_effect": 3.1
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 81.5,
+    "ps_change": 6.7,
+    "sales_growth": 64.9,
+    "pe_change": -5.0,
+    "eps_growth": 91.0,
+    "share_effect": 3.2
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.697,
+  "score": 0.6961,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -9370,8 +10820,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.4973823793215916,
-    "detail": "LTM P/E 29.1 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.49362626386170905,
+    "detail": "LTM P/E 29.3 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -9452,11 +10902,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ETN?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/ETN?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/ETN?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -9464,18 +10916,18 @@
   "name": "Bullish",
   "type": "equity",
   "sector": "Finance",
-  "price": 22.11,
-  "change_pct": 3.851573508689527,
+  "price": 22.33,
+  "change_pct": 0.9950248756218855,
   "high52": 45.52,
   "low52": 17.38,
-  "pct_from_high": -51.427943760984185,
-  "pct_from_low": 27.215189873417728,
-  "pos52": 16.808813077469793,
+  "pct_from_high": -50.94463971880493,
+  "pct_from_low": 28.481012658227844,
+  "pos52": 17.590618336886987,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
   "ev_ebitda": null,
-  "ps_ratio": 0.014395517297098938,
+  "ps_ratio": 0.014548661097437075,
   "revenue": 244970328000.0,
   "pe_mean_2y": null,
   "ps_mean_2y": null,
@@ -9486,11 +10938,11 @@
   "roic_trend": null,
   "debt_equity": 0.192218611666548,
   "fcf_margin": -0.006292598832622701,
-  "market_cap": 3526474594.0,
-  "beta": 2.5184895146227646,
-  "vol30": 97.2662488515779,
-  "downdev": 46.54350830280795,
-  "ret1y": -49.21910886541112,
+  "market_cap": 3563990281.0,
+  "beta": -0.7619856549657212,
+  "vol30": 97.16736225107559,
+  "downdev": 46.68849562590778,
+  "ret1y": -47.37214235210936,
   "earnings_date": "2027-02-04",
   "earnings_days": 50,
   "earnings_confirmed": true,
@@ -9504,7 +10956,7 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 33.73,
-  "analyst_upside": 52.55540479421076,
+  "analyst_upside": 51.05239587998208,
   "analyst_detail": "Consensus $33.73 (range $21.0\u2013$50.0) \u00b7 3 buy / 7 hold / 0 sell",
   "analyst_low": 21.0,
   "analyst_high": 50.0,
@@ -9513,7 +10965,7 @@
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6028,
+  "score": 0.5996,
   "score_partial": true,
   "score_n": "4 of 6",
   "score_parts": [
@@ -9528,8 +10980,8 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.831911869225302,
-    "detail": "+27.2% above 52-wk low, -51.4% from high \u2014 17th percentile of range",
+    "score": 0.8240938166311301,
+    "detail": "+28.5% above 52-wk low, -50.9% from high \u2014 18th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
@@ -9618,11 +11070,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BLSH?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/BLSH?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/BLSH?modules=defaultKeyStatistics,financialData,summaryProfile",
+   "history: no us-gaap facts"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -9630,13 +11085,13 @@
   "name": "iShares Silver Trust",
   "type": "etf",
   "sector": null,
-  "price": 38.58,
-  "change_pct": 2.1986754966887374,
+  "price": 37.4,
+  "change_pct": -3.058579574909279,
   "high52": 105.6,
   "low52": 36.84,
-  "pct_from_high": -63.465909090909086,
-  "pct_from_low": 4.723127035830604,
-  "pos52": 2.5305410122163976,
+  "pct_from_high": -64.58333333333333,
+  "pct_from_low": 1.520086862106393,
+  "pos52": 0.8144269924374568,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
@@ -9653,10 +11108,10 @@
   "debt_equity": null,
   "fcf_margin": null,
   "market_cap": null,
-  "beta": 0.6374155371452106,
-  "vol30": 55.448427582860916,
-  "downdev": 55.036976580845256,
-  "ret1y": -31.22994652406418,
+  "beta": 0.03137808519864483,
+  "vol30": 55.847252779729274,
+  "downdev": 54.79997615707383,
+  "ret1y": -35.639304766821546,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -9702,21 +11157,21 @@
   "name": "IDEAYA Biosciences, Inc.",
   "type": "equity",
   "sector": "Health Care",
-  "price": 27.06,
-  "change_pct": 0.5200594353640304,
+  "price": 26.525,
+  "change_pct": -1.9770879526977096,
   "high52": 42.48,
   "low52": 25.56,
-  "pct_from_high": -36.29943502824858,
-  "pct_from_low": 5.868544600938967,
-  "pos52": 8.865248226950355,
+  "pct_from_high": -37.55885122410546,
+  "pct_from_low": 3.7754303599374017,
+  "pos52": 5.703309692671395,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
   "ev_ebitda": null,
-  "ps_ratio": 11.963582826574003,
+  "ps_ratio": 11.709367742672946,
   "revenue": 218710000.0,
   "pe_mean_2y": null,
-  "ps_mean_2y": 295.51,
+  "ps_mean_2y": 294.95,
   "invested_capital": 387920200.0,
   "excess_cash": 635013800.0,
   "roic_detail": "NOPAT $-0.13B (op income $-0.16B \u00d7 79% after tax) \u00f7 invested capital $0.39B (debt $0.00B + equity $1.02B \u2212 excess cash $0.64B; operating cash held back at 2% of revenue = $0.00B)",
@@ -9724,11 +11179,11 @@
   "roic_trend": null,
   "debt_equity": 0.0,
   "fcf_margin": -76.38608202642769,
-  "market_cap": 2616555200.0,
-  "beta": 1.0848872242129441,
-  "vol30": 56.40340375367578,
-  "downdev": 28.608735875628565,
-  "ret1y": -20.458553791887134,
+  "market_cap": 2560955819.0,
+  "beta": -0.19788209730837342,
+  "vol30": 56.552511326774045,
+  "downdev": 28.607817733632206,
+  "ret1y": -20.512436320047943,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -9742,16 +11197,44 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 50.82,
-  "analyst_upside": 87.8048780487805,
+  "analyst_upside": 91.59283694627712,
   "analyst_detail": "Consensus $50.82 (range $30.0\u2013$66.0) \u00b7 12 buy / 0 hold / 0 sell",
   "analyst_low": 30.0,
   "analyst_high": 66.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -21.6,
+    "ps_change": -96.8,
+    "sales_growth": 2804.9,
+    "share_effect": -15.7
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": -24.4,
+    "ps_change": -72.7,
+    "sales_growth": 375.0,
+    "share_effect": -41.7
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": 21.8,
+    "ps_change": -51.7,
+    "sales_growth": 587.8,
+    "share_effect": -63.3
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6345,
+  "score": 0.6472,
   "score_partial": true,
   "score_n": "4 of 6",
   "score_parts": [
@@ -9766,8 +11249,8 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.9113475177304965,
-    "detail": "+5.9% above 52-wk low, -36.3% from high \u2014 9th percentile of range",
+    "score": 0.942966903073286,
+    "detail": "+3.8% above 52-wk low, -37.6% from high \u2014 6th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
@@ -9856,10 +11339,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/IDYA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/IDYA?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/IDYA?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -10026,7 +11511,10 @@
    "quote: stockanalysis: https://stockanalysis.com/api/symbol/s/evvty/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: stockanalysis_alt: https://stockanalysis.com/api/symbol/e/evvty/history?range=5Y failed after 4 tries: HTTP 400 (curl)",
    "quote: nasdaq: nasdaq: no data",
-   "quote: finnhub: finnhub: no API key configured"
+   "quote: finnhub: finnhub: no API key configured",
+   "fundamentals: fundamentals/nasdaq: nasdaq financials: no data",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/EVVTY?modules=defaultKeyStatistics,financialData,summaryProfil",
+   "analysts: no consensus target"
   ],
   "sources": {
    "earnings_bucket": "na"
@@ -10037,13 +11525,13 @@
   "name": "Vanguard Growth ETF",
   "type": "etf",
   "sector": null,
-  "price": 76.3,
-  "change_pct": -1.101749837977976,
+  "price": 76.445,
+  "change_pct": 0.19003931847968025,
   "high52": 92.64,
   "low52": 70.002,
-  "pct_from_high": -17.638169257340245,
-  "pct_from_low": 8.996885803262767,
-  "pos52": 27.82047884088701,
+  "pct_from_high": -17.481649395509507,
+  "pct_from_low": 9.204022742207362,
+  "pos52": 28.460994787525383,
   "currency": "USD",
   "pe_ltm": null,
   "pe_fwd": null,
@@ -10060,10 +11548,10 @@
   "debt_equity": null,
   "fcf_margin": null,
   "market_cap": null,
-  "beta": 1.26364767355502,
-  "vol30": 37.1087860022775,
-  "downdev": 14.944420190502697,
-  "ret1y": -5.659210900503231,
+  "beta": -0.0469147919054796,
+  "vol30": 36.9571043581249,
+  "downdev": 14.98514784162133,
+  "ret1y": -5.010127117064512,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -10109,11 +11597,11 @@
   "name": "Fidelity Wise Origin Bitcoin Fund",
   "type": "etf",
   "sector": null,
-  "price": 39.43,
-  "change_pct": -2.4009900990098982,
+  "price": 37.14,
+  "change_pct": -5.807760588384476,
   "high52": 85.12,
-  "low52": 39.43,
-  "pct_from_high": -53.67716165413534,
+  "low52": 37.14,
+  "pct_from_high": -56.36748120300752,
   "pct_from_low": 0.0,
   "pos52": 0.0,
   "currency": "USD",
@@ -10132,10 +11620,10 @@
   "debt_equity": null,
   "fcf_margin": null,
   "market_cap": null,
-  "beta": 1.2887034780740714,
-  "vol30": 57.66882343591191,
-  "downdev": 32.64975418707347,
-  "ret1y": -49.87924240498284,
+  "beta": -0.13876208289665315,
+  "vol30": 57.99800410225602,
+  "downdev": 32.79628103065508,
+  "ret1y": -50.30773347605031,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -10251,21 +11739,21 @@
   "name": "Figure Technology Solutions, Inc.",
   "type": "equity",
   "sector": "Finance",
-  "price": 26.05,
-  "change_pct": -2.5439580995136537,
+  "price": 25.03,
+  "change_pct": -3.915547024952014,
   "high52": 73.91,
   "low52": 20.9,
-  "pct_from_high": -64.75443106480854,
-  "pct_from_low": 24.641148325358863,
-  "pos52": 9.715148085266936,
+  "pct_from_high": -66.13448789067785,
+  "pct_from_low": 19.76076555023925,
+  "pos52": 7.790982833427661,
   "currency": "USD",
-  "pe_ltm": 43.84130459143271,
+  "pe_ltm": 42.13954757280103,
   "pe_fwd": null,
   "ev_ebitda": null,
-  "ps_ratio": 25.799728088840432,
+  "ps_ratio": 24.798278228642776,
   "revenue": 227464000.0,
-  "pe_mean_2y": 51.87,
-  "ps_mean_2y": 17.32,
+  "pe_mean_2y": 51.75,
+  "ps_mean_2y": 17.28,
   "invested_capital": 503277280.0,
   "excess_cash": 1666565720.0,
   "roic_detail": "NOPAT $-0.09B (op income $-0.11B \u00d7 79% after tax) \u00f7 invested capital $0.50B (debt $0.94B + equity $1.23B \u2212 excess cash $1.67B; operating cash held back at 2% of revenue = $0.00B)",
@@ -10273,11 +11761,11 @@
   "roic_trend": null,
   "debt_equity": 0.7657738962300847,
   "fcf_margin": -42.085780607041116,
-  "market_cap": 5868509350.0,
-  "beta": 2.525993386655225,
-  "vol30": 81.66449875812278,
-  "downdev": 55.39102102267982,
-  "ret1y": -36.710398445092316,
+  "market_cap": 5640715559.0,
+  "beta": -0.3171564950174375,
+  "vol30": 82.69404941645956,
+  "downdev": 55.20184770301743,
+  "ret1y": -34.269957983193265,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -10291,16 +11779,28 @@
   "superinv_detail": "No Dataroma change",
   "weight_pct": 1.3514,
   "analyst_target": 42.54,
-  "analyst_upside": 63.301343570057576,
+  "analyst_upside": 69.95605273671593,
   "analyst_detail": "Consensus $42.54 (range $28.0\u2013$70.0) \u00b7 9 buy / 3 hold / 0 sell",
   "analyst_low": 28.0,
   "analyst_high": 70.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -35.3,
+    "ps_change": -67.0,
+    "sales_growth": 86.6,
+    "pe_change": -71.1,
+    "eps_growth": 123.9,
+    "share_effect": 5.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.5193,
+  "score": 0.5346,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -10315,16 +11815,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.9028485191473307,
-    "detail": "+24.6% above 52-wk low, -64.8% from high \u2014 10th percentile of range",
+    "score": 0.9220901716657234,
+    "detail": "+19.8% above 52-wk low, -66.1% from high \u2014 8th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.1466356049658879,
-    "detail": "LTM P/E 43.8 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.18715362921902312,
+    "detail": "LTM P/E 42.1 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -10405,10 +11905,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/FIGR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/FIGR?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/FIGR?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -10425,10 +11927,10 @@
   "pct_from_low": 2.9505535055350567,
   "pos52": 4.253191489361704,
   "currency": "USD",
-  "pe_ltm": 35.40030497396094,
+  "pe_ltm": 35.61926337005508,
   "pe_fwd": null,
-  "ev_ebitda": 16.79333392211993,
-  "ps_ratio": 2.4467659652164886,
+  "ev_ebitda": 16.902132109977607,
+  "ps_ratio": 2.4618997317689404,
   "revenue": 28893000000.0,
   "pe_mean_2y": 58.13,
   "ps_mean_2y": 5.8,
@@ -10439,7 +11941,7 @@
   "roic_trend": null,
   "debt_equity": 1.9211618257261411,
   "fcf_margin": 9.261758903540649,
-  "market_cap": 70694409033.0,
+  "market_cap": 71131668950.0,
   "beta": 1.5489035329407548,
   "vol30": 49.846830830403036,
   "downdev": 31.208937206138916,
@@ -10461,12 +11963,46 @@
   "analyst_detail": "Consensus $2,141.67 (range $1600.0\u2013$2600.0) \u00b7 10 buy / 2 hold / 0 sell",
   "analyst_low": 1600.0,
   "analyst_high": 2600.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": -29.1,
+    "ps_change": -50.3,
+    "sales_growth": 42.8,
+    "pe_change": -25.7,
+    "eps_growth": -4.5,
+    "share_effect": -0.1
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": -13.1,
+    "ps_change": -64.8,
+    "sales_growth": 149.5,
+    "pe_change": -50.6,
+    "eps_growth": 75.8,
+    "share_effect": -1.1
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 18.4,
+    "ps_change": -70.6,
+    "sales_growth": 312.2,
+    "pe_change": -94.6,
+    "eps_growth": 2097.4,
+    "share_effect": -2.3
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.7364,
+  "score": 0.7352,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -10489,8 +12025,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.34761178633426326,
-    "detail": "LTM P/E 35.4 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.34239849118916477,
+    "detail": "LTM P/E 35.6 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -10571,10 +12107,12 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MELI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/MELI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/MELI?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -10591,10 +12129,10 @@
   "pct_from_low": 29.09559216601058,
   "pos52": 48.493439170581546,
   "currency": "USD",
-  "pe_ltm": 23.701627664306617,
+  "pe_ltm": 23.94341727839139,
   "pe_fwd": null,
-  "ev_ebitda": 17.68451830718993,
-  "ps_ratio": 3.7176477655734064,
+  "ev_ebitda": 17.836586073146115,
+  "ps_ratio": 3.755572950766269,
   "revenue": 67535000000.0,
   "pe_mean_2y": 48.02,
   "ps_mean_2y": 3.91,
@@ -10605,7 +12143,7 @@
   "roic_trend": null,
   "debt_equity": 1.8763783386424895,
   "fcf_margin": 23.324202265491966,
-  "market_cap": 251071341848.0,
+  "market_cap": 253632619230.0,
   "beta": 0.641906931475618,
   "vol30": 43.279338654696126,
   "downdev": 43.496319224180915,
@@ -10627,12 +12165,46 @@
   "analyst_detail": "Consensus $287.30 (range $243.0\u2013$345.0) \u00b7 13 buy / 7 hold / 0 sell",
   "analyst_low": 243.0,
   "analyst_high": 345.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-15",
+    "to": "2026-12-15",
+    "price_return": -13.9,
+    "ps_change": -18.3,
+    "sales_growth": 5.9,
+    "pe_change": -44.9,
+    "eps_growth": 56.1,
+    "share_effect": -0.5
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-15",
+    "price_return": 63.7,
+    "ps_change": 48.9,
+    "sales_growth": 13.5,
+    "pe_change": -76.5,
+    "eps_growth": 596.1,
+    "share_effect": -3.1
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-16",
+    "to": "2026-12-15",
+    "price_return": 110.9,
+    "ps_change": 94.3,
+    "sales_growth": 14.3,
+    "pe_change": 55.1,
+    "eps_growth": 36.1,
+    "share_effect": -5.0
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6094,
+  "score": 0.608,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -10655,8 +12227,8 @@
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.6261517222784139,
-    "detail": "LTM P/E 23.7 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.6203948267049669,
+    "detail": "LTM P/E 23.9 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -10737,11 +12309,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/IBM?range=3y&interval=1d failed after 4 tries: HTTP 429 rate"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/IBM?range=3y&interval=1d failed after 4 tries: HTTP 429 rate",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/IBM?modules=defaultKeyStatistics,financialData,summaryProfile,"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -10749,18 +12323,18 @@
   "name": "JD.com Inc ADR",
   "type": "adr",
   "sector": "Consumer Discretionary",
-  "price": 26.55,
-  "change_pct": -0.9328358208955223,
+  "price": 26.26,
+  "change_pct": -1.0922787193973602,
   "high52": 33.77,
   "low52": 24.9,
-  "pct_from_high": -21.37992300858751,
-  "pct_from_low": 6.626506024096394,
-  "pos52": 18.60202931228863,
+  "pct_from_high": -22.238673378738525,
+  "pct_from_low": 5.461847389558245,
+  "pos52": 15.332581736189429,
   "currency": "USD",
-  "pe_ltm": 9.029044972208187,
+  "pe_ltm": 8.915290550783224,
   "pe_fwd": null,
-  "ev_ebitda": 7.854888392857143,
-  "ps_ratio": 0.1907711032461605,
+  "ev_ebitda": 7.6036383928571425,
+  "ps_ratio": 0.1883676312797271,
   "revenue": 187329000000.0,
   "pe_mean_2y": null,
   "ps_mean_2y": null,
@@ -10771,11 +12345,11 @@
   "roic_trend": null,
   "debt_equity": 0.32882029624569137,
   "fcf_margin": -0.09662145209764639,
-  "market_cap": 35736960000.0,
-  "beta": 0.9671485939292702,
-  "vol30": 40.113457470616495,
-  "downdev": 18.253998975317444,
-  "ret1y": -9.81657608695652,
+  "market_cap": 35286720000.0,
+  "beta": -0.061955847380237995,
+  "vol30": 39.67774556924775,
+  "downdev": 18.237629901212344,
+  "ret1y": -8.977469670710569,
   "earnings_date": null,
   "earnings_days": null,
   "earnings_confirmed": false,
@@ -10789,7 +12363,7 @@
   "superinv_detail": "Samantha McLemore - Patient Capital Management (Q3 2026): JD.com Inc. \u00b7 Reduce -89.90% \u00b7 Change to portfolio: 1.07%",
   "weight_pct": 1.3514,
   "analyst_target": 38.25,
-  "analyst_upside": 44.06779661016949,
+  "analyst_upside": 45.65879664889565,
   "analyst_detail": "Consensus $38.25 (range $23.0\u2013$48.0) \u00b7 10 buy / 1 hold / 1 sell",
   "analyst_low": 23.0,
   "analyst_high": 48.0,
@@ -10798,7 +12372,7 @@
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6459,
+  "score": 0.6566,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -10813,16 +12387,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.8139797068771137,
-    "detail": "+6.6% above 52-wk low, -21.4% from high \u2014 19th percentile of range",
+    "score": 0.8466741826381057,
+    "detail": "+5.5% above 52-wk low, -22.2% from high \u2014 15th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.9754989292331384,
-    "detail": "LTM P/E 9.0 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.9782073678384947,
+    "detail": "LTM P/E 8.9 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -10903,10 +12477,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/JD?range=3y&interval=1d failed after 4 tries: HTTP 429 rate "
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/JD?range=3y&interval=1d failed after 4 tries: HTTP 429 rate ",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/JD?modules=defaultKeyStatistics,financialData,summaryProfile,c",
+   "history: missing quarterly revenue or net income"
   ],
   "sources": {
    "quote": "stockanalysis",
+   "fundamentals": "nasdaq",
    "earnings_bucket": "na"
   }
  },
@@ -10915,18 +12492,18 @@
   "name": "VISA INC.",
   "type": "equity",
   "sector": "Consumer Discretionary",
-  "price": 417.06,
-  "change_pct": -2.7129160932142096,
+  "price": 420.51,
+  "change_pct": 0.8272191051647217,
   "high52": 439.72,
   "low52": 295.52,
-  "pct_from_high": -5.1532793595924735,
-  "pct_from_low": 41.127504060638884,
-  "pos52": 84.28571428571428,
+  "pct_from_high": -4.36868916583281,
+  "pct_from_low": 42.29493773687061,
+  "pos52": 86.67822468793341,
   "currency": "USD",
-  "pe_ltm": 31.99187089925119,
+  "pe_ltm": 32.27263592775698,
   "pe_fwd": null,
-  "ev_ebitda": 25.824481876325688,
-  "ps_ratio": 16.380997617062064,
+  "ev_ebitda": 26.048081687595296,
+  "ps_ratio": 16.524759489488705,
   "revenue": 45903000000.0,
   "pe_mean_2y": null,
   "ps_mean_2y": null,
@@ -10937,11 +12514,11 @@
   "roic_trend": null,
   "debt_equity": 0.6904267397745839,
   "fcf_margin": 60.653987756791494,
-  "market_cap": 751936933616.0,
-  "beta": 0.7570347012447822,
-  "vol30": 25.072239751398644,
-  "downdev": 14.183597541273722,
-  "ret1y": 19.90340108673778,
+  "market_cap": 758536034846.0,
+  "beta": 0.01741939580311396,
+  "vol30": 24.960899618605737,
+  "downdev": 14.20312865169481,
+  "ret1y": 21.222866038225384,
   "earnings_date": "2027-02-04",
   "earnings_days": 50,
   "earnings_confirmed": true,
@@ -10955,7 +12532,7 @@
   "superinv_detail": "Stephen Mandel - Lone Pine Capital (Q3 2026): Visa Inc. \u00b7 Add 1243.52% \u00b7 Change to portfolio: 4.84%",
   "weight_pct": 1.3514,
   "analyst_target": 454.93,
-  "analyst_upside": 9.080228264518295,
+  "analyst_upside": 8.185298803833446,
   "analyst_detail": "Consensus $454.93 (range $350.0\u2013$500.0) \u00b7 26 buy / 4 hold / 0 sell",
   "analyst_low": 350.0,
   "analyst_high": 500.0,
@@ -10964,7 +12541,7 @@
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.555,
+  "score": 0.5461,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -10979,16 +12556,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.15714285714285725,
-    "detail": "+41.1% above 52-wk low, -5.2% from high \u2014 84th percentile of range",
+    "score": 0.13321775312066597,
+    "detail": "+42.3% above 52-wk low, -4.4% from high \u2014 87th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.42876497858925744,
-    "detail": "LTM P/E 32.0 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.4220800969581672,
+    "detail": "LTM P/E 32.3 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -11069,11 +12646,14 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/V?range=3y&interval=1d failed after 4 tries: HTTP 429 rate l"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/V?range=3y&interval=1d failed after 4 tries: HTTP 429 rate l",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/V?modules=defaultKeyStatistics,financialData,summaryProfile,ca",
+   "history: no overlapping price/fundamental data"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  },
  {
@@ -11081,21 +12661,21 @@
   "name": "S&P Global Inc.",
   "type": "equity",
   "sector": "Finance",
-  "price": 439.46,
-  "change_pct": -1.6119643576769902,
+  "price": 443.13,
+  "change_pct": 0.8351158239657798,
   "high52": 546.35,
   "low52": 386.27,
-  "pct_from_high": -19.564381806534282,
-  "pct_from_low": 13.770160768374454,
-  "pos52": 33.227136431784096,
+  "pct_from_high": -18.89265123089595,
+  "pct_from_low": 14.720273383902455,
+  "pos52": 35.51974012993504,
   "currency": "USD",
-  "pe_ltm": 28.491703981212257,
+  "pe_ltm": 28.757548311339747,
   "pe_fwd": null,
-  "ev_ebitda": 18.851741231647633,
-  "ps_ratio": 8.306364664840897,
+  "ev_ebitda": 19.01332225394236,
+  "ps_ratio": 8.383867925143454,
   "revenue": 15336000000.0,
-  "pe_mean_2y": 34.3,
-  "ps_mean_2y": 9.96,
+  "pe_mean_2y": 34.28,
+  "ps_mean_2y": 9.95,
   "invested_capital": 42720720000.0,
   "excess_cash": 1494280000.0,
   "roic_detail": "NOPAT $4.88B (op income $6.18B \u00d7 79% after tax) \u00f7 invested capital $42.72B (debt $13.09B + equity $31.13B \u2212 excess cash $1.49B; operating cash held back at 2% of revenue = $0.31B)",
@@ -11103,14 +12683,14 @@
   "roic_trend": null,
   "debt_equity": 0.4204709737526906,
   "fcf_margin": 46.69405320813772,
-  "market_cap": 127386408500.0,
-  "beta": 0.8145561306291902,
-  "vol30": 26.31473825602416,
-  "downdev": 25.042992560067507,
-  "ret1y": -12.288685308264968,
-  "earnings_date": null,
-  "earnings_days": null,
-  "earnings_confirmed": false,
+  "market_cap": 128574998500.0,
+  "beta": 0.06434641935031972,
+  "vol30": 26.010149537213945,
+  "downdev": 25.085303381490228,
+  "ret1y": -11.308368192462426,
+  "earnings_date": "2027-02-09",
+  "earnings_days": 55,
+  "earnings_confirmed": true,
   "catalyst_date": null,
   "catalyst_note": null,
   "insider": "buy",
@@ -11121,16 +12701,50 @@
   "superinv_detail": "John Armitage - Egerton Capital (Q3 2026): S&P Global Inc. \u00b7 Add 124.59% \u00b7 Change to portfolio: 1.76%",
   "weight_pct": 1.3478,
   "analyst_target": 537.53,
-  "analyst_upside": 22.316024211532334,
+  "analyst_upside": 21.303003633245318,
   "analyst_detail": "Consensus $537.53 (range $513.0\u2013$572.0) \u00b7 16 buy / 0 hold / 0 sell",
   "analyst_low": 513.0,
   "analyst_high": 572.0,
-  "decomposition": [],
+  "decomposition": [
+   {
+    "period": "1y",
+    "from": "2025-12-16",
+    "to": "2026-12-16",
+    "price_return": -11.3,
+    "ps_change": -20.0,
+    "sales_growth": 6.1,
+    "pe_change": -27.2,
+    "eps_growth": 21.8,
+    "share_effect": 4.5
+   },
+   {
+    "period": "3y",
+    "from": "2023-12-15",
+    "to": "2026-12-16",
+    "price_return": 1.7,
+    "ps_change": -26.3,
+    "sales_growth": 26.5,
+    "pe_change": -50.7,
+    "eps_growth": 106.4,
+    "share_effect": 9.1
+   },
+   {
+    "period": "5y",
+    "from": "2021-12-17",
+    "to": "2026-12-16",
+    "price_return": -5.2,
+    "ps_change": -40.2,
+    "sales_growth": 91.2,
+    "pe_change": -36.2,
+    "eps_growth": 48.6,
+    "share_effect": -17.1
+   }
+  ],
   "has_history": true,
   "fair_value": null,
   "fair_value_source": null,
   "gap_pct": null,
-  "score": 0.6293,
+  "score": 0.6207,
   "score_partial": true,
   "score_n": "5 of 6",
   "score_parts": [
@@ -11145,16 +12759,16 @@
    {
     "key": "position_52wk",
     "label": "52-week position",
-    "score": 0.667728635682159,
-    "detail": "+13.8% above 52-wk low, -19.6% from high \u2014 33th percentile of range",
+    "score": 0.6448025987006496,
+    "detail": "+14.7% above 52-wk low, -18.9% from high \u2014 36th percentile of range",
     "weight": 0.2,
     "raw": {}
    },
    {
     "key": "valuation_vs_history",
     "label": "Valuation vs own history",
-    "score": 0.5121022861616129,
-    "detail": "LTM P/E 28.5 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
+    "score": 0.5057726592538155,
+    "detail": "LTM P/E 28.8 (band 8\u201350; own-history percentile arrives once the data archive has 5 quarters)",
     "weight": 0.15,
     "raw": {}
    },
@@ -11235,11 +12849,13 @@
   "alias": null,
   "stale": false,
   "errors": [
-   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/SPGI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat"
+   "quote: yahoo: https://query1.finance.yahoo.com/v8/finance/chart/SPGI?range=3y&interval=1d failed after 4 tries: HTTP 429 rat",
+   "fundamentals: fundamentals/yahoo: https://query2.finance.yahoo.com/v10/finance/quoteSummary/SPGI?modules=defaultKeyStatistics,financialData,summaryProfile"
   ],
   "sources": {
    "quote": "stockanalysis",
-   "earnings_bucket": "na"
+   "fundamentals": "nasdaq",
+   "earnings_bucket": "distant"
   }
  }
 ]
